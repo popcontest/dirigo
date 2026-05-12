@@ -14,108 +14,108 @@
 // =============================================================================
 
 /**
- * The 15 story classes used for categorization
- * These represent the fundamental type or category of news story
+ * Story Classes
+ * Maine-specific editorial classification system
  */
 export type StoryClass =
-  | 'breaking_news'
-  | 'developing_story'
-  | 'exclusive'
-  | 'investigative'
-  | 'analysis'
-  | 'explainer'
-  | 'opinion'
-  | 'profile'
-  | 'review'
-  | 'listicle'
-  | 'how_to'
-  | 'q_and_a'
-  | 'interview'
-  | 'first_person'
-  | 'photo_essay';
+  | "MAJOR_BREAKING"
+  | "URGENT_PUBLIC_SAFETY"
+  | "WEATHER_POWER_ALARM"
+  | "POLITICAL_CONFLICT"
+  | "INSTITUTIONAL_FAILURE"
+  | "TAXPAYER_MONEY"
+  | "COURTS_COPS"
+  | "SCHOOLS_TOWN_HALLS"
+  | "LOCAL_WEIRD"
+  | "MAINE_IDENTITY"
+  | "ELITE_CLASS_FRICTION"
+  | "SOFT_CLICKABLE"
+  | "OPINION"
+  | "DOCUMENTS_RECORDS"
+  | "FILLER";
 
 /**
- * The 15 editorial angles for story positioning
- * These represent the editorial approach or framing of the story
+ * Editorial Angles
+ * Maine-specific editorial positioning system
  */
 export type EditorialAngle =
-  | 'hard_news'
-  | 'feature'
-  | 'opinion'
-  | 'analysis'
-  | 'investigative'
-  | 'explanatory'
-  | 'trend_spotting'
-  | 'human_interest'
-  | 'controversy'
-  | 'insider'
-  | 'behind_the_scenes'
-  | 'counter_intuitive'
-  | 'predictive'
-  | 'historical_parallel'
-  | 'myth_busting';
+  | "SCANDAL"
+  | "SECRECY"
+  | "HYPOCRISY"
+  | "TAXPAYER_ANGER"
+  | "PUBLIC_DANGER"
+  | "INSTITUTIONAL_DECAY"
+  | "ELITE_PANIC"
+  | "LOCAL_REBELLION"
+  | "BUREAUCRATIC_FAILURE"
+  | "STATEWIDE_CONSEQUENCE"
+  | "NATIONAL_MAINE_ANGLE"
+  | "CULTURAL_FLASHPOINT"
+  | "WEIRDNESS"
+  | "DOCUMENT_TRAIL"
+  | "FOLLOW_THE_MONEY";
 
 /**
- * The 24 page labels for story organization
- * These represent content sections and story attributes
+ * Page Labels
+ * Maine-specific story organization system
  */
 export type StoryLabel =
-  | 'top_story'
-  | 'exclusive'
-  | 'breaking'
-  | 'trending'
-  | 'must_read'
-  | 'opinion'
-  | 'analysis'
-  | 'investigative'
-  | 'explainer'
-  | 'interview'
-  | 'profile'
-  | 'review'
-  | 'listicle'
-  | 'how_to'
-  | 'q_and_a'
-  | 'first_person'
-  | 'photo_essay'
-  | 'video'
-  | 'interactive'
-  | 'data_viz'
-  | 'op_ed'
-  | 'editorial'
-  | 'letter'
-  | 'correction';
+  | "BREAKING"
+  | "DEVELOPING"
+  | "LIVE"
+  | "WATCH"
+  | "ALERT"
+  | "WEIRD"
+  | "STATEHOUSE"
+  | "WEATHER"
+  | "COURTS"
+  | "SCHOOLS"
+  | "POWER"
+  | "OUTAGE"
+  | "TAXES"
+  | "DOCUMENTS"
+  | "AGENDA"
+  | "AUDIT"
+  | "LAWSUIT"
+  | "VOTE"
+  | "ELECTION"
+  | "OPINION"
+  | "OBIT"
+  | "VIDEO"
+  | "PHOTOS"
+  | "EXCLUSIVE";
 
 /**
- * The 10 page zones for homepage placement
- * These represent the physical or logical zones on the homepage
+ * Page Zones
+ * Maine-specific homepage placement system
  */
 export type PageZone =
-  | 'hero_lead'
-  | 'hero_secondary'
-  | 'above_fold'
-  | 'middle'
-  | 'below_fold'
-  | 'sidebar'
-  | 'footer'
-  | 'trending'
-  | 'opinion'
-  | 'multimedia';
+  | "ZONE_ABOVE_LOGO"
+  | "ZONE_TOP_STRIP"
+  | "ZONE_SPLASH"
+  | "ZONE_SECONDARY_SPLASH"
+  | "ZONE_LEFT_COLUMN_LEAD"
+  | "ZONE_CENTER_COLUMN_LEAD"
+  | "ZONE_RIGHT_COLUMN_LEAD"
+  | "ZONE_SECTION_LEAD"
+  | "ZONE_NORMAL_LINK"
+  | "ZONE_ARCHIVE_ONLY";
 
 /**
- * The 10 headline modes for generation
- * These represent different styles or approaches to headline writing
+ * Headline Modes
+ * Maine-specific headline generation styles
  */
 export type HeadlineMode =
-  | 'straight'
-  | 'punchy'
-  | 'question'
-  | 'how_to'
-  | 'listicle'
-  | 'quote'
-  | 'surprise'
-  | 'urgency'
-  | 'emotional'
-  | 'seo_optimized';
+  | "SOURCE_HEADLINE"
+  | "COMPRESSED"
+  | "STRAIGHT_ALARM"
+  | "POWER_CONFLICT"
+  | "INSTITUTIONAL_FAILURE"
+  | "TAXPAYER_ANGER"
+  | "WEIRD_MAINE"
+  | "ELLIPSIS_SUSPENSE"
+  | "QUESTION"
+  | "SPLASH_DRAMA";
 
 // =============================================================================
 // DATA INTERFACES
