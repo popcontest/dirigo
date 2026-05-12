@@ -36,6 +36,8 @@
       "labels": ["TAXES"],
       "headlineMode": "TAXPAYER_ANGER",
       "headlineIntensity": 3,
+      "publicNote": null,
+      "imageUrl": null,
       "score": 72,
       "storyClass": "TAXPAYER_MONEY"
     },
@@ -51,6 +53,8 @@
       "labels": ["SCHOOLS"],
       "headlineMode": "STRAIGHT_ALARM",
       "headlineIntensity": 2,
+      "publicNote": null,
+      "imageUrl": null,
       "score": 68,
       "storyClass": "SCHOOLS_TOWN_HALLS"
     }
@@ -72,6 +76,8 @@
             "labels": ["STATEHOUSE"],
             "headlineMode": "COMPRESSED",
             "headlineIntensity": 1,
+            "publicNote": null,
+            "imageUrl": null,
             "score": 65,
             "storyClass": "POLITICAL_CONFLICT"
           }
@@ -92,6 +98,8 @@
             "labels": ["SCHOOLS", "VOTE"],
             "headlineMode": "COMPRESSED",
             "headlineIntensity": 1,
+            "publicNote": null,
+            "imageUrl": null,
             "score": 58,
             "storyClass": "SCHOOLS_TOWN_HALLS"
           }
@@ -114,6 +122,8 @@
             "labels": ["ALERT", "WEATHER"],
             "headlineMode": "STRAIGHT_ALARM",
             "headlineIntensity": 3,
+            "publicNote": null,
+            "imageUrl": null,
             "score": 74,
             "storyClass": "WEATHER_POWER_ALARM"
           }
@@ -134,6 +144,8 @@
             "labels": ["COURTS"],
             "headlineMode": "SOURCE_HEADLINE",
             "headlineIntensity": 0,
+            "publicNote": null,
+            "imageUrl": null,
             "score": 52,
             "storyClass": "COURTS_COPS"
           }
@@ -156,6 +168,8 @@
             "labels": ["WEIRD"],
             "headlineMode": "WEIRD_MAINE",
             "headlineIntensity": 2,
+            "publicNote": null,
+            "imageUrl": null,
             "score": 61,
             "storyClass": "LOCAL_WEIRD"
           }
@@ -176,6 +190,8 @@
             "labels": [],
             "headlineMode": "COMPRESSED",
             "headlineIntensity": 1,
+            "publicNote": null,
+            "imageUrl": null,
             "score": 49,
             "storyClass": "MAINE_IDENTITY"
           }
