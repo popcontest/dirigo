@@ -1,0 +1,16 @@
+{
+  "maxAboveLogoPerDay": 2,
+  "maxAboveLogoPer6Hours": 1,
+  "minHoursBetweenAboveLogo": 6,
+  "maxSplashDisplacementScore": 15,
+  "storyAgePenalties": {
+    "0-2hours": 0,
+    "2-6hours": 5,
+    "6-12hours": 15,
+    "12-24hours": 30,
+    "24+hours": 50
+  },
+  "developingStoryAgeRefresh": true,
+  "clusterStoryAgeRefresh": true,
+  "antiJitterRule": "Do not move stories sideways without clear editorial reason"
+}

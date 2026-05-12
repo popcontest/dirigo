@@ -1,0 +1,116 @@
+{
+  "sections": [
+    {
+      "id": "front-page",
+      "title": "FRONT PAGE",
+      "columnPreference": "left",
+      "maxItems": 5,
+      "minItems": 0,
+      "priority": 100
+    },
+    {
+      "id": "augusta",
+      "title": "AUGUSTA",
+      "columnPreference": "left",
+      "maxItems": 8,
+      "minItems": 1,
+      "priority": 95
+    },
+    {
+      "id": "cape-portland",
+      "title": "CAPE / PORTLAND / SOUTHERN MAINE",
+      "columnPreference": "left",
+      "maxItems": 8,
+      "minItems": 1,
+      "priority": 85
+    },
+    {
+      "id": "courts-cops",
+      "title": "COURTS / COPS",
+      "columnPreference": "center",
+      "maxItems": 8,
+      "minItems": 1,
+      "priority": 90
+    },
+    {
+      "id": "schools-town-halls",
+      "title": "SCHOOLS / TOWN HALLS",
+      "columnPreference": "left",
+      "maxItems": 8,
+      "minItems": 1,
+      "priority": 80
+    },
+    {
+      "id": "weather-power",
+      "title": "WEATHER / POWER",
+      "columnPreference": "center",
+      "maxItems": 8,
+      "minItems": 1,
+      "priority": 90
+    },
+    {
+      "id": "coast-lobster-fisheries",
+      "title": "COAST / LOBSTER / FISHERIES",
+      "columnPreference": "right",
+      "maxItems": 8,
+      "minItems": 1,
+      "priority": 75
+    },
+    {
+      "id": "business-real-estate",
+      "title": "BUSINESS / REAL ESTATE",
+      "columnPreference": "right",
+      "maxItems": 8,
+      "minItems": 1,
+      "priority": 70
+    },
+    {
+      "id": "culture-food-events",
+      "title": "CULTURE / FOOD / EVENTS",
+      "columnPreference": "right",
+      "maxItems": 8,
+      "minItems": 1,
+      "priority": 60
+    },
+    {
+      "id": "weird-maine",
+      "title": "WEIRD MAINE",
+      "columnPreference": "right",
+      "maxItems": 8,
+      "minItems": 0,
+      "priority": 65
+    },
+    {
+      "id": "opinion",
+      "title": "OPINION",
+      "columnPreference": "right",
+      "maxItems": 5,
+      "minItems": 0,
+      "priority": 55
+    },
+    {
+      "id": "obits",
+      "title": "OBITS",
+      "columnPreference": "right",
+      "maxItems": 5,
+      "minItems": 0,
+      "priority": 50
+    },
+    {
+      "id": "documents-agendas",
+      "title": "DOCUMENTS / AGENDAS",
+      "columnPreference": "left",
+      "maxItems": 8,
+      "minItems": 0,
+      "priority": 70
+    },
+    {
+      "id": "national-maine-angle",
+      "title": "NATIONAL STORIES WITH MAINE ANGLE",
+      "columnPreference": "center",
+      "maxItems": 5,
+      "minItems": 0,
+      "priority": 60
+    }
+  ]
+}

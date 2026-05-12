@@ -1,0 +1,122 @@
+{
+  "classes": {
+    "WEATHER_POWER_ALARM": [
+      "warning",
+      "watch",
+      "storm",
+      "nor'easter",
+      "flood",
+      "ice storm",
+      "power outage",
+      "high wind",
+      "coastal flooding",
+      "blizzard",
+      "CMP",
+      "Versant"
+    ],
+    "INSTITUTIONAL_FAILURE": [
+      "resigns",
+      "resignation",
+      "investigation",
+      "audit",
+      "lawsuit",
+      "misconduct",
+      "failed",
+      "failure",
+      "cover-up",
+      "ethics",
+      "conflict of interest",
+      "backlog"
+    ],
+    "TAXPAYER_MONEY": [
+      "tax increase",
+      "property tax",
+      "bond",
+      "budget",
+      "referendum",
+      "school budget",
+      "assessment",
+      "shortfall",
+      "deficit",
+      "spending",
+      "cost overrun"
+    ],
+    "LOCAL_WEIRD": [
+      "moose",
+      "lobster",
+      "ufo",
+      "cryptid",
+      "naked",
+      "bizarre",
+      "strange",
+      "mystery",
+      "washed ashore",
+      "found in",
+      "bear",
+      "odd"
+    ],
+    "DOCUMENTS_RECORDS": [
+      "agenda",
+      "minutes",
+      "packet",
+      "filing",
+      "report",
+      "records",
+      "public notice",
+      "audit",
+      "contract",
+      "court filing",
+      "inspection",
+      "FOAA",
+      "public records"
+    ]
+  },
+  "angles": {
+    "SECRECY": [
+      "closed-door",
+      "executive session",
+      "undisclosed",
+      "secret",
+      "hidden",
+      "records request",
+      "refused to release"
+    ],
+    "TAXPAYER_ANGER": [
+      "property tax",
+      "tax hike",
+      "assessment",
+      "bond",
+      "budget increase",
+      "cost overrun",
+      "shortfall"
+    ],
+    "LOCAL_REBELLION": [
+      "residents push back",
+      "parents object",
+      "voters reject",
+      "petition",
+      "packed meeting",
+      "public backlash"
+    ],
+    "DOCUMENT_TRAIL": [
+      "audit",
+      "report",
+      "filing",
+      "agenda",
+      "packet",
+      "minutes",
+      "contract",
+      "public records"
+    ],
+    "FOLLOW_THE_MONEY": [
+      "contract",
+      "donor",
+      "salary",
+      "grant",
+      "spending",
+      "budget",
+      "campaign finance",
+      "developer"
+    ]
+  }
+}

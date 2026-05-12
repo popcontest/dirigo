@@ -1,0 +1,86 @@
+{
+  "sources": [
+    {
+      "id": "bangor-daily-news",
+      "name": "Bangor Daily News",
+      "homepage": "https://bangordailynews.com",
+      "feedUrl": "https://bangordailynews.com/feed/",
+      "type": "rss",
+      "defaultSection": "FRONT PAGE",
+      "trustLevel": 5,
+      "enabled": true,
+      "paywallLikely": true,
+      "notes": "Major statewide source"
+    },
+    {
+      "id": "portland-press-herald",
+      "name": "Portland Press Herald",
+      "homepage": "https://www.pressherald.com",
+      "feedUrl": "https://www.pressherald.com/feed/",
+      "type": "rss",
+      "defaultSection": "CAPE / PORTLAND / SOUTHERN MAINE",
+      "trustLevel": 5,
+      "enabled": true,
+      "paywallLikely": true,
+      "notes": "Major southern Maine source"
+    },
+    {
+      "id": "maine-public",
+      "name": "Maine Public",
+      "homepage": "https://www.mainepublic.org",
+      "feedUrl": "https://www.mainepublic.org/feed/",
+      "type": "rss",
+      "defaultSection": "FRONT PAGE",
+      "trustLevel": 5,
+      "enabled": true,
+      "paywallLikely": false,
+      "notes": "Public radio, statewide coverage"
+    },
+    {
+      "id": "news-center-maine",
+      "name": "News Center Maine",
+      "homepage": "https://www.newscentermaine.com",
+      "feedUrl": "https://www.newscentermaine.com/rss",
+      "type": "rss",
+      "defaultSection": "FRONT PAGE",
+      "trustLevel": 4,
+      "enabled": true,
+      "paywallLikely": false,
+      "notes": "TV station, statewide"
+    },
+    {
+      "id": "nws-gray",
+      "name": "NWS Gray",
+      "homepage": "https://www.weather.gov/gray",
+      "type": "weather_alert",
+      "defaultSection": "WEATHER / POWER",
+      "trustLevel": 5,
+      "enabled": true,
+      "paywallLikely": false,
+      "notes": "National Weather Service Gray office"
+    },
+    {
+      "id": "nws-caribou",
+      "name": "NWS Caribou",
+      "homepage": "https://www.weather.gov/car",
+      "type": "weather_alert",
+      "defaultSection": "WEATHER / POWER",
+      "trustLevel": 5,
+      "enabled": true,
+      "paywallLikely": false,
+      "notes": "National Weather Service Caribou office"
+    },
+    {
+      "id": "maine-gov-news",
+      "name": "Maine.gov News",
+      "homepage": "https://www.maine.gov",
+      "feedUrl": "https://www.maine.gov/news/rss.jsp",
+      "type": "rss",
+      "defaultSection": "AUGUSTA",
+      "trustLevel": 5,
+      "enabled": true,
+      "paywallLikely": false,
+      "notes": "Official state government news"
+    }
+  ]
+}

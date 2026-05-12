@@ -1,0 +1,38 @@
+{
+  "displacementThresholds": {
+    "ZONE_ABOVE_LOGO": 25,
+    "ZONE_TOP_STRIP": 18,
+    "ZONE_SPLASH": 15,
+    "ZONE_SECONDARY_SPLASH": 10,
+    "ZONE_LEFT_COLUMN_LEAD": 8,
+    "ZONE_CENTER_COLUMN_LEAD": 8,
+    "ZONE_RIGHT_COLUMN_LEAD": 8,
+    "ZONE_SECTION_LEAD": 6,
+    "ZONE_NORMAL_LINK": 3
+  },
+  "aboveLogoAbsoluteGate": {
+    "finalEditorialScore": 95,
+    "urgencyScore": 90,
+    "statewideImpactScore": 85,
+    "confidenceScore": 90,
+    "legalRiskScore": 30
+  },
+  "aboveLogoAllowedClasses": [
+    "MAJOR_BREAKING",
+    "URGENT_PUBLIC_SAFETY",
+    "WEATHER_POWER_ALARM",
+    "POLITICAL_CONFLICT",
+    "INSTITUTIONAL_FAILURE"
+  ],
+  "slotHalfLifeHours": {
+    "ZONE_ABOVE_LOGO": "until resolved or replaced by bigger emergency",
+    "ZONE_TOP_STRIP": "1-4",
+    "ZONE_SPLASH": "2-6",
+    "ZONE_SECONDARY_SPLASH": "1-3",
+    "ZONE_LEFT_COLUMN_LEAD": "3-8",
+    "ZONE_CENTER_COLUMN_LEAD": "3-8",
+    "ZONE_RIGHT_COLUMN_LEAD": "3-8",
+    "ZONE_SECTION_LEAD": "2-6",
+    "ZONE_NORMAL_LINK": "1"
+  }
+}
