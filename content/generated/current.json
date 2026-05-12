@@ -1,0 +1,189 @@
+{
+  "editionTime": "2026-05-12T14:00:00-04:00",
+  "dateLabel": "Tuesday, May 12, 2026",
+  "updateLabel": "2:00 PM EDT",
+  "nextUpdateLabel": "Next update at 3:00 PM EDT",
+  "mastheadNote": null,
+  "aboveLogo": null,
+  "topStrip": null,
+  "splash": {
+    "storyId": "sample-splash-1",
+    "sourceHeadline": "Augusta budget talks collapse as deadline approaches",
+    "displayHeadline": "AUGUSTA BUDGET FIGHT EXPLODES",
+    "url": "https://example.com/story1",
+    "source": "Bangor Daily News",
+    "publishedAt": "2026-05-12T13:45:00-04:00",
+    "fetchedAt": "2026-05-12T14:00:00-04:00",
+    "section": "AUGUSTA",
+    "labels": ["STATEHOUSE", "TAXES"],
+    "headlineMode": "POWER_CONFLICT",
+    "headlineIntensity": 4,
+    "publicNote": null,
+    "imageUrl": null,
+    "score": 87,
+    "storyClass": "POLITICAL_CONFLICT"
+  },
+  "secondarySplash": [
+    {
+      "storyId": "sample-secondary-1",
+      "sourceHeadline": "Property tax fears rise in coastal towns",
+      "displayHeadline": "PROPERTY TAX ANGER HITS COAST",
+      "url": "https://example.com/story2",
+      "source": "Portland Press Herald",
+      "publishedAt": "2026-05-12T12:30:00-04:00",
+      "fetchedAt": "2026-05-12T14:00:00-04:00",
+      "section": "AUGUSTA",
+      "labels": ["TAXES"],
+      "headlineMode": "TAXPAYER_ANGER",
+      "headlineIntensity": 3,
+      "score": 72,
+      "storyClass": "TAXPAYER_MONEY"
+    },
+    {
+      "storyId": "sample-secondary-2",
+      "sourceHeadline": "School districts warn of potential cuts",
+      "displayHeadline": "SCHOOL DISTRICTS WARN OF CUTS",
+      "url": "https://example.com/story3",
+      "source": "Maine Public",
+      "publishedAt": "2026-05-12T13:15:00-04:00",
+      "fetchedAt": "2026-05-12T14:00:00-04:00",
+      "section": "SCHOOLS / TOWN HALLS",
+      "labels": ["SCHOOLS"],
+      "headlineMode": "STRAIGHT_ALARM",
+      "headlineIntensity": 2,
+      "score": 68,
+      "storyClass": "SCHOOLS_TOWN_HALLS"
+    }
+  ],
+  "columns": {
+    "left": [
+      {
+        "title": "AUGUSTA",
+        "stories": [
+          {
+            "storyId": "sample-left-1",
+            "sourceHeadline": "Governor calls late meeting",
+            "displayHeadline": "GOVERNOR CALLS LATE MEETING",
+            "url": "https://example.com/story4",
+            "source": "News Center Maine",
+            "publishedAt": "2026-05-12T13:50:00-04:00",
+            "fetchedAt": "2026-05-12T14:00:00-04:00",
+            "section": "AUGUSTA",
+            "labels": ["STATEHOUSE"],
+            "headlineMode": "COMPRESSED",
+            "headlineIntensity": 1,
+            "score": 65,
+            "storyClass": "POLITICAL_CONFLICT"
+          }
+        ]
+      },
+      {
+        "title": "SCHOOLS / TOWN HALLS",
+        "stories": [
+          {
+            "storyId": "sample-left-2",
+            "sourceHeadline": "Cape Elizabeth school board to vote on budget",
+            "displayHeadline": "CAPE SCHOOL BUDGET VOTE TONIGHT",
+            "url": "https://example.com/story5",
+            "source": "Portland Press Herald",
+            "publishedAt": "2026-05-12T11:00:00-04:00",
+            "fetchedAt": "2026-05-12T14:00:00-04:00",
+            "section": "SCHOOLS / TOWN HALLS",
+            "labels": ["SCHOOLS", "VOTE"],
+            "headlineMode": "COMPRESSED",
+            "headlineIntensity": 1,
+            "score": 58,
+            "storyClass": "SCHOOLS_TOWN_HALLS"
+          }
+        ]
+      }
+    ],
+    "center": [
+      {
+        "title": "WEATHER / POWER",
+        "stories": [
+          {
+            "storyId": "sample-center-1",
+            "sourceHeadline": "High wind warning issued for coastal Maine",
+            "displayHeadline": "COAST WARNED: HIGH WINDS COMING",
+            "url": "https://example.com/story6",
+            "source": "NWS Gray",
+            "publishedAt": "2026-05-12T13:30:00-04:00",
+            "fetchedAt": "2026-05-12T14:00:00-04:00",
+            "section": "WEATHER / POWER",
+            "labels": ["ALERT", "WEATHER"],
+            "headlineMode": "STRAIGHT_ALARM",
+            "headlineIntensity": 3,
+            "score": 74,
+            "storyClass": "WEATHER_POWER_ALARM"
+          }
+        ]
+      },
+      {
+        "title": "COURTS / COPS",
+        "stories": [
+          {
+            "storyId": "sample-center-2",
+            "sourceHeadline": "Man charged in connection with Portland assault",
+            "displayHeadline": "Man charged in connection with Portland assault",
+            "url": "https://example.com/story7",
+            "source": "Portland Press Herald",
+            "publishedAt": "2026-05-12T12:00:00-04:00",
+            "fetchedAt": "2026-05-12T14:00:00-04:00",
+            "section": "COURTS / COPS",
+            "labels": ["COURTS"],
+            "headlineMode": "SOURCE_HEADLINE",
+            "headlineIntensity": 0,
+            "score": 52,
+            "storyClass": "COURTS_COPS"
+          }
+        ]
+      }
+    ],
+    "right": [
+      {
+        "title": "WEIRD MAINE",
+        "stories": [
+          {
+            "storyId": "sample-right-1",
+            "sourceHeadline": "Moose wanders into downtown Bangor parking garage",
+            "displayHeadline": "MOOSE WALKS INTO TROUBLE",
+            "url": "https://example.com/story8",
+            "source": "Bangor Daily News",
+            "publishedAt": "2026-05-12T13:00:00-04:00",
+            "fetchedAt": "2026-05-12T14:00:00-04:00",
+            "section": "WEIRD MAINE",
+            "labels": ["WEIRD"],
+            "headlineMode": "WEIRD_MAINE",
+            "headlineIntensity": 2,
+            "score": 61,
+            "storyClass": "LOCAL_WEIRD"
+          }
+        ]
+      },
+      {
+        "title": "COAST / LOBSTER / FISHERIES",
+        "stories": [
+          {
+            "storyId": "sample-right-2",
+            "sourceHeadline": "Lobster prices hold steady as season opens",
+            "displayHeadline": "LOBSTER PRICES HOLD STEADY",
+            "url": "https://example.com/story9",
+            "source": "Maine Public",
+            "publishedAt": "2026-05-12T10:00:00-04:00",
+            "fetchedAt": "2026-05-12T14:00:00-04:00",
+            "section": "COAST / LOBSTER / FISHERIES",
+            "labels": [],
+            "headlineMode": "COMPRESSED",
+            "headlineIntensity": 1,
+            "score": 49,
+            "storyClass": "MAINE_IDENTITY"
+          }
+        ]
+      }
+    ]
+  },
+  "footerLinks": [],
+  "editorialSummary": "Budget conflict and weather threat dominate this hour. No above-logo emergency selected.",
+  "archivePath": "/archive/2026-05-12/14"
+}
