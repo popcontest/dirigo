@@ -1,40 +1,40 @@
 {
   "sources": {
     "bangor-daily-news": {
-      "lastFetchAt": "2026-05-12T23:42:35.175Z",
-      "lastSuccessAt": "2026-05-12T23:42:35.175Z",
+      "lastFetchAt": "2026-05-13T11:20:07.182Z",
+      "lastSuccessAt": "2026-05-13T11:20:07.182Z",
       "consecutiveFailures": 0
     },
     "portland-press-herald": {
-      "lastFetchAt": "2026-05-12T23:42:35.175Z",
-      "lastSuccessAt": "2026-05-12T23:42:35.175Z",
+      "lastFetchAt": "2026-05-13T11:20:07.182Z",
+      "lastSuccessAt": "2026-05-13T11:20:07.182Z",
       "consecutiveFailures": 0
     },
     "maine-public": {
-      "lastFetchAt": "2026-05-12T23:42:35.175Z",
-      "consecutiveFailures": 1,
+      "lastFetchAt": "2026-05-13T11:20:07.182Z",
+      "consecutiveFailures": 12,
       "lastError": "Status code 404"
     },
     "news-center-maine": {
-      "lastFetchAt": "2026-05-12T23:42:35.175Z",
-      "consecutiveFailures": 1,
+      "lastFetchAt": "2026-05-13T11:20:07.182Z",
+      "consecutiveFailures": 12,
       "lastError": "Invalid character in entity name\nLine: 5\nColumn: 612\nChar: ="
     },
     "nws-gray": {
-      "lastFetchAt": "2026-05-12T23:42:35.175Z",
-      "lastSuccessAt": "2026-05-12T23:42:35.175Z",
+      "lastFetchAt": "2026-05-13T11:20:07.182Z",
+      "lastSuccessAt": "2026-05-13T11:20:07.182Z",
       "consecutiveFailures": 0
     },
     "nws-caribou": {
-      "lastFetchAt": "2026-05-12T23:42:35.175Z",
-      "lastSuccessAt": "2026-05-12T23:42:35.175Z",
+      "lastFetchAt": "2026-05-13T11:20:07.182Z",
+      "lastSuccessAt": "2026-05-13T11:20:07.182Z",
       "consecutiveFailures": 0
     },
     "maine-gov-news": {
-      "lastFetchAt": "2026-05-12T23:42:35.175Z",
-      "consecutiveFailures": 1,
+      "lastFetchAt": "2026-05-13T11:20:07.182Z",
+      "consecutiveFailures": 12,
       "lastError": "Status code 404"
     }
   },
-  "updatedAt": "2026-05-12T23:42:35.175Z"
+  "updatedAt": "2026-05-13T11:20:07.182Z"
 }

@@ -21,7 +21,11 @@
     "archive": "tsx scripts/archiveEdition.ts",
     "memory:update": "tsx scripts/updateEditorialMemory.ts",
     "update:hourly": "tsx scripts/runHourlyUpdate.ts",
-    "emergency:check": "tsx scripts/emergencyCheck.ts"
+    "update": "npx tsx scripts/runHourlyUpdate.ts",
+    "update:dry": "npx tsx scripts/runHourlyUpdate.ts --dry-run",
+    "emergency": "npx tsx scripts/emergencyCheck.ts",
+    "emergency:check": "npx tsx scripts/emergencyCheck.ts",
+    "cron:test": "npx tsx scripts/testCronSetup.ts"
   },
   "dependencies": {
     "date-fns": "^4.1.0",

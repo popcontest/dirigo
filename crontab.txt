@@ -1,0 +1,100 @@
+# Dirigo Report Cron Jobs
+# America/New_York timezone
+#
+# To install:
+#   1. Update the paths below to match your deployment directory
+#   2. Run: crontab -e
+#   3. Copy this content (with updated paths) into the crontab
+#   4. Save and exit
+#
+# To verify:
+#   crontab -l
+#
+# To test (recommended before deploying):
+#   1. Create a test crontab with frequent runs (e.g., every 5 minutes)
+#   2. Monitor logs: tail -f /var/log/dirigo/hourly.log
+#   3. Check that current.json updates: ls -la content/generated/current.json
+#
+# ==============================================================================
+# NORMAL HOURLY UPDATES
+# ==============================================================================
+# Run every hour from 6:00 AM to 10:00 PM (inclusive)
+# This covers the high-traffic daytime hours when users are actively reading
+
+# 0 6-22 * * * - At minute 0 of hours 6 through 22
+# cd /path/to/dirigo - Change to project directory
+# npx tsx scripts/runHourlyUpdate.ts - Run the hourly update pipeline
+# >> /var/log/dirigo/hourly.log 2>&1 - Append all output to log file
+
+0 6-22 * * * cd /path/to/dirigo && npx tsx scripts/runHourlyUpdate.ts >> /var/log/dirigo/hourly.log 2>&1
+
+# ==============================================================================
+# EMERGENCY OVERNIGHT CHECKS
+# ==============================================================================
+# Run every 15 minutes from 11:00 PM to 5:00 AM (inclusive)
+# Checks for emergencies (severe weather, evacuations, etc.)
+# Only runs full update if emergency detected
+
+# */15 23-5 * * * - Every 15 minutes during hours 23 and 0-5
+# Note: Cron hour 23 = 11:00 PM - 11:59 PM
+# Note: Cron hours 0-5 = 12:00 AM - 5:59 AM
+
+*/15 23-5 * * * cd /path/to/dirigo && npx tsx scripts/emergencyCheck.ts >> /var/log/dirigo/emergency.log 2>&1
+
+# ==============================================================================
+# OPTIONAL: DAILY BACKUP
+# ==============================================================================
+# Run daily backup at 3:00 AM (before first hourly update)
+# Creates a compressed archive of all content
+
+# 0 3 * * * - At 3:00 AM every day
+# tar -czf - Create gzip-compressed tar archive
+# $(date +\%Y\%m\%d) - Current date in YYYYMMDD format
+
+0 3 * * * cd /path/to/dirigo && tar -czf /backups/dirigo-$(date +\%Y\%m\%d).tar.gz content/
+
+# ==============================================================================
+# OPTIONAL: LOG ROTATION (MANUAL SETUP)
+# ==============================================================================
+# Consider setting up logrotate to manage log file growth
+# Create /etc/logrotate.d/dirigo with:
+#
+# /var/log/dirigo/*.log {
+#     daily
+#     rotate 14
+#     compress
+#     delaycompress
+#     notifempty
+#     create 0640 www-data www-data
+#     sharedscripts
+# }
+#
+# Then: sudo logrotate -d /etc/logrotate.d/dirigo (test)
+#       sudo logrotate -f /etc/logrotate.d/dirigo (force run)
+
+# ==============================================================================
+# TIMEZONE CONFIGURATION
+# ==============================================================================
+# Ensure cron runs in America/New_York timezone:
+#
+# Method 1: System-wide (recommended for production)
+#   sudo timedatectl set-timezone America/New_York
+#
+# Method 2: Crontab-specific (if system timezone differs)
+#   Add this line at the top of your crontab:
+#   CRON_TZ=America/New_York
+#
+# Method 3: Per-job (if mixed timezones needed)
+#   Replace time fields with:
+#   TZ=America/New_York 0 6-22 * * * cd /path/to/dirigo && ...
+
+# ==============================================================================
+# MONITORING AND ALERTING
+# ==============================================================================
+# Consider adding monitoring jobs to check cron health:
+#
+# Check that current.json was updated in the last 2 hours:
+#   */30 * * * * /path/to/dirigo/scripts/check-cron-health.sh
+#
+# Alert if log file shows errors:
+#   grep -i "error" /var/log/dirigo/hourly.log | tail -1

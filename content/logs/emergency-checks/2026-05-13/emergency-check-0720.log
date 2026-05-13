@@ -1,0 +1,64 @@
+[2026-05-13T11:20:00.053Z]   ✓ No weather warnings
+[2026-05-13T11:20:00.054Z] Checking Maine.gov for evacuation notices...
+[2026-05-13T11:20:00.184Z]   ✓ No evacuation notices
+[2026-05-13T11:20:00.185Z] Checking power outage data...
+[2026-05-13T11:20:00.185Z]   ⊘ Power outage checking not implemented in v1
+[2026-05-13T11:20:00.185Z] Checking police alerts...
+[2026-05-13T11:20:00.185Z]   ⊘ Police alert checking not implemented in v1
+[2026-05-13T11:20:00.185Z] 
+[2026-05-13T11:20:00.186Z] === Emergency Check Complete ===
+[2026-05-13T11:20:00.186Z] Result: No emergency
+[2026-05-13T11:20:00.186Z] Type: NONE
+[2026-05-13T11:20:00.186Z] 
+[2026-05-13T11:20:00.186Z] ✓ No emergency detected. Skipping update.
+[2026-05-13T11:20:02.730Z] === Starting Emergency Check ===
+[2026-05-13T11:20:02.731Z] Checking NWS Gray weather alerts...
+[2026-05-13T11:20:03.012Z]   ✓ No weather warnings
+[2026-05-13T11:20:03.012Z] Checking NWS Caribou weather alerts...
+[2026-05-13T11:20:04.648Z]   ✓ No weather warnings
+[2026-05-13T11:20:04.648Z] Checking Maine.gov for evacuation notices...
+[2026-05-13T11:20:04.682Z]   ✓ No evacuation notices
+[2026-05-13T11:20:04.682Z] Checking power outage data...
+[2026-05-13T11:20:04.682Z]   ⊘ Power outage checking not implemented in v1
+[2026-05-13T11:20:04.683Z] Checking police alerts...
+[2026-05-13T11:20:04.683Z]   ⊘ Police alert checking not implemented in v1
+[2026-05-13T11:20:04.683Z] 
+[2026-05-13T11:20:04.683Z] === Emergency Check Complete ===
+[2026-05-13T11:20:04.683Z] Result: No emergency
+[2026-05-13T11:20:04.683Z] Type: NONE
+[2026-05-13T11:20:04.683Z] 
+[2026-05-13T11:20:04.683Z] ✓ No emergency detected. Skipping update.
+[2026-05-13T11:20:05.226Z] === Starting Emergency Check ===
+[2026-05-13T11:20:05.227Z] Checking NWS Gray weather alerts...
+[2026-05-13T11:20:05.284Z]   ✓ No weather warnings
+[2026-05-13T11:20:05.284Z] Checking NWS Caribou weather alerts...
+[2026-05-13T11:20:05.318Z]   ✓ No weather warnings
+[2026-05-13T11:20:05.319Z] Checking Maine.gov for evacuation notices...
+[2026-05-13T11:20:05.354Z]   ✓ No evacuation notices
+[2026-05-13T11:20:05.354Z] Checking power outage data...
+[2026-05-13T11:20:05.354Z]   ⊘ Power outage checking not implemented in v1
+[2026-05-13T11:20:05.354Z] Checking police alerts...
+[2026-05-13T11:20:05.354Z]   ⊘ Police alert checking not implemented in v1
+[2026-05-13T11:20:05.354Z] 
+[2026-05-13T11:20:05.354Z] === Emergency Check Complete ===
+[2026-05-13T11:20:05.354Z] Result: No emergency
+[2026-05-13T11:20:05.354Z] Type: NONE
+[2026-05-13T11:20:05.354Z] 
+[2026-05-13T11:20:05.354Z] ✓ No emergency detected. Skipping update.
+[2026-05-13T11:20:05.709Z] === Starting Emergency Check ===
+[2026-05-13T11:20:05.710Z] Checking NWS Gray weather alerts...
+[2026-05-13T11:20:05.766Z]   ✓ No weather warnings
+[2026-05-13T11:20:05.766Z] Checking NWS Caribou weather alerts...
+[2026-05-13T11:20:05.805Z]   ✓ No weather warnings
+[2026-05-13T11:20:05.805Z] Checking Maine.gov for evacuation notices...
+[2026-05-13T11:20:05.836Z]   ✓ No evacuation notices
+[2026-05-13T11:20:05.836Z] Checking power outage data...
+[2026-05-13T11:20:05.836Z]   ⊘ Power outage checking not implemented in v1
+[2026-05-13T11:20:05.836Z] Checking police alerts...
+[2026-05-13T11:20:05.836Z]   ⊘ Police alert checking not implemented in v1
+[2026-05-13T11:20:05.836Z] 
+[2026-05-13T11:20:05.836Z] === Emergency Check Complete ===
+[2026-05-13T11:20:05.836Z] Result: No emergency
+[2026-05-13T11:20:05.836Z] Type: NONE
+[2026-05-13T11:20:05.836Z] 
+[2026-05-13T11:20:05.836Z] ✓ No emergency detected. Skipping update.

@@ -1,0 +1,27 @@
+[
+  {
+    "clusterId": "469c43bd2d1a6f94",
+    "leadStoryId": "469c43bd2d1a6f94",
+    "storyIds": [
+      "469c43bd2d1a6f94",
+      "7e66a9206386dd3a",
+      "14002e6e9968ad63"
+    ],
+    "topic": "lynn",
+    "isDeveloping": true,
+    "clusterScore": 0,
+    "reason": "shared locations: Portland, South Portland; shared topics: politics, sports"
+  },
+  {
+    "clusterId": "35d98e0b342b2af9",
+    "leadStoryId": "35d98e0b342b2af9",
+    "storyIds": [
+      "9a870aba518c17d3",
+      "35d98e0b342b2af9"
+    ],
+    "topic": "boys",
+    "isDeveloping": false,
+    "clusterScore": 0,
+    "reason": "shared locations: Falmouth, Yarmouth; shared topics: sports, politics"
+  }
+]
