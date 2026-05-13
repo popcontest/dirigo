@@ -7,6 +7,12 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
+    "test": "npm run test:unit && npm run test:integration && npm run test:scenarios",
+    "test:unit": "jest",
+    "test:integration": "jest --testPathPattern=integration",
+    "test:scenarios": "jest --testPathPattern=scenarios",
+    "test:coverage": "jest --coverage",
+    "test:watch": "jest --watch",
     "fetch:sources": "tsx scripts/fetchSources.ts",
     "normalize": "tsx scripts/normalizeItems.ts",
     "dedupe": "tsx scripts/dedupeItems.ts",
@@ -37,12 +43,15 @@
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
+    "@types/jest": "^29.5.14",
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^9",
     "eslint-config-next": "16.2.6",
+    "jest": "^29.7.0",
     "tailwindcss": "^4",
+    "ts-jest": "^29.4.9",
     "tsx": "^4.21.0",
     "typescript": "^5"
   }

@@ -1,0 +1,96 @@
+{
+  "scenario": "Mass Public Safety Alert",
+  "description": "URGENT_PUBLIC_SAFETY triggers above-logo. Tests emergency detection and above-logo gates.",
+  "input": {
+    "stories": [
+      {
+        "id": "emergency-1",
+        "sourceHeadline": "Evacuation ordered after chemical plant explosion in Brunswick",
+        "summary": "A massive explosion at a chemical plant in Brunswick has prompted mandatory evacuations within a 2-mile radius. Emergency officials are warning of potential toxic smoke and urging residents to close windows and stay indoors.",
+        "url": "https://example.com/chemical-explosion",
+        "canonicalUrl": "https://example.com/chemical-explosion",
+        "source": "WGME",
+        "sourceId": "wgme",
+        "publishedAt": "2024-01-15T08:00:00Z",
+        "fetchedAt": "2024-01-15T08:15:00Z",
+        "storyClass": "URGENT_PUBLIC_SAFETY",
+        "editorialAngles": ["PUBLIC_DANGER"],
+        "labels": ["BREAKING", "ALERT", "WATCH"],
+        "confidence": 0.98,
+        "dedupeMetadata": {
+          "duplicatesRemoved": 4,
+          "duplicateSources": ["wmtw", "newscentermaine", "portland-press-herald", "bangor-daily-news"]
+        }
+      },
+      {
+        "id": "emergency-2",
+        "sourceHeadline": "Hospital officials report influx of patients from explosion",
+        "summary": "Mid Coast Hospital has received 25 patients from the chemical plant explosion, with 3 in critical condition. A trauma center has been activated.",
+        "url": "https://example.com/hospital-patients",
+        "canonicalUrl": "https://example.com/hospital-patients",
+        "source": "Portland Press Herald",
+        "sourceId": "portland-press-herald",
+        "publishedAt": "2024-01-15T08:30:00Z",
+        "fetchedAt": "2024-01-15T09:00:00Z",
+        "storyClass": "URGENT_PUBLIC_SAFETY",
+        "editorialAngles": ["PUBLIC_DANGER"],
+        "labels": ["DEVELOPING", "BREAKING"],
+        "confidence": 0.92,
+        "dedupeMetadata": {
+          "duplicatesRemoved": 1,
+          "duplicateSources": ["wabi"]
+        }
+      },
+      {
+        "id": "regular-1",
+        "sourceHeadline": "City council meeting rescheduled",
+        "summary": "Tonight's city council meeting has been rescheduled due to the emergency.",
+        "url": "https://example.com/council-rescheduled",
+        "canonicalUrl": "https://example.com/council-rescheduled",
+        "source": "Portland Press Herald",
+        "sourceId": "portland-press-herald",
+        "publishedAt": "2024-01-15T09:00:00Z",
+        "fetchedAt": "2024-01-15T09:30:00Z",
+        "storyClass": "FILLER",
+        "editorialAngles": [],
+        "labels": [],
+        "confidence": 0.4,
+        "dedupeMetadata": {
+          "duplicatesRemoved": 0,
+          "duplicateSources": []
+        }
+      }
+    ]
+  },
+  "expected": {
+    "splash": {
+      "storyId": "emergency-1",
+      "reason": "Public safety emergency with maximum urgency"
+    },
+    "aboveLogo": {
+      "storyId": "emergency-1",
+      "reason": "Urgent public safety clears absolute gate",
+      "validates": true,
+      "gateChecks": {
+        "finalEditorialScore": ">= 90",
+        "urgencyScore": ">= 85",
+        "impactScore": ">= 80",
+        "confidenceScore": ">= 0.90",
+        "legalRiskScore": "<= 40"
+      }
+    },
+    "topStrip": {
+      "storyId": "emergency-2",
+      "reason": "Developing emergency story"
+    },
+    "secondarySplash": [
+      {
+        "storyId": "emergency-2",
+        "position": 0
+      }
+    ],
+    "dominantClass": "URGENT_PUBLIC_SAFETY",
+    "averageScoreRange": [85, 98],
+    "placementStrategy": "emergency_response"
+  }
+}

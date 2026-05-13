@@ -1,0 +1,87 @@
+{
+  "scenario": "Multiple Duplicate Stories",
+  "description": "Test deduplication and clustering. Stories on same topic from multiple sources.",
+  "input": {
+    "stories": [
+      {
+        "id": "dup-1-kept",
+        "sourceHeadline": "Governor announces new economic development plan",
+        "summary": "Governor Mills unveiled a comprehensive economic development plan focused on workforce training, infrastructure investment, and supporting small businesses across Maine.",
+        "url": "https://bangordailynews.com/governor-plan",
+        "canonicalUrl": "https://bangordailynews.com/governor-plan",
+        "source": "Bangor Daily News",
+        "sourceId": "bangor-daily-news",
+        "publishedAt": "2024-01-15T09:00:00Z",
+        "fetchedAt": "2024-01-15T10:00:00Z",
+        "storyClass": "FILLER",
+        "editorialAngles": [],
+        "labels": ["STATEHOUSE"],
+        "confidence": 0.7,
+        "dedupeMetadata": {
+          "duplicatesRemoved": 4,
+          "duplicateSources": ["portland-press-herald", "maine-public", "wgme", "wmtw"],
+          "keptAs": "primary"
+        },
+        "storyClusterId": "cluster-governor-plan"
+      },
+      {
+        "id": "other-1",
+        "sourceHeadline": "Legislature approves highway funding bill",
+        "summary": "The Maine Legislature gave final approval to a $100 million highway funding bill that will repair roads and bridges across the state.",
+        "url": "https://example.com/highway-bill",
+        "canonicalUrl": "https://example.com/highway-bill",
+        "source": "Portland Press Herald",
+        "sourceId": "portland-press-herald",
+        "publishedAt": "2024-01-15T09:00:00Z",
+        "fetchedAt": "2024-01-15T10:00:00Z",
+        "storyClass": "TAXPAYER_MONEY",
+        "editorialAngles": ["TAXPAYER_ANGER"],
+        "labels": ["TAXES", "BUDGET"],
+        "confidence": 0.75,
+        "dedupeMetadata": {
+          "duplicatesRemoved": 1,
+          "duplicateSources": ["wabi"]
+        }
+      },
+      {
+        "id": "other-2",
+        "sourceHeadline": "Local bakery expands to second location",
+        "summary": "A popular Portland bakery will open a second location in Freeport this spring, creating 15 new jobs.",
+        "url": "https://example.com/bakery-expands",
+        "canonicalUrl": "https://example.com/bakery-expands",
+        "source": "Portland Press Herald",
+        "sourceId": "portland-press-herald",
+        "publishedAt": "2024-01-15T08:00:00Z",
+        "fetchedAt": "2024-01-15T10:00:00Z",
+        "storyClass": "SOFT_CLICKABLE",
+        "editorialAngles": [],
+        "labels": [],
+        "confidence": 0.6,
+        "dedupeMetadata": {
+          "duplicatesRemoved": 0,
+          "duplicateSources": []
+        }
+      }
+    ]
+  },
+  "expected": {
+    "splash": {
+      "storyId": "other-1",
+      "reason": "Taxpayer money story wins despite duplicates from governor story"
+    },
+    "aboveLogo": null,
+    "deduplication": {
+      "primaryStory": "dup-1-kept",
+      "duplicatesRemoved": 4,
+      "duplicatePenaltyApplied": 20,
+      "reason": "4 duplicates = 4 * 5 point penalty"
+    },
+    "clustering": {
+      "clusterId": "cluster-governor-plan",
+      "primaryStory": "dup-1-kept",
+      "memberCount": 5
+    },
+    "averageScoreRange": [50, 70],
+    "placementStrategy": "duplicate_penalized"
+  }
+}

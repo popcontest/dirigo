@@ -1,0 +1,88 @@
+{
+  "scenario": "Manual Pinned Splash",
+  "description": "Test manual override priority. Human editor pins story regardless of score.",
+  "input": {
+    "stories": [
+      {
+        "id": "auto-high-score",
+        "sourceHeadline": "High-scoring automatic story",
+        "summary": "This story scores 92 and would normally be splash.",
+        "url": "https://example.com/high-score",
+        "canonicalUrl": "https://example.com/high-score",
+        "source": "Bangor Daily News",
+        "sourceId": "bangor-daily-news",
+        "publishedAt": "2024-01-15T08:00:00Z",
+        "fetchedAt": "2024-01-15T09:00:00Z",
+        "storyClass": "MAJOR_BREAKING",
+        "editorialAngles": ["STATEWIDE_CONSEQUENCE"],
+        "labels": ["BREAKING"],
+        "confidence": 0.90,
+        "dedupeMetadata": {
+          "duplicatesRemoved": 0,
+          "duplicateSources": []
+        }
+      },
+      {
+        "id": "manual-pin",
+        "sourceHeadline": "Manually pinned story",
+        "summary": "This story only scores 65 but a human editor has manually pinned it to splash.",
+        "url": "https://example.com/manual-pin",
+        "canonicalUrl": "https://example.com/manual-pin",
+        "source": "Portland Press Herald",
+        "sourceId": "portland-press-herald",
+        "publishedAt": "2024-01-15T08:00:00Z",
+        "fetchedAt": "2024-01-15T09:00:00Z",
+        "storyClass": "FILLER",
+        "editorialAngles": [],
+        "labels": [],
+        "confidence": 0.60,
+        "dedupeMetadata": {
+          "duplicatesRemoved": 0,
+          "duplicateSources": []
+        }
+      }
+    ],
+    "manualOverrides": {
+      "forcedPlacements": [
+        {
+          "storyId": "manual-pin",
+          "zone": "ZONE_SPLASH",
+          "position": 0,
+          "reason": "Editor wants this story as splash despite lower score",
+          "editorId": "human-editor-1",
+          "timestamp": "2024-01-15T08:30:00Z"
+        }
+      ]
+    }
+  },
+  "expected": {
+    "splash": {
+      "storyId": "manual-pin",
+      "score": 65,
+      "placementSource": "MANUAL_OVERRIDE",
+      "reason": "Human editor manually pinned this story to splash position",
+      "override": {
+        "type": "forced_placement",
+        "editorId": "human-editor-1",
+        "timestamp": "2024-01-15T08:30:00Z"
+      }
+    },
+    "auto-high-score": {
+      "storyId": "auto-high-score",
+      "score": 92,
+      "placement": "ZONE_SECONDARY_SPLASH",
+      "position": 0,
+      "reason": "Automatically placed in secondary splash after manual override"
+    },
+    "overridePriority": {
+      "description": "Manual overrides take absolute priority over automatic scoring",
+      "rules": [
+        "Forced placements are always honored",
+        "Manual pins cannot be overridden by automatic scoring",
+        "Editor notes are preserved for audit trail"
+      ]
+    },
+    "averageScoreRange": [65, 92],
+    "placementStrategy": "manual_override_priority"
+  }
+}

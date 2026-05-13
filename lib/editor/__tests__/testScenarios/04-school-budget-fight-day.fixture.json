@@ -1,0 +1,109 @@
+{
+  "scenario": "School Budget Fight Day",
+  "description": "SCHOOLS_TOWN_HALLS + TAXPAYER_ANGER. Tests taxpayer money scoring and institutional conflict.",
+  "input": {
+    "stories": [
+      {
+        "id": "budget-1",
+        "sourceHeadline": "Portland school budget vote sparks taxpayer outrage",
+        "summary": "Portland residents are angry over a proposed 12% property tax increase to fund the school budget, with seniors and fixed-income residents packing city hall to protest.",
+        "url": "https://example.com/school-budget-protest",
+        "canonicalUrl": "https://example.com/school-budget-protest",
+        "source": "Portland Press Herald",
+        "sourceId": "portland-press-herald",
+        "publishedAt": "2024-01-15T08:00:00Z",
+        "fetchedAt": "2024-01-15T09:00:00Z",
+        "storyClass": "SCHOOLS_TOWN_HALLS",
+        "editorialAngles": ["TAXPAYER_ANGER", "LOCAL_REBELLION"],
+        "labels": ["TAXES", "SCHOOLS"],
+        "confidence": 0.88,
+        "dedupeMetadata": {
+          "duplicatesRemoved": 1,
+          "duplicateSources": ["wgme"]
+        }
+      },
+      {
+        "id": "budget-2",
+        "sourceHeadline": "School board chairman defends $200 million budget proposal",
+        "summary": "The school board chairman says the budget is necessary to maintain educational quality and avoid teacher layoffs, but critics say it's fiscally irresponsible.",
+        "url": "https://example.com/board-chairman-defense",
+        "canonicalUrl": "https://example.com/board-chairman-defense",
+        "source": "Bangor Daily News",
+        "sourceId": "bangor-daily-news",
+        "publishedAt": "2024-01-15T09:00:00Z",
+        "fetchedAt": "2024-01-15T10:00:00Z",
+        "storyClass": "SCHOOLS_TOWN_HALLS",
+        "editorialAngles": ["TAXPAYER_ANGER", "CONFLICT"],
+        "labels": ["SCHOOLS", "BUDGET"],
+        "confidence": 0.82,
+        "dedupeMetadata": {
+          "duplicatesRemoved": 0,
+          "duplicateSources": []
+        }
+      },
+      {
+        "id": "budget-3",
+        "sourceHeadline": "Property tax bills could increase by $500 for average homeowner",
+        "summary": "An analysis of the proposed school budget shows the average Portland homeowner would see their property tax bill increase by nearly $500 per year if the budget passes.",
+        "url": "https://example.com/tax-increase-analysis",
+        "canonicalUrl": "https://example.com/tax-increase-analysis",
+        "source": "WGME",
+        "sourceId": "wgme",
+        "publishedAt": "2024-01-15T09:30:00Z",
+        "fetchedAt": "2024-01-15T10:00:00Z",
+        "storyClass": "TAXPAYER_MONEY",
+        "editorialAngles": ["TAXPAYER_ANGER"],
+        "labels": ["TAXES", "BUDGET"],
+        "confidence": 0.85,
+        "dedupeMetadata": {
+          "duplicatesRemoved": 0,
+          "duplicateSources": []
+        }
+      },
+      {
+        "id": "budget-4",
+        "sourceHeadline": "Teachers union rallies for budget approval",
+        "summary": "The Portland teachers union is organizing a rally to support the school budget, arguing that cuts would hurt students and lead to larger class sizes.",
+        "url": "https://example.com/teachers-rally",
+        "canonicalUrl": "https://example.com/teachers-rally",
+        "source": "Maine Public",
+        "sourceId": "maine-public",
+        "publishedAt": "2024-01-15T10:00:00Z",
+        "fetchedAt": "2024-01-15T11:00:00Z",
+        "storyClass": "SCHOOLS_TOWN_HALLS",
+        "editorialAngles": [],
+        "labels": ["SCHOOLS"],
+        "confidence": 0.75,
+        "dedupeMetadata": {
+          "duplicatesRemoved": 0,
+          "duplicateSources": []
+        }
+      }
+    ]
+  },
+  "expected": {
+    "splash": {
+      "storyId": "budget-1",
+      "reason": "Taxpayer anger + schools conflict drives high score"
+    },
+    "aboveLogo": null,
+    "topStrip": {
+      "storyId": "budget-3",
+      "reason": "Direct taxpayer impact"
+    },
+    "secondarySplash": [
+      {
+        "storyId": "budget-2",
+        "position": 0
+      },
+      {
+        "storyId": "budget-3",
+        "position": 1
+      }
+    ],
+    "dominantClass": "SCHOOLS_TOWN_HALLS",
+    "dominantAngle": "TAXPAYER_ANGER",
+    "averageScoreRange": [70, 88],
+    "placementStrategy": "taxpayer_fight"
+  }
+}

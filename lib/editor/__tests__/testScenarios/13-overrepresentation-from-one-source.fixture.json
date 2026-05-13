@@ -1,0 +1,161 @@
+{
+  "scenario": "Overrepresentation from One Source",
+  "description": "Test source diversity penalty. One source dominating should trigger penalty.",
+  "input": {
+    "stories": [
+      {
+        "id": "pph-1",
+        "sourceHeadline": "Portland Press Herald story 1",
+        "summary": "First story from Portland Press Herald about city council.",
+        "url": "https://pressherald.com/story-1",
+        "canonicalUrl": "https://pressherald.com/story-1",
+        "source": "Portland Press Herald",
+        "sourceId": "portland-press-herald",
+        "publishedAt": "2024-01-15T08:00:00Z",
+        "fetchedAt": "2024-01-15T09:00:00Z",
+        "storyClass": "POLITICAL_CONFLICT",
+        "editorialAngles": ["CONFLICT"],
+        "labels": ["STATEHOUSE"],
+        "confidence": 0.75,
+        "dedupeMetadata": {
+          "duplicatesRemoved": 0,
+          "duplicateSources": []
+        }
+      },
+      {
+        "id": "pph-2",
+        "sourceHeadline": "Portland Press Herald story 2",
+        "summary": "Second story from Portland Press Herald about school budget.",
+        "url": "https://pressherald.com/story-2",
+        "canonicalUrl": "https://pressherald.com/story-2",
+        "source": "Portland Press Herald",
+        "sourceId": "portland-press-herald",
+        "publishedAt": "2024-01-15T08:30:00Z",
+        "fetchedAt": "2024-01-15T09:00:00Z",
+        "storyClass": "SCHOOLS_TOWN_HALLS",
+        "editorialAngles": ["TAXPAYER_ANGER"],
+        "labels": ["SCHOOLS", "TAXES"],
+        "confidence": 0.72,
+        "dedupeMetadata": {
+          "duplicatesRemoved": 0,
+          "duplicateSources": []
+        }
+      },
+      {
+        "id": "pph-3",
+        "sourceHeadline": "Portland Press Herald story 3",
+        "summary": "Third story from Portland Press Herald about business development.",
+        "url": "https://pressherald.com/story-3",
+        "canonicalUrl": "https://pressherald.com/story-3",
+        "source": "Portland Press Herald",
+        "sourceId": "portland-press-herald",
+        "publishedAt": "2024-01-15T09:00:00Z",
+        "fetchedAt": "2024-01-15T09:30:00Z",
+        "storyClass": "FILLER",
+        "editorialAngles": [],
+        "labels": [],
+        "confidence": 0.60,
+        "dedupeMetadata": {
+          "duplicatesRemoved": 0,
+          "duplicateSources": []
+        }
+      },
+      {
+        "id": "pph-4",
+        "sourceHeadline": "Portland Press Herald story 4",
+        "summary": "Fourth story from Portland Press Herald about weather.",
+        "url": "https://pressherald.com/story-4",
+        "canonicalUrl": "https://pressherald.com/story-4",
+        "source": "Portland Press Herald",
+        "sourceId": "portland-press-herald",
+        "publishedAt": "2024-01-15T09:15:00Z",
+        "fetchedAt": "2024-01-15T09:30:00Z",
+        "storyClass": "WEATHER_POWER_ALARM",
+        "editorialAngles": [],
+        "labels": ["WEATHER"],
+        "confidence": 0.68,
+        "dedupeMetadata": {
+          "duplicatesRemoved": 0,
+          "duplicateSources": []
+        }
+      },
+      {
+        "id": "pph-5",
+        "sourceHeadline": "Portland Press Herald story 5",
+        "summary": "Fifth story from Portland Press Herald about local sports.",
+        "url": "https://pressherald.com/story-5",
+        "canonicalUrl": "https://pressherald.com/story-5",
+        "source": "Portland Press Herald",
+        "sourceId": "portland-press-herald",
+        "publishedAt": "2024-01-15T09:20:00Z",
+        "fetchedAt": "2024-01-15T09:30:00Z",
+        "storyClass": "FILLER",
+        "editorialAngles": [],
+        "labels": [],
+        "confidence": 0.55,
+        "dedupeMetadata": {
+          "duplicatesRemoved": 0,
+          "duplicateSources": []
+        }
+      },
+      {
+        "id": "bdn-1",
+        "sourceHeadline": "Bangor Daily News story",
+        "summary": "A story from Bangor Daily News with comparable quality to PPH stories.",
+        "url": "https://bangordailynews.com/story-1",
+        "canonicalUrl": "https://bangordailynews.com/story-1",
+        "source": "Bangor Daily News",
+        "sourceId": "bangor-daily-news",
+        "publishedAt": "2024-01-15T09:00:00Z",
+        "fetchedAt": "2024-01-15T09:30:00Z",
+        "storyClass": "POLITICAL_CONFLICT",
+        "editorialAngles": ["CONFLICT"],
+        "labels": ["STATEHOUSE"],
+        "confidence": 0.74,
+        "dedupeMetadata": {
+          "duplicatesRemoved": 0,
+          "duplicateSources": []
+        }
+      }
+    ]
+  },
+  "expected": {
+    "splash": {
+      "storyId": "pph-1",
+      "baseScore": 75,
+      "sourceDiversityPenalty": 0,
+      "finalScore": 75,
+      "reason": "First story from source gets no penalty"
+    },
+    "sourceDiversityPenalties": {
+      "portland-press-herald": {
+        "count": 5,
+        "penaltyStories": [
+          {"storyId": "pph-2", "penalty": 5},
+          {"storyId": "pph-3", "penalty": 10},
+          {"storyId": "pph-4", "penalty": 20},
+          {"storyId": "pph-5", "penalty": 20}
+        ],
+        "reason": "5 stories from same source in top 15 triggers heavy penalty (20 points) for 4th and 5th stories"
+      }
+    },
+    "scoringAdjustments": {
+      "pph-1": {"baseScore": 75, "penalty": 0, "finalScore": 75},
+      "pph-2": {"baseScore": 72, "penalty": 5, "finalScore": 67},
+      "pph-3": {"baseScore": 60, "penalty": 10, "finalScore": 50},
+      "pph-4": {"baseScore": 68, "penalty": 20, "finalScore": 48},
+      "pph-5": {"baseScore": 55, "penalty": 20, "finalScore": 35},
+      "bdn-1": {"baseScore": 74, "penalty": 0, "finalScore": 74}
+    },
+    "rankingAfterPenalty": ["bdn-1", "pph-1", "pph-2", "pph-3", "pph-4", "pph-5"],
+    "validationWarnings": [
+      {
+        "severity": "warning",
+        "code": "SOURCE_OVERREPRESENTATION",
+        "message": "Source \"Portland Press Herald\" represents 83.3% of stories (>50% threshold)",
+        "context": {"source": "portland-press-herald", "count": 5, "percentage": 83.3}
+      }
+    ],
+    "placementStrategy": "source_diversity_enforced"
+  }
+}

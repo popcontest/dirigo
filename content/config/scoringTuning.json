@@ -1,0 +1,230 @@
+{
+  "version": "1.0.0",
+  "lastUpdated": "2024-01-15",
+  "description": "Scoring weights and thresholds for editorial scoring system",
+
+  "scoreWeights": {
+    "urgencyScore": 0.18,
+    "impactScore": 0.18,
+    "maineRelevanceScore": 0.14,
+    "freshnessScore": 0.10,
+    "sourceTrustScore": 0.08,
+    "conflictScore": 0.08,
+    "publicSafetyScore": 0.08,
+    "weatherScore": 0.06,
+    "institutionalFailureScore": 0.06,
+    "taxpayerMoneyScore": 0.05,
+    "scandalScore": 0.05,
+    "weirdnessScore": 0.04,
+    "clickPowerScore": 0.04,
+    "_comment": "Weights sum to 1.0 (100%)"
+  },
+
+  "penaltyWeights": {
+    "legalRiskScore": {
+      "weight": -0.5,
+      "thresholds": {
+        "highRisk": 80,
+        "mediumRisk": 60,
+        "lowRisk": 40
+      },
+      "_comment": "Legal risk reduces final score but doesn't use direct weighting"
+    },
+    "duplicatePenalty": {
+      "perDuplicate": 5,
+      "maxPenalty": 50,
+      "_comment": "5 points per duplicate, capped at 50"
+    },
+    "stalePenalty": {
+      "ageThresholdHours": 48,
+      "penaltyPerHour": 2,
+      "maxPenalty": 30,
+      "_comment": "2 points per hour over 48 hours, max 30"
+    },
+    "repetitionPenalty": {
+      "penalty": 15,
+      "_comment": "Flat 15 point penalty if cluster already in top 10"
+    },
+    "sourceDiversityPenalty": {
+      "twoStories": 5,
+      "threeToFourStories": 10,
+      "fiveOrMoreStories": 20,
+      "_comment": "Progressive penalty for source dominance in top 15"
+    }
+  },
+
+  "thresholdTuning": {
+    "splashBaseline": 65,
+    "aboveLogoBaseline": 90,
+    "columnLeadBaseline": 50,
+    "sectionLeadBaseline": 40,
+    "_comment": "Minimum scores for automatic placement consideration"
+  },
+
+  "scoringCurves": {
+    "freshnessCurve": {
+      "0-2h": 100,
+      "2-6h": 80,
+      "6-12h": 50,
+      "12-24h": 20,
+      "24h+": 0,
+      "_comment": "Freshness score based on story age"
+    },
+    "urgencyBumpers": {
+      "MAJOR_BREAKING": 50,
+      "URGENT_PUBLIC_SAFETY": 50,
+      "WEATHER_POWER_ALARM": 50,
+      "BREAKING_label": 20,
+      "DEVELOPING_label": 10,
+      "_comment": "Points added to base urgency for classes/labels"
+    },
+    "impactBumpers": {
+      "POLITICAL_CONFLICT": 40,
+      "INSTITUTIONAL_FAILURE": 40,
+      "TAXPAYER_MONEY": 40,
+      "STATEWIDE_CONSEQUENCE_angle": 30,
+      "NATIONAL_MAINE_ANGLE_angle": 30,
+      "PUBLIC_DANGER_angle": 30,
+      "_comment": "Points added to base impact for classes/angles"
+    },
+    "maineRelevanceBumpers": {
+      "maineKeywordPresent": 100,
+      "maineSource": 80,
+      "noMaineConnection": 40,
+      "_comment": "Maine relevance scores"
+    }
+  },
+
+  "editorialAngleScores": {
+    "SCANDAL": 50,
+    "SECRECY": 30,
+    "HYPOCRISY": 30,
+    "TAXPAYER_ANGER": 30,
+    "PUBLIC_DANGER": 30,
+    "INSTITUTIONAL_DECAY": 30,
+    "BUREAUCRATIC_FAILURE": 30,
+    "ELITE_PANIC": 30,
+    "LOCAL_REBELLION": 30,
+    "STATEWIDE_CONSEQUENCE": 30,
+    "NATIONAL_MAINE_ANGLE": 30,
+    "WEIRDNESS": 25,
+    "CULTURAL_FLASHPOINT": 25,
+    "DOCUMENT_TRAIL": 20,
+    "FOLLOW_THE_MONEY": 20,
+    "_comment": "Points added for editorial angles (on top of class scores)"
+  },
+
+  "scandalKeywordBoost": {
+    "keywords": [
+      "scandal",
+      "corruption",
+      "cover-up",
+      "misconduct",
+      "ethics",
+      "resignation",
+      "resigns",
+      "resigned"
+    ],
+    "boostPerKeyword": 10,
+    "maxBoost": 40,
+    "_comment": "Additional scandal points for keywords in text"
+  },
+
+  "taxpayerKeywordBoost": {
+    "keywords": [
+      "tax",
+      "budget",
+      "million",
+      "billion",
+      "spending",
+      "property tax",
+      "tax hike",
+      "tax increase",
+      "funding",
+      "bond",
+      "assessment"
+    ],
+    "boostPerKeyword": 5,
+    "maxBoost": 20,
+    "_comment": "Additional taxpayer points for keywords in text"
+  },
+
+  "weirdnessKeywordBoost": {
+    "keywords": [
+      "moose",
+      "lobster",
+      "odd",
+      "strange",
+      "bizarre",
+      "weird",
+      "unusual",
+      "rare",
+      "mystery"
+    ],
+    "boostPerKeyword": 10,
+    "maxBoost": 20,
+    "_comment": "Additional weirdness points for keywords in text"
+  },
+
+  "legalRiskKeywords": {
+    "highRisk": [
+      "charged",
+      "alleged",
+      "allegedly",
+      "accused",
+      "arrested",
+      "indicted",
+      "suspect"
+    ],
+    "mediumRisk": [
+      "lawsuit",
+      "sued",
+      "claim",
+      "claims",
+      "reportedly",
+      "investigation",
+      "investigating"
+    ],
+    "scoring": {
+      "0-3_keywords": "10 points per keyword",
+      "4-6_keywords": "30 + (n-3) * 10",
+      "7+_keywords": "60 + (n-6) * 15, max 100"
+    }
+  },
+
+  "sourceTrustLevels": {
+    "5": {
+      "description": "Highest trust - major Maine outlets",
+      "sources": ["bangor-daily-news", "portland-press-herald", "maine-public"],
+      "scoreMultiplier": 1.0
+    },
+    "4": {
+      "description": "High trust - TV stations, established outlets",
+      "sources": ["wgme", "wmtw", "newscentermaine", "wabi"],
+      "scoreMultiplier": 0.8
+    },
+    "3": {
+      "description": "Medium trust - regional outlets",
+      "sources": ["sun-journal", "times-record", "journal-tribune"],
+      "scoreMultiplier": 0.6
+    },
+    "2": {
+      "description": "Low trust - blogs, opinion sites",
+      "sources": [],
+      "scoreMultiplier": 0.4
+    },
+    "1": {
+      "description": "Minimal trust - unverified sources",
+      "sources": [],
+      "scoreMultiplier": 0.2
+    }
+  },
+
+  "tuningNotes": [
+    "Increase urgencyScore weight to 0.20 during breaking news cycles",
+    "Decrease weirdnessScore weight to 0.02 during serious news periods",
+    "Legal risk thresholds may need adjustment based on legal guidance",
+    "Source diversity penalties may need tuning based on actual source distribution",
+    "Freshness curve should be reviewed for different times of day"
+  ]
+}

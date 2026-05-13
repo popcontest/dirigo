@@ -1,0 +1,111 @@
+{
+  "scenario": "Major Storm Day",
+  "description": "WEATHER_POWER_ALARM stories dominate. Tests weather scoring and splash placement.",
+  "input": {
+    "stories": [
+      {
+        "id": "storm-1",
+        "sourceHeadline": "Winter storm warning: Heavy snow expected across Maine",
+        "summary": "The National Weather Service has issued a winter storm warning for all of Maine, with 12-18 inches of snow expected from Tuesday evening through Wednesday morning.",
+        "url": "https://example.com/storm-warning",
+        "canonicalUrl": "https://example.com/storm-warning",
+        "source": "Bangor Daily News",
+        "sourceId": "bangor-daily-news",
+        "publishedAt": "2024-01-15T06:00:00Z",
+        "fetchedAt": "2024-01-15T08:00:00Z",
+        "storyClass": "WEATHER_POWER_ALARM",
+        "editorialAngles": ["PUBLIC_DANGER"],
+        "labels": ["BREAKING", "WEATHER", "ALERT"],
+        "confidence": 0.95,
+        "dedupeMetadata": {
+          "duplicatesRemoved": 3,
+          "duplicateSources": ["portland-press-herald", "maine-public", "wgme"]
+        }
+      },
+      {
+        "id": "storm-2",
+        "sourceHeadline": "Power outages expected as heavy snow approaches",
+        "summary": "Central Maine Power is preparing for widespread outages, with crews already on standby. The utility warns that restoration could take 24-48 hours in some areas.",
+        "url": "https://example.com/power-outages",
+        "canonicalUrl": "https://example.com/power-outages",
+        "source": "Portland Press Herald",
+        "sourceId": "portland-press-herald",
+        "publishedAt": "2024-01-15T07:00:00Z",
+        "fetchedAt": "2024-01-15T08:00:00Z",
+        "storyClass": "WEATHER_POWER_ALARM",
+        "editorialAngles": ["PUBLIC_DANGER"],
+        "labels": ["BREAKING", "POWER", "OUTAGE"],
+        "confidence": 0.92,
+        "dedupeMetadata": {
+          "duplicatesRemoved": 2,
+          "duplicateSources": ["wmtw", "newscentermaine"]
+        }
+      },
+      {
+        "id": "storm-3",
+        "sourceHeadline": "School cancellations begin ahead of storm",
+        "summary": "Multiple school districts across southern Maine have announced closures for Wednesday, including Portland, Bangor, and Augusta school systems.",
+        "url": "https://example.com/school-closings",
+        "canonicalUrl": "https://example.com/school-closings",
+        "source": "WGME",
+        "sourceId": "wgme",
+        "publishedAt": "2024-01-15T07:30:00Z",
+        "fetchedAt": "2024-01-15T08:00:00Z",
+        "storyClass": "WEATHER_POWER_ALARM",
+        "editorialAngles": [],
+        "labels": ["WEATHER", "SCHOOLS"],
+        "confidence": 0.85,
+        "dedupeMetadata": {
+          "duplicatesRemoved": 4,
+          "duplicateSources": ["wabi", "wabi", "newscentermaine", "portland-press-herald"]
+        }
+      },
+      {
+        "id": "regular-1",
+        "sourceHeadline": "City Council meeting postponed due to weather",
+        "summary": "Portland City Council has rescheduled its regular Monday meeting to Wednesday due to the approaching storm.",
+        "url": "https://example.com/council-postponed",
+        "canonicalUrl": "https://example.com/council-postponed",
+        "source": "Portland Press Herald",
+        "sourceId": "portland-press-herald",
+        "publishedAt": "2024-01-15T08:00:00Z",
+        "fetchedAt": "2024-01-15T09:00:00Z",
+        "storyClass": "FILLER",
+        "editorialAngles": [],
+        "labels": [],
+        "confidence": 0.6,
+        "dedupeMetadata": {
+          "duplicatesRemoved": 0,
+          "duplicateSources": []
+        }
+      }
+    ]
+  },
+  "expected": {
+    "splash": {
+      "storyId": "storm-1",
+      "reason": "Weather warning story with highest urgency and impact"
+    },
+    "aboveLogo": {
+      "storyId": "storm-1",
+      "reason": "Public safety emergency clears absolute gate"
+    },
+    "topStrip": {
+      "storyId": "storm-2",
+      "reason": "Power outage urgency, secondary weather story"
+    },
+    "secondarySplash": [
+      {
+        "storyId": "storm-2",
+        "position": 0
+      },
+      {
+        "storyId": "storm-3",
+        "position": 1
+      }
+    ],
+    "dominantClass": "WEATHER_POWER_ALARM",
+    "averageScoreRange": [75, 95],
+    "placementStrategy": "emergency_dominance"
+  }
+}

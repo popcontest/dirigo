@@ -1,0 +1,112 @@
+{
+  "scenario": "Governor Scandal Day",
+  "description": "POLITICAL_CONFLICT + SCANDAL stories. Tests scandal scoring and conflict-driven placement.",
+  "input": {
+    "stories": [
+      {
+        "id": "scandal-1",
+        "sourceHeadline": "Governor accused of ethics violations in explosive report",
+        "summary": "A damning report from the Maine Ethics Commission alleges Governor Mills improperly used campaign funds for personal expenses and violated state procurement laws in awarding state contracts.",
+        "url": "https://example.com/governor-ethics",
+        "canonicalUrl": "https://example.com/governor-ethics",
+        "source": "Bangor Daily News",
+        "sourceId": "bangor-daily-news",
+        "publishedAt": "2024-01-15T07:00:00Z",
+        "fetchedAt": "2024-01-15T08:00:00Z",
+        "storyClass": "POLITICAL_CONFLICT",
+        "editorialAngles": ["SCANDAL", "SECRECY", "HYPOCRISY"],
+        "labels": ["BREAKING", "STATEHOUSE"],
+        "confidence": 0.92,
+        "dedupeMetadata": {
+          "duplicatesRemoved": 2,
+          "duplicateSources": ["portland-press-herald", "maine-public"]
+        }
+      },
+      {
+        "id": "scandal-2",
+        "sourceHeadline": "Lawmakers call for immediate investigation into governor's conduct",
+        "summary": "Republican and Democratic legislators are demanding a full investigation after the ethics report release, with several suggesting impeachment proceedings may be warranted.",
+        "url": "https://example.com/lawmakers-react",
+        "canonicalUrl": "https://example.com/lawmakers-react",
+        "source": "Portland Press Herald",
+        "sourceId": "portland-press-herald",
+        "publishedAt": "2024-01-15T08:00:00Z",
+        "fetchedAt": "2024-01-15T09:00:00Z",
+        "storyClass": "POLITICAL_CONFLICT",
+        "editorialAngles": ["SCANDAL", "CONFLICT"],
+        "labels": ["DEVELOPING", "STATEHOUSE"],
+        "confidence": 0.88,
+        "dedupeMetadata": {
+          "duplicatesRemoved": 1,
+          "duplicateSources": ["wabi"]
+        }
+      },
+      {
+        "id": "scandal-3",
+        "sourceHeadline": "Governor's allies rally to her defense amid ethics scandal",
+        "summary": "Democratic Party leaders and the governor's allies are questioning the timing of the ethics report, calling it a politically motivated hit piece ahead of the upcoming election.",
+        "url": "https://example.com/governor-defenders",
+        "canonicalUrl": "https://example.com/governor-defenders",
+        "source": "Maine Public",
+        "sourceId": "maine-public",
+        "publishedAt": "2024-01-15T09:00:00Z",
+        "fetchedAt": "2024-01-15T10:00:00Z",
+        "storyClass": "POLITICAL_CONFLICT",
+        "editorialAngles": ["SCANDAL", "CONFLICT"],
+        "labels": ["DEVELOPING", "STATEHOUSE"],
+        "confidence": 0.85,
+        "dedupeMetadata": {
+          "duplicatesRemoved": 0,
+          "duplicateSources": []
+        }
+      },
+      {
+        "id": "regular-1",
+        "sourceHeadline": "Local business announces expansion",
+        "summary": "A manufacturing company in Lewiston plans to add 50 new jobs over the next year.",
+        "url": "https://example.com/business-expansion",
+        "canonicalUrl": "https://example.com/business-expansion",
+        "source": "Sun Journal",
+        "sourceId": "sun-journal",
+        "publishedAt": "2024-01-15T08:00:00Z",
+        "fetchedAt": "2024-01-15T09:00:00Z",
+        "storyClass": "FILLER",
+        "editorialAngles": [],
+        "labels": [],
+        "confidence": 0.5,
+        "dedupeMetadata": {
+          "duplicatesRemoved": 0,
+          "duplicateSources": []
+        }
+      }
+    ]
+  },
+  "expected": {
+    "splash": {
+      "storyId": "scandal-1",
+      "reason": "Major scandal with high conflict and scandal scores"
+    },
+    "aboveLogo": {
+      "storyId": "scandal-1",
+      "reason": "Statewide political scandal clears above-logo gate"
+    },
+    "topStrip": {
+      "storyId": "scandal-2",
+      "reason": "Developing political fallout"
+    },
+    "secondarySplash": [
+      {
+        "storyId": "scandal-2",
+        "position": 0
+      },
+      {
+        "storyId": "scandal-3",
+        "position": 1
+      }
+    ],
+    "dominantClass": "POLITICAL_CONFLICT",
+    "dominantAngle": "SCANDAL",
+    "averageScoreRange": [80, 95],
+    "placementStrategy": "scandal_dominance"
+  }
+}

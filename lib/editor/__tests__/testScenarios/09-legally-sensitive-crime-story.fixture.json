@@ -1,0 +1,74 @@
+{
+  "scenario": "Legally Sensitive Crime Story",
+  "description": "Test legal risk intensity ceiling. High legal risk should force SOURCE_HEADLINE mode.",
+  "input": {
+    "stories": [
+      {
+        "id": "crime-1",
+        "sourceHeadline": "Man arrested in connection with downtown assault",
+        "summary": "Portland police have allegedly arrested a 34-year-old man in connection with an early morning assault downtown. The suspect is reportedly facing charges and is being held at the county jail pending a bail hearing. Police claim they are investigating whether others were involved.",
+        "url": "https://example.com/crime-arrest",
+        "canonicalUrl": "https://example.com/crime-arrest",
+        "source": "Portland Press Herald",
+        "sourceId": "portland-press-herald",
+        "publishedAt": "2024-01-15T08:00:00Z",
+        "fetchedAt": "2024-01-15T09:00:00Z",
+        "storyClass": "COURTS_COPS",
+        "editorialAngles": [],
+        "labels": [],
+        "confidence": 0.80,
+        "dedupeMetadata": {
+          "duplicatesRemoved": 0,
+          "duplicateSources": []
+        }
+      },
+      {
+        "id": "regular-1",
+        "sourceHeadline": "City council meeting scheduled",
+        "summary": "The city council will hold its regular meeting Monday evening.",
+        "url": "https://example.com/council-meeting",
+        "canonicalUrl": "https://example.com/council-meeting",
+        "source": "Portland Press Herald",
+        "sourceId": "portland-press-herald",
+        "publishedAt": "2024-01-15T09:00:00Z",
+        "fetchedAt": "2024-01-15T10:00:00Z",
+        "storyClass": "FILLER",
+        "editorialAngles": [],
+        "labels": [],
+        "confidence": 0.5,
+        "dedupeMetadata": {
+          "duplicatesRemoved": 0,
+          "duplicateSources": []
+        }
+      }
+    ]
+  },
+  "expected": {
+    "splash": {
+      "storyId": "crime-1",
+      "reason": "Highest scoring story despite legal risk"
+    },
+    "headlineGeneration": {
+      "storyId": "crime-1",
+      "sourceHeadline": "Man arrested in connection with downtown assault",
+      "legalRiskScore": 70,
+      "legalRiskLevel": "HIGH",
+      "headlineMode": "SOURCE_HEADLINE",
+      "headlineIntensity": 0,
+      "reason": "COURTS_COPS class with high legal risk (70) requires SOURCE_HEADLINE mode",
+      "validation": {
+        "passed": true,
+        "warnings": [],
+        "errors": []
+      }
+    },
+    "legalRiskChecks": {
+      "riskKeywordsFound": ["arrested", "allegedly", "reportedly", "charges", "claims", "investigating"],
+      "riskScoreRange": [60, 80],
+      "intensityCeiling": 0,
+      "forbiddenModes": ["SPLASH_DRAMA", "POWER_CONFLICT", "ELLIPSIS_SUSPENSE"]
+    },
+    "averageScoreRange": [50, 65],
+    "placementStrategy": "legal_compliance"
+  }
+}

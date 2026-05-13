@@ -1,0 +1,60 @@
+{
+  "scenario": "Excessive Above-Logo Use",
+  "description": "Test maxAboveLogoPerDay gate. Above-logo used recently should be blocked.",
+  "input": {
+    "stories": [
+      {
+        "id": "emergency-1",
+        "sourceHeadline": "New public safety emergency",
+        "summary": "A major emergency has developed that would normally qualify for above-logo placement.",
+        "url": "https://example.com/new-emergency",
+        "canonicalUrl": "https://example.com/new-emergency",
+        "source": "WGME",
+        "sourceId": "wgme",
+        "publishedAt": "2024-01-15T10:00:00Z",
+        "fetchedAt": "2024-01-15T11:00:00Z",
+        "storyClass": "URGENT_PUBLIC_SAFETY",
+        "editorialAngles": ["PUBLIC_DANGER"],
+        "labels": ["BREAKING", "ALERT"],
+        "confidence": 0.95,
+        "dedupeMetadata": {
+          "duplicatesRemoved": 0,
+          "duplicateSources": []
+        }
+      }
+    ],
+    "editorialMemory": {
+      "aboveLogoStories": [
+        {
+          "storyId": "previous-emergency",
+          "timestamp": "2024-01-15T06:00:00Z",
+          "score": 92
+        }
+      ]
+    }
+  },
+  "expected": {
+    "splash": {
+      "storyId": "emergency-1",
+      "reason": "Emergency qualifies for splash"
+    },
+    "aboveLogo": {
+      "storyId": null,
+      "reason": "Above-logo was used 5 hours ago, exceeds maxAboveLogoPerDay gate (once per 6 hours)",
+      "gateRule": "maxAboveLogoPerDay",
+      "maxFrequency": "once per 6 hours",
+      "lastUsed": "5 hours ago",
+      "canUse": false,
+      "action": "removed",
+      "validation": {
+        "passed": false,
+        "issue": {
+          "severity": "warning",
+          "code": "ABOVE_LOGO_OVERUSED",
+          "message": "Above-logo position used in last 6 hours"
+        }
+      }
+    },
+    "placementStrategy": "splash_only_no_above_logo"
+  }
+}

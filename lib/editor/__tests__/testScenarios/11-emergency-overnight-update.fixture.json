@@ -1,0 +1,85 @@
+{
+  "scenario": "Emergency Overnight Update",
+  "description": "Test emergency checker. Breaking news that developed overnight needs rapid placement.",
+  "input": {
+    "stories": [
+      {
+        "id": "overnight-emergency",
+        "sourceHeadline": "Police standoff in Lewiston enters sixth hour",
+        "summary": "A standoff between police and an armed suspect in Lewiston has been ongoing since 2 AM. Schools in the area are closed, and residents have been evacuated from nearby buildings.",
+        "url": "https://example.com/standoff-ongoing",
+        "canonicalUrl": "https://example.com/standoff-ongoing",
+        "source": "Sun Journal",
+        "sourceId": "sun-journal",
+        "publishedAt": "2024-01-15T06:00:00Z",
+        "fetchedAt": "2024-01-15T08:00:00Z",
+        "storyClass": "URGENT_PUBLIC_SAFETY",
+        "editorialAngles": ["PUBLIC_DANGER"],
+        "labels": ["BREAKING", "DEVELOPING", "ALERT", "WATCH"],
+        "confidence": 0.95,
+        "dedupeMetadata": {
+          "duplicatesRemoved": 3,
+          "duplicateSources": ["wgme", "wmtw", "newscentermaine"]
+        }
+      },
+      {
+        "id": "yesterday-splash",
+        "sourceHeadline": "Yesterday's splash story",
+        "summary": "This was the splash story from yesterday. Scored 88 at the time.",
+        "url": "https://example.com/yesterday-splash",
+        "canonicalUrl": "https://example.com/yesterday-splash",
+        "source": "Bangor Daily News",
+        "sourceId": "bangor-daily-news",
+        "publishedAt": "2024-01-14T10:00:00Z",
+        "fetchedAt": "2024-01-14T11:00:00Z",
+        "storyClass": "MAJOR_BREAKING",
+        "editorialAngles": ["STATEWIDE_CONSEQUENCE"],
+        "labels": [],
+        "confidence": 0.85,
+        "dedupeMetadata": {
+          "duplicatesRemoved": 0,
+          "duplicateSources": []
+        },
+        "currentPlacement": {
+          "zone": "ZONE_SPLASH",
+          "position": 0,
+          "placedAt": "2024-01-14T12:00:00Z"
+        }
+      }
+    ],
+    "currentTime": "2024-01-15T08:00:00Z",
+    "previousEdition": {
+      "splash": {
+        "storyId": "yesterday-splash",
+        "score": 88,
+        "placedAt": "2024-01-14T12:00:00Z"
+      }
+    }
+  },
+  "expected": {
+    "splash": {
+      "storyId": "overnight-emergency",
+      "action": "REPLACED",
+      "reason": "Emergency overnight story (score: 95) exceeds displacement threshold for yesterday's splash (score: 88, threshold: +10 = 98 needed, but emergency override applies)"
+    },
+    "emergencyOverride": {
+      "triggered": true,
+      "reason": "URGENT_PUBLIC_SAFETY story less than 12 hours old with high urgency",
+      "rules": [
+        "Emergency stories can replace splash even if displacement threshold not met",
+        "Public safety danger triggers immediate placement"
+      ]
+    },
+    "freshnessScore": {
+      "overnight-emergency": 100,
+      "ageHours": 2,
+      "reason": "Story less than 2 hours old gets maximum freshness"
+    },
+    "aboveLogo": {
+      "storyId": "overnight-emergency",
+      "reason": "Public safety emergency clears absolute gate"
+    },
+    "averageScoreRange": [88, 95],
+    "placementStrategy": "emergency_override"
+  }
+}

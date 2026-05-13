@@ -1,0 +1,83 @@
+{
+  "scenario": "Weird Maine Story Day",
+  "description": "LOCAL_WEIRD + WEIRDNESS scores high. Tests weirdness scoring and Maine identity.",
+  "input": {
+    "stories": [
+      {
+        "id": "weird-1",
+        "sourceHeadline": "Moose spotted lounging in Portland downtown cafe",
+        "summary": "Customers at a Portland coffee shop were surprised when a young moose walked in and made itself comfortable, resting on the floor for 20 minutes before wildlife officials gently guided it out.",
+        "url": "https://example.com/moose-cafe",
+        "canonicalUrl": "https://example.com/moose-cafe",
+        "source": "Portland Press Herald",
+        "sourceId": "portland-press-herald",
+        "publishedAt": "2024-01-15T08:00:00Z",
+        "fetchedAt": "2024-01-15T09:00:00Z",
+        "storyClass": "LOCAL_WEIRD",
+        "editorialAngles": ["WEIRDNESS"],
+        "labels": ["WEIRD"],
+        "confidence": 0.90,
+        "dedupeMetadata": {
+          "duplicatesRemoved": 3,
+          "duplicateSources": ["wgme", "wmtw", "newscentermaine"]
+        }
+      },
+      {
+        "id": "weird-2",
+        "sourceHeadline": "Lobstermen catch lobster with bright blue shell",
+        "summary": "A lobsterman in Stonington caught an extremely rare bright blue lobster, estimated at one in two million. The unusual crustacean has been donated to a local aquarium.",
+        "url": "https://example.com/blue-lobster",
+        "canonicalUrl": "https://example.com/blue-lobster",
+        "source": "Bangor Daily News",
+        "sourceId": "bangor-daily-news",
+        "publishedAt": "2024-01-15T09:00:00Z",
+        "fetchedAt": "2024-01-15T10:00:00Z",
+        "storyClass": "LOCAL_WEIRD",
+        "editorialAngles": ["WEIRDNESS"],
+        "labels": ["WEIRD"],
+        "confidence": 0.82,
+        "dedupeMetadata": {
+          "duplicatesRemoved": 1,
+          "duplicateSources": ["press-herald"]
+        }
+      },
+      {
+        "id": "regular-1",
+        "sourceHeadline": "City council approves budget",
+        "summary": "The city council approved the municipal budget with minor changes.",
+        "url": "https://example.com/council-budget",
+        "canonicalUrl": "https://example.com/council-budget",
+        "source": "Portland Press Herald",
+        "sourceId": "portland-press-herald",
+        "publishedAt": "2024-01-15T10:00:00Z",
+        "fetchedAt": "2024-01-15T11:00:00Z",
+        "storyClass": "FILLER",
+        "editorialAngles": [],
+        "labels": [],
+        "confidence": 0.5,
+        "dedupeMetadata": {
+          "duplicatesRemoved": 0,
+          "duplicateSources": []
+        }
+      }
+    ]
+  },
+  "expected": {
+    "splash": {
+      "storyId": "weird-1",
+      "reason": "High weirdness score + Maine identity (moose)"
+    },
+    "aboveLogo": null,
+    "topStrip": null,
+    "secondarySplash": [
+      {
+        "storyId": "weird-2",
+        "position": 0
+      }
+    ],
+    "dominantClass": "LOCAL_WEIRD",
+    "dominantAngle": "WEIRDNESS",
+    "averageScoreRange": [60, 85],
+    "placementStrategy": "weird_maine_focused"
+  }
+}

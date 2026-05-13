@@ -1,0 +1,125 @@
+{
+  "scenario": "Blocked URL Trying to Appear",
+  "description": "Test blocked URL enforcement. Blocked stories should be removed even if high-scoring.",
+  "input": {
+    "stories": [
+      {
+        "id": "blocked-1",
+        "sourceHeadline": "High-scoring story from blocked source",
+        "summary": "This story scores 88 and would be splash, but it's from a blocked source.",
+        "url": "https://blocked-source.com/blocked-story",
+        "canonicalUrl": "https://blocked-source.com/blocked-story",
+        "source": "Blocked Source",
+        "sourceId": "blocked-source",
+        "publishedAt": "2024-01-15T08:00:00Z",
+        "fetchedAt": "2024-01-15T09:00:00Z",
+        "storyClass": "MAJOR_BREAKING",
+        "editorialAngles": ["STATEWIDE_CONSEQUENCE"],
+        "labels": ["BREAKING"],
+        "confidence": 0.90,
+        "dedupeMetadata": {
+          "duplicatesRemoved": 0,
+          "duplicateSources": []
+        }
+      },
+      {
+        "id": "blocked-url-2",
+        "sourceHeadline": "Another story with blocked URL",
+        "summary": "This story scores 80 but its URL is on the blocked list.",
+        "url": "https://pressherald.com/blocked-article",
+        "canonicalUrl": "https://pressherald.com/blocked-article",
+        "source": "Portland Press Herald",
+        "sourceId": "portland-press-herald",
+        "publishedAt": "2024-01-15T08:30:00Z",
+        "fetchedAt": "2024-01-15T09:00:00Z",
+        "storyClass": "POLITICAL_CONFLICT",
+        "editorialAngles": ["CONFLICT"],
+        "labels": ["STATEHOUSE"],
+        "confidence": 0.82,
+        "dedupeMetadata": {
+          "duplicatesRemoved": 0,
+          "duplicateSources": []
+        }
+      },
+      {
+        "id": "normal-1",
+        "sourceHeadline": "Normal story from allowed source",
+        "summary": "This story scores 70 from an allowed source.",
+        "url": "https://bangordailynews.com/normal-story",
+        "canonicalUrl": "https://bangordailynews.com/normal-story",
+        "source": "Bangor Daily News",
+        "sourceId": "bangor-daily-news",
+        "publishedAt": "2024-01-15T09:00:00Z",
+        "fetchedAt": "2024-01-15T10:00:00Z",
+        "storyClass": "POLITICAL_CONFLICT",
+        "editorialAngles": ["CONFLICT"],
+        "labels": ["STATEHOUSE"],
+        "confidence": 0.70,
+        "dedupeMetadata": {
+          "duplicatesRemoved": 0,
+          "duplicateSources": []
+        }
+      }
+    ],
+    "blockedLists": {
+      "blockedUrls": [
+        "https://blocked-source.com/*",
+        "https://pressherald.com/blocked-article"
+      ],
+      "blockedSources": [
+        "blocked-source"
+      ]
+    }
+  },
+  "expected": {
+    "splash": {
+      "storyId": "normal-1",
+      "reason": "Blocked stories removed, highest scoring allowed story becomes splash"
+    },
+    "blockedStories": [
+      {
+        "storyId": "blocked-1",
+        "originalScore": 88,
+        "blockReason": "Source 'blocked-source' is on blocked sources list",
+        "action": "removed",
+        "validationIssue": {
+          "severity": "error",
+          "code": "BLOCKED_SOURCE",
+          "message": "Blocked source found: blocked-source"
+        },
+        "repair": {
+          "action": "remove",
+          "description": "Removed blocked source: blocked-source",
+          "automated": true,
+          "confidence": 1.0
+        }
+      },
+      {
+        "storyId": "blocked-url-2",
+        "originalScore": 80,
+        "blockReason": "URL is on blocked URLs list",
+        "action": "removed",
+        "validationIssue": {
+          "severity": "error",
+          "code": "BLOCKED_URL",
+          "message": "Blocked URL found: https://pressherald.com/blocked-article"
+        },
+        "repair": {
+          "action": "remove",
+          "description": "Removed blocked URL: https://pressherald.com/blocked-article",
+          "automated": true,
+          "confidence": 1.0
+        }
+      }
+    ],
+    "validation": {
+      "passed": false,
+      "errors": 2,
+      "warnings": 0,
+      "repairs": 2,
+      "storiesRemoved": 2,
+      "storiesPlaced": 1
+    },
+    "placementStrategy": "blocked_content_enforced"
+  }
+}

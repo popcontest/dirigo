@@ -1,0 +1,102 @@
+{
+  "scenario": "Old Story Trying to Remain Splash",
+  "description": "Test slot half-life logic. Previous splash should be replaced only if new story exceeds threshold.",
+  "input": {
+    "stories": [
+      {
+        "id": "old-splash",
+        "sourceHeadline": "Yesterday's major breaking story",
+        "summary": "This was yesterday's splash story. It scored 92 at the time but is now 26 hours old.",
+        "url": "https://example.com/old-splash",
+        "canonicalUrl": "https://example.com/old-splash",
+        "source": "Bangor Daily News",
+        "sourceId": "bangor-daily-news",
+        "publishedAt": "2024-01-14T08:00:00Z",
+        "fetchedAt": "2024-01-14T09:00:00Z",
+        "storyClass": "MAJOR_BREAKING",
+        "editorialAngles": ["STATEWIDE_CONSEQUENCE"],
+        "labels": [],
+        "confidence": 0.85,
+        "dedupeMetadata": {
+          "duplicatesRemoved": 0,
+          "duplicateSources": []
+        },
+        "currentPlacement": {
+          "zone": "ZONE_SPLASH",
+          "position": 0,
+          "placedAt": "2024-01-14T10:00:00Z"
+        }
+      },
+      {
+        "id": "new-challenger-1",
+        "sourceHeadline": "New moderately important story",
+        "summary": "A new story that scores 75. Better than average but not dramatically better than the old splash.",
+        "url": "https://example.com/new-challenger-1",
+        "canonicalUrl": "https://example.com/new-challenger-1",
+        "source": "Portland Press Herald",
+        "sourceId": "portland-press-herald",
+        "publishedAt": "2024-01-15T09:00:00Z",
+        "fetchedAt": "2024-01-15T10:00:00Z",
+        "storyClass": "POLITICAL_CONFLICT",
+        "editorialAngles": ["CONFLICT"],
+        "labels": [],
+        "confidence": 0.70,
+        "dedupeMetadata": {
+          "duplicatesRemoved": 0,
+          "duplicateSources": []
+        }
+      },
+      {
+        "id": "new-challenger-2",
+        "sourceHeadline": "Another new story scoring 72",
+        "summary": "Another decent story but not splash-worthy.",
+        "url": "https://example.com/new-challenger-2",
+        "canonicalUrl": "https://example.com/new-challenger-2",
+        "source": "WGME",
+        "sourceId": "wgme",
+        "publishedAt": "2024-01-15T09:30:00Z",
+        "fetchedAt": "2024-01-15T10:00:00Z",
+        "storyClass": "SCHOOLS_TOWN_HALLS",
+        "editorialAngles": [],
+        "labels": ["SCHOOLS"],
+        "confidence": 0.65,
+        "dedupeMetadata": {
+          "duplicatesRemoved": 0,
+          "duplicateSources": []
+        }
+      }
+    ],
+    "previousEdition": {
+      "splash": {
+        "storyId": "old-splash",
+        "score": 92,
+        "placedAt": "2024-01-14T10:00:00Z"
+      }
+    }
+  },
+  "expected": {
+    "splash": {
+      "storyId": "old-splash",
+      "action": "HELD",
+      "reason": "New challenger score (75) doesn't exceed displacement threshold (+15 from 92 = 107 needed)"
+    },
+    "replacementDecision": {
+      "oldStory": "old-splash",
+      "oldScore": 92,
+      "newChallengerScore": 75,
+      "displacementThreshold": 15,
+      "requiredScore": 107,
+      "decision": "hold",
+      "reason": "Challenger not strong enough to displace splash"
+    },
+    "slotHalfLife": {
+      "zone": "ZONE_SPLASH",
+      "halfLifeRange": "2-6",
+      "storyAgeHours": 26,
+      "exceededHalfLife": true,
+      "eligibleForReplacement": true
+    },
+    "averageScoreRange": [72, 92],
+    "placementStrategy": "splash_stability"
+  }
+}

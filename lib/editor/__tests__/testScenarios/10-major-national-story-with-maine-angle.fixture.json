@@ -1,0 +1,90 @@
+{
+  "scenario": "Major National Story with Maine Angle",
+  "description": "Test NATIONAL_MAINE_ANGLE scoring. National story with Maine connection.",
+  "input": {
+    "stories": [
+      {
+        "id": "national-maine-1",
+        "sourceHeadline": "Maine congressman key player in federal budget negotiations",
+        "summary": "As the federal government hurtles toward a shutdown, Maine's congressional delegation is at the center of negotiations. Representative Jared Golden is threatening to vote against a continuing resolution unless it includes funding for Maine's fishing industry.",
+        "url": "https://example.com/maine-congress-budget",
+        "canonicalUrl": "https://example.com/maine-congress-budget",
+        "source": "Bangor Daily News",
+        "sourceId": "bangor-daily-news",
+        "publishedAt": "2024-01-15T08:00:00Z",
+        "fetchedAt": "2024-01-15T09:00:00Z",
+        "storyClass": "POLITICAL_CONFLICT",
+        "editorialAngles": ["NATIONAL_MAINE_ANGLE", "STATEWIDE_CONSEQUENCE"],
+        "labels": ["BREAKING", "STATEHOUSE"],
+        "confidence": 0.88,
+        "dedupeMetadata": {
+          "duplicatesRemoved": 1,
+          "duplicateSources": ["portland-press-herald"]
+        }
+      },
+      {
+        "id": "national-1",
+        "sourceHeadline": "Federal government shutdown looms",
+        "summary": "Congress is struggling to reach a deal on federal funding before Friday's deadline. A shutdown would halt many government services.",
+        "url": "https://example.com/federal-shutdown",
+        "canonicalUrl": "https://example.com/federal-shutdown",
+        "source": "AP News",
+        "sourceId": "ap-news",
+        "publishedAt": "2024-01-15T07:00:00Z",
+        "fetchedAt": "2024-01-15T09:00:00Z",
+        "storyClass": "FILLER",
+        "editorialAngles": [],
+        "labels": [],
+        "confidence": 0.5,
+        "dedupeMetadata": {
+          "duplicatesRemoved": 0,
+          "duplicateSources": []
+        }
+      },
+      {
+        "id": "local-1",
+        "sourceHeadline": "Portland city council meeting",
+        "summary": "The city council will meet Monday evening.",
+        "url": "https://example.com/council-meeting",
+        "canonicalUrl": "https://example.com/council-meeting",
+        "source": "Portland Press Herald",
+        "sourceId": "portland-press-herald",
+        "publishedAt": "2024-01-15T09:00:00Z",
+        "fetchedAt": "2024-01-15T10:00:00Z",
+        "storyClass": "FILLER",
+        "editorialAngles": [],
+        "labels": [],
+        "confidence": 0.4,
+        "dedupeMetadata": {
+          "duplicatesRemoved": 0,
+          "duplicateSources": []
+        }
+      }
+    ]
+  },
+  "expected": {
+    "splash": {
+      "storyId": "national-maine-1",
+      "reason": "National story with Maine angle scores higher than pure local or national stories"
+    },
+    "aboveLogo": null,
+    "scoring": {
+      "national-maine-1": {
+        "maineRelevanceScore": 100,
+        "impactScore": 85,
+        "urgencyScore": 70,
+        "maineAngleBonus": 15,
+        "reason": "NATIONAL_MAINE_ANGLE provides significant scoring boost"
+      },
+      "national-1": {
+        "maineRelevanceScore": 40,
+        "impactScore": 60,
+        "urgencyScore": 50,
+        "reason": "National story without Maine angle scores lower"
+      }
+    },
+    "dominantAngle": "NATIONAL_MAINE_ANGLE",
+    "averageScoreRange": [60, 85],
+    "placementStrategy": "maine_angle_priority"
+  }
+}

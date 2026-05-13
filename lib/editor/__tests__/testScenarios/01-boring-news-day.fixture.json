@@ -1,0 +1,75 @@
+{
+  "scenario": "Boring News Day",
+  "description": "Low-scoring stories with no clear splash. Tests baseline placement when nothing stands out.",
+  "input": {
+    "stories": [
+      {
+        "id": "story-1",
+        "sourceHeadline": "City Council approves routine budget adjustment",
+        "summary": "The Portland City Council voted 7-2 to approve a minor adjustment to the fiscal year 2024 budget, reallocating funds from the parks department to street maintenance.",
+        "url": "https://example.com/council-budget",
+        "canonicalUrl": "https://example.com/council-budget",
+        "source": "Portland Press Herald",
+        "sourceId": "portland-press-herald",
+        "publishedAt": "2024-01-15T10:00:00Z",
+        "fetchedAt": "2024-01-15T11:00:00Z",
+        "storyClass": "FILLER",
+        "editorialAngles": [],
+        "labels": [],
+        "confidence": 0.6,
+        "dedupeMetadata": {
+          "duplicatesRemoved": 0,
+          "duplicateSources": []
+        }
+      },
+      {
+        "id": "story-2",
+        "sourceHeadline": "Local bakery announces new seasonal menu items",
+        "summary": "A popular bakery in Old Port is adding three new pastries to their menu for spring, including a maple-glazed donut and blueberry scone.",
+        "url": "https://example.com/bakery-menu",
+        "canonicalUrl": "https://example.com/bakery-menu",
+        "source": "Portland Press Herald",
+        "sourceId": "portland-press-herald",
+        "publishedAt": "2024-01-15T09:00:00Z",
+        "fetchedAt": "2024-01-15T11:00:00Z",
+        "storyClass": "SOFT_CLICKABLE",
+        "editorialAngles": [],
+        "labels": [],
+        "confidence": 0.5,
+        "dedupeMetadata": {
+          "duplicatesRemoved": 0,
+          "duplicateSources": []
+        }
+      },
+      {
+        "id": "story-3",
+        "sourceHeadline": "Community garden planning meeting scheduled",
+        "summary": "The West End Neighborhood Association will hold a meeting next week to discuss plans for a new community garden on vacant city property.",
+        "url": "https://example.com/garden-meeting",
+        "canonicalUrl": "https://example.com/garden-meeting",
+        "source": "Portland Press Herald",
+        "sourceId": "portland-press-herald",
+        "publishedAt": "2024-01-15T08:00:00Z",
+        "fetchedAt": "2024-01-15T11:00:00Z",
+        "storyClass": "FILLER",
+        "editorialAngles": [],
+        "labels": [],
+        "confidence": 0.4,
+        "dedupeMetadata": {
+          "duplicatesRemoved": 0,
+          "duplicateSources": []
+        }
+      }
+    ]
+  },
+  "expected": {
+    "splash": {
+      "storyId": "story-1",
+      "reason": "Highest scoring story on a boring day, even though score is low"
+    },
+    "aboveLogo": null,
+    "topStrip": null,
+    "averageScoreRange": [20, 40],
+    "placementStrategy": "baseline"
+  }
+}
