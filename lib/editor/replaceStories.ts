@@ -12,8 +12,8 @@
  * stories when new challengers clearly exceed the current occupants.
  */
 
-import fs from 'fs';
-import path from 'path';
+import * as fs from 'fs';
+import * as path from 'path';
 
 // =============================================================================
 // TYPE DEFINITIONS
@@ -67,6 +67,7 @@ interface CurrentEdition {
     center: Array<{ title: string; stories: PlacedStory[] }>;
     right: Array<{ title: string; stories: PlacedStory[] }>;
   };
+  footerLinks?: PlacedStory[];
 }
 
 interface PlacementRules {
