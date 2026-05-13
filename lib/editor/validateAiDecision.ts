@@ -22,12 +22,9 @@
  * - Returns deterministic placement if validation fails
  */
 
-import fs from 'fs';
-import path from 'path';
+import * as fs from 'fs';
+import * as path from 'path';
 import type {
-  ScoredStory,
-  HomepageEdition,
-  PlacedStory,
   ValidationIssue,
   ValidationRepair,
   ValidationReport,
@@ -35,6 +32,11 @@ import type {
 import * as placeStories from './placeStories';
 import * as editorialMemory from './editorialMemory';
 import * as manualOverrides from './manualOverrides';
+
+// Re-export types from placeStories for consistency
+type ScoredStory = placeStories.ScoredStory;
+type PlacedStory = placeStories.PlacedStory;
+type HomepageEdition = placeStories.HomepageEdition;
 
 // =============================================================================
 // TYPE DEFINITIONS
