@@ -1,0 +1,321 @@
+{
+  "editionTime": "2026-05-13T10:24:45.515Z",
+  "dateLabel": "Wednesday, May 13, 2026",
+  "updateLabel": "6:24 AM EDT",
+  "nextUpdateLabel": "Next update at 7:24 AM EDT",
+  "mastheadNote": null,
+  "aboveLogo": null,
+  "topStrip": null,
+  "splash": null,
+  "secondarySplash": [],
+  "columns": {
+    "left": [
+      {
+        "title": "FRONT PAGE",
+        "stories": [
+          {
+            "storyId": "5badd5be3a2c7180",
+            "sourceHeadline": "Jail, police and unorganized territories push final Aroostook budget up 11%",
+            "displayHeadline": "Jail, police and unorganized territories push final Aroostook budget up 11%",
+            "url": "https://www.bangordailynews.com/2026/05/12/aroostook/aroostook-government/aroostook-county-budget-up-11-percent",
+            "source": "Bangor Daily News",
+            "publishedAt": "2026-05-12T22:46:20.000Z",
+            "fetchedAt": "2026-05-12T23:42:35.504Z",
+            "section": "FRONT PAGE",
+            "labels": [
+              "DEVELOPING"
+            ],
+            "headlineMode": "TAXPAYER_ANGER",
+            "headlineIntensity": 0,
+            "publicNote": null,
+            "imageUrl": null,
+            "score": 50.6,
+            "storyClass": "TAXPAYER_MONEY"
+          },
+          {
+            "storyId": "4f4c0fb2212d4698",
+            "sourceHeadline": "20-year-old killed in Rockport crash",
+            "displayHeadline": "20-year-old killed in Rockport crash",
+            "url": "https://www.bangordailynews.com/2026/05/12/midcoast/midcoast-police-courts/rockport-maine-rockville-street-fatal-crash-taygan-mcallister",
+            "source": "Bangor Daily News",
+            "publishedAt": "2026-05-12T16:54:13.000Z",
+            "fetchedAt": "2026-05-12T23:42:35.504Z",
+            "section": "FRONT PAGE",
+            "labels": [
+              "OBIT"
+            ],
+            "headlineMode": "COMPRESSED",
+            "headlineIntensity": 0,
+            "publicNote": null,
+            "imageUrl": null,
+            "score": 47,
+            "storyClass": "MAJOR_BREAKING"
+          },
+          {
+            "storyId": "e2dc3c99f72e6dfc",
+            "sourceHeadline": "[Mock] Sample story from Maine Public",
+            "displayHeadline": "[Mock] Sample story from Maine Public",
+            "url": "https://www.mainepublic.org/",
+            "source": "Maine Public",
+            "publishedAt": "2026-05-12T23:42:35.898Z",
+            "fetchedAt": "2026-05-12T23:42:35.898Z",
+            "section": "FRONT PAGE",
+            "labels": [],
+            "headlineMode": "COMPRESSED",
+            "headlineIntensity": 0,
+            "publicNote": null,
+            "imageUrl": null,
+            "score": 45.8,
+            "storyClass": "MAINE_IDENTITY"
+          },
+          {
+            "storyId": "6f6170e6698adb3a",
+            "sourceHeadline": "Opponents of Maine transgender sports referendum allege fraud at high-stakes hearing",
+            "displayHeadline": "Opponents of transgender sports referendum alle...",
+            "url": "https://www.bangordailynews.com/2026/05/12/politics/elections/opponents-maine-transgender-referendum-fraud-allegations",
+            "source": "Bangor Daily News",
+            "publishedAt": "2026-05-12T21:58:06.000Z",
+            "fetchedAt": "2026-05-12T23:42:35.504Z",
+            "section": "FRONT PAGE",
+            "labels": [
+              "INVESTIGATIVE",
+              "SPORTS",
+              "DOCUMENTS"
+            ],
+            "headlineMode": "POWER_CONFLICT",
+            "headlineIntensity": 0,
+            "publicNote": null,
+            "imageUrl": null,
+            "score": 44,
+            "storyClass": "POLITICAL_CONFLICT"
+          },
+          {
+            "storyId": "d91fac535405ae55",
+            "sourceHeadline": "Former Maine prison official sentenced to 5 years in prison for taking bribe",
+            "displayHeadline": "Former prison sentenced to 5 years in prison for taking bribe",
+            "url": "https://www.bangordailynews.com/2026/05/12/bangor/bangor-police-courts/former-maine-prison-official-5-years-in-prison-taking-bribe",
+            "source": "Bangor Daily News",
+            "publishedAt": "2026-05-12T20:37:21.000Z",
+            "fetchedAt": "2026-05-12T23:42:35.504Z",
+            "section": "FRONT PAGE",
+            "labels": [
+              "DEVELOPING"
+            ],
+            "headlineMode": "COMPRESSED",
+            "headlineIntensity": 0,
+            "publicNote": null,
+            "imageUrl": null,
+            "score": 40.2,
+            "storyClass": "COURTS_COPS"
+          }
+        ]
+      },
+      {
+        "title": "AUGUSTA",
+        "stories": [
+          {
+            "storyId": "8e4b6c67cd2815bf",
+            "sourceHeadline": "[Mock] Sample story from Maine.gov News",
+            "displayHeadline": "[Mock] Sample story from Maine.gov News",
+            "url": "https://www.maine.gov/",
+            "source": "Maine.gov News",
+            "publishedAt": "2026-05-12T23:42:36.666Z",
+            "fetchedAt": "2026-05-12T23:42:36.666Z",
+            "section": "AUGUSTA",
+            "labels": [
+              "STATEHOUSE"
+            ],
+            "headlineMode": "COMPRESSED",
+            "headlineIntensity": 0,
+            "publicNote": null,
+            "imageUrl": null,
+            "score": 50.8,
+            "storyClass": "MAINE_IDENTITY"
+          }
+        ]
+      },
+      {
+        "title": "CAPE / PORTLAND / SOUTHERN MAINE",
+        "stories": [
+          {
+            "storyId": "0f7715ab4b66dec3",
+            "sourceHeadline": "Death Notice: Rebecca Mae Silver",
+            "displayHeadline": "Death Notice: Rebecca Mae Silver",
+            "url": "https://www.pressherald.com/2026/05/12/obituaryrebecca-mae-silver",
+            "source": "Portland Press Herald",
+            "publishedAt": "2026-05-12T05:01:01.000Z",
+            "fetchedAt": "2026-05-12T23:42:35.667Z",
+            "section": "CAPE / PORTLAND / SOUTHERN MAINE",
+            "labels": [
+              "OBIT"
+            ],
+            "headlineMode": "COMPRESSED",
+            "headlineIntensity": 0,
+            "publicNote": null,
+            "imageUrl": null,
+            "score": 46.8,
+            "storyClass": "MAJOR_BREAKING"
+          },
+          {
+            "storyId": "d17da0a87d501a86",
+            "sourceHeadline": "Death Notice: William N. Bentley",
+            "displayHeadline": "Death Notice: William N. Bentley",
+            "url": "https://www.pressherald.com/2026/05/12/obituarywilliam-n-bentley",
+            "source": "Portland Press Herald",
+            "publishedAt": "2026-05-12T05:01:01.000Z",
+            "fetchedAt": "2026-05-12T23:42:35.667Z",
+            "section": "CAPE / PORTLAND / SOUTHERN MAINE",
+            "labels": [
+              "OBIT"
+            ],
+            "headlineMode": "COMPRESSED",
+            "headlineIntensity": 0,
+            "publicNote": null,
+            "imageUrl": null,
+            "score": 44,
+            "storyClass": "MAJOR_BREAKING"
+          },
+          {
+            "storyId": "2baec71bdca8e54a",
+            "sourceHeadline": "What Susan Collins did and didn’t ask Pete Hegseth",
+            "displayHeadline": "What Susan Collins did and didn’t ask Pete Hegseth",
+            "url": "https://www.pressherald.com/2026/05/12/what-susan-collins-did-and-didnt-ask-pete-hegseth",
+            "source": "Portland Press Herald",
+            "publishedAt": "2026-05-12T18:23:24.000Z",
+            "fetchedAt": "2026-05-12T23:42:35.667Z",
+            "section": "CAPE / PORTLAND / SOUTHERN MAINE",
+            "labels": [],
+            "headlineMode": "POWER_CONFLICT",
+            "headlineIntensity": 0,
+            "publicNote": null,
+            "imageUrl": null,
+            "score": 42.8,
+            "storyClass": "POLITICAL_CONFLICT"
+          },
+          {
+            "storyId": "f5faeaad47c3d4e1",
+            "sourceHeadline": "Saco approves $44 million municipal budget",
+            "displayHeadline": "Saco approves $44 million municipal budget",
+            "url": "https://www.pressherald.com/2026/05/12/saco-approves-44-million-municipal-budget",
+            "source": "Portland Press Herald",
+            "publishedAt": "2026-05-12T12:45:29.000Z",
+            "fetchedAt": "2026-05-12T23:42:35.667Z",
+            "section": "CAPE / PORTLAND / SOUTHERN MAINE",
+            "labels": [],
+            "headlineMode": "TAXPAYER_ANGER",
+            "headlineIntensity": 0,
+            "publicNote": null,
+            "imageUrl": null,
+            "score": 38.8,
+            "storyClass": "TAXPAYER_MONEY"
+          },
+          {
+            "storyId": "d3cdcedff1f05213",
+            "sourceHeadline": "4 economic goals Maine business leaders want the state to reach by 2035",
+            "displayHeadline": "4 economic goals business leaders want the to reach by 2035",
+            "url": "https://www.pressherald.com/2026/05/12/4-economic-goals-maine-business-leaders-want-the-state-to-reach-by-2035",
+            "source": "Portland Press Herald",
+            "publishedAt": "2026-05-12T21:27:51.000Z",
+            "fetchedAt": "2026-05-12T23:42:35.667Z",
+            "section": "CAPE / PORTLAND / SOUTHERN MAINE",
+            "labels": [
+              "INVESTIGATIVE",
+              "DOCUMENTS"
+            ],
+            "headlineMode": "COMPRESSED",
+            "headlineIntensity": 0,
+            "publicNote": null,
+            "imageUrl": null,
+            "score": 31.8,
+            "storyClass": "MAINE_IDENTITY"
+          },
+          {
+            "storyId": "66660947a162aaa3",
+            "sourceHeadline": "Trying to persuade voters by mail? Beware. | Opinion",
+            "displayHeadline": "Trying to persuade voters by mail? Beware. | Op...",
+            "url": "https://www.pressherald.com/2026/05/12/trying-to-persuade-voters-by-mail-beware-opinion",
+            "source": "Portland Press Herald",
+            "publishedAt": "2026-05-12T08:02:00.000Z",
+            "fetchedAt": "2026-05-12T23:42:35.667Z",
+            "section": "CAPE / PORTLAND / SOUTHERN MAINE",
+            "labels": [
+              "OPINION"
+            ],
+            "headlineMode": "POWER_CONFLICT",
+            "headlineIntensity": 0,
+            "publicNote": null,
+            "imageUrl": null,
+            "score": 31.8,
+            "storyClass": "POLITICAL_CONFLICT"
+          },
+          {
+            "storyId": "0304fa77446177da",
+            "sourceHeadline": "Not interested in ICE protester arrests | Letter",
+            "displayHeadline": "Not interested in ICE protester arrests | Letter",
+            "url": "https://www.pressherald.com/2026/05/12/not-interested-in-ice-protester-arrests-letter",
+            "source": "Portland Press Herald",
+            "publishedAt": "2026-05-12T08:00:00.000Z",
+            "fetchedAt": "2026-05-12T23:42:35.667Z",
+            "section": "CAPE / PORTLAND / SOUTHERN MAINE",
+            "labels": [
+              "INVESTIGATIVE",
+              "OPINION",
+              "CULTURE",
+              "DOCUMENTS"
+            ],
+            "headlineMode": "COMPRESSED",
+            "headlineIntensity": 0,
+            "publicNote": null,
+            "imageUrl": null,
+            "score": 31.7,
+            "storyClass": "MAINE_IDENTITY"
+          },
+          {
+            "storyId": "5faf79cafc1e37d7",
+            "sourceHeadline": "We interviewed the Maine governor candidates. Here’s what they said.",
+            "displayHeadline": "We interviewed the governor candidates. Here’s ...",
+            "url": "https://www.pressherald.com/2026/05/11/we-interviewed-the-maine-governor-candidates-heres-what-they-said",
+            "source": "Portland Press Herald",
+            "publishedAt": "2026-05-11T22:00:00.000Z",
+            "fetchedAt": "2026-05-12T23:42:35.667Z",
+            "section": "CAPE / PORTLAND / SOUTHERN MAINE",
+            "labels": [],
+            "headlineMode": "POWER_CONFLICT",
+            "headlineIntensity": 0,
+            "publicNote": null,
+            "imageUrl": null,
+            "score": 30.8,
+            "storyClass": "POLITICAL_CONFLICT"
+          }
+        ]
+      },
+      {
+        "title": "DOCUMENTS / AGENDAS",
+        "stories": []
+      }
+    ],
+    "center": [
+      {
+        "title": "NATIONAL STORIES WITH MAINE ANGLE",
+        "stories": []
+      }
+    ],
+    "right": [
+      {
+        "title": "WEIRD MAINE",
+        "stories": []
+      },
+      {
+        "title": "OPINION",
+        "stories": []
+      },
+      {
+        "title": "OBITS",
+        "stories": []
+      }
+    ]
+  },
+  "footerLinks": [],
+  "editorialSummary": "No above-logo emergency (No story clears above-logo absolute gate (finalScore≥95, urgency≥90, impact≥85, confidence≥90, legalRisk≤30, and allowed class)). No top-strip (No story meets top-strip criteria (major alert with score≥80, urgency≥75)).",
+  "archivePath": "/archive/2026-05-13/6"
+}

@@ -39,7 +39,7 @@ interface PinnedColumnStory extends PinnedStory {
   position: number;
 }
 
-interface ManualOverrideConfig {
+export interface ManualOverrideConfig {
   pinnedSplash: PinnedStory | null;
   pinnedAboveLogo: PinnedStory | null;
   pinnedTopStrip: PinnedStory | null;

@@ -148,7 +148,7 @@ interface CurrentEdition {
   };
 }
 
-interface PlacementResult {
+export interface PlacementResult {
   edition: HomepageEdition;
   decisions: {
     aboveLogo: { story: ScoredStory | null; reason: string };
@@ -161,7 +161,6 @@ interface PlacementResult {
       right: { story: ScoredStory | null; reason: string };
     };
   };
-  usedStoryIds: Set<string>;
 }
 
 // =============================================================================
@@ -588,19 +587,23 @@ function selectColumnLeads(
   };
 }
 
+interface SectionColumns {
+  left: Array<{ title: string; stories: PlacedStory[] }>;
+  center: Array<{ title: string; stories: PlacedStory[] }>;
+  right: Array<{ title: string; stories: PlacedStory[] }>;
+}
+
 function fillSections(
   stories: ScoredStory[],
   sections: SectionConfig[],
   placedStories: PlacedStory[],
   usedIds: Set<string>
-): Array<{
-  title: string;
-  stories: PlacedStory[];
-}> {
-  const filled: Array<{
-    title: string;
-    stories: PlacedStory[];
-  }> = [];
+): SectionColumns {
+  const result: SectionColumns = {
+    left: [],
+    center: [],
+    right: [],
+  };
 
   // Group by column
   const byColumn = {
@@ -794,7 +797,6 @@ export function placeStories(): PlacementResult {
       secondarySplash: secondarySplashDecision,
       columnLeads: columnLeadsDecision,
     },
-    usedIds,
   };
 }
 

@@ -1,0 +1,42 @@
+{
+  "totalProcessed": 55,
+  "classificationBreakdown": {
+    "TAXPAYER_MONEY": 4,
+    "POLITICAL_CONFLICT": 6,
+    "COURTS_COPS": 5,
+    "MAINE_IDENTITY": 17,
+    "FILLER": 5,
+    "MAJOR_BREAKING": 3,
+    "SOFT_CLICKABLE": 6,
+    "INSTITUTIONAL_FAILURE": 1,
+    "ELITE_CLASS_FRICTION": 1,
+    "OPINION": 5,
+    "SCHOOLS_TOWN_HALLS": 1,
+    "LOCAL_WEIRD": 1
+  },
+  "averageConfidence": 79,
+  "labelDistribution": {
+    "DEVELOPING": 3,
+    "INVESTIGATIVE": 4,
+    "SPORTS": 10,
+    "DOCUMENTS": 5,
+    "ALERT": 1,
+    "CULTURE": 10,
+    "OBIT": 6,
+    "STATEHOUSE": 6,
+    "BREAKING": 1,
+    "OPINION": 9,
+    "EXPLAIN": 1
+  },
+  "angleDistribution": {
+    "FOLLOW_THE_MONEY": 9,
+    "PUBLIC_SAFETY": 13,
+    "HUMAN_INTEREST": 15,
+    "GOVERNMENT_OVERREACH": 14,
+    "LOCAL_REBELLION": 2,
+    "DOCUMENT_TRAIL": 5,
+    "ACCOUNTABILITY": 2,
+    "ENVIRONMENTAL": 6,
+    "TAXPAYER_ANGER": 3
+  }
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "clusterId": "6ccd2eaaaeac1167",
+    "leadStoryId": "6ccd2eaaaeac1167",
+    "storyIds": [
+      "6ccd2eaaaeac1167",
+      "f3678c83e7a66abc"
+    ],
+    "topic": "umaine",
+    "isDeveloping": false,
+    "clusterScore": 0,
+    "reason": "shared location: Portland; shared organization: UMaine; shared topic: sports"
+  },
+  {
+    "clusterId": "35d98e0b342b2af9",
+    "leadStoryId": "35d98e0b342b2af9",
+    "storyIds": [
+      "9a870aba518c17d3",
+      "35d98e0b342b2af9"
+    ],
+    "topic": "boys",
+    "isDeveloping": false,
+    "clusterScore": 0,
+    "reason": "shared locations: Falmouth, Yarmouth; shared topics: sports, politics"
+  },
+  {
+    "clusterId": "0688ed2ee6e51750",
+    "leadStoryId": "0688ed2ee6e51750",
+    "storyIds": [
+      "0688ed2ee6e51750",
+      "4a87333b6bb5eafe"
+    ],
+    "topic": "budget",
+    "isDeveloping": false,
+    "clusterScore": 0,
+    "reason": "shared locations: Brunswick, Cumberland; shared organization: Town Council; shared topics: politics, government"
+  }
+]

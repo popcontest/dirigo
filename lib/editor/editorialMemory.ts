@@ -52,7 +52,7 @@ interface ManualEditorialAction {
   timestamp: string;
 }
 
-interface EditorialMemoryState {
+export interface EditorialMemoryState {
   date: string;
   splashedStories: StoryTimestamp[];
   aboveLogoStories: StoryTimestamp[];

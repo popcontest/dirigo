@@ -543,7 +543,7 @@ export function replaceStories(newStories: ScoredStory[]): ReplacementResult {
     ...currentEdition.columns.left.flatMap((section) => section.stories),
     ...currentEdition.columns.center.flatMap((section) => section.stories),
     ...currentEdition.columns.right.flatMap((section) => section.stories),
-    ...currentEdition.footerLinks,
+    ...(currentEdition.footerLinks ?? []),
   ].filter((s): s is PlacedStory => s !== null);
 
   const processedStoryIds = new Set([

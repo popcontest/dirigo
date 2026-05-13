@@ -143,9 +143,9 @@ function loadCurrentEdition(): HomepageEdition | null {
   }
 
   const data = fs.readFileSync(currentPath, 'utf-8');
-  const edition = JSON.parse(data) as HomepageEdition;
+  const edition = JSON.parse(data) as HomepageEdition & { editionTime?: string };
 
-  console.log(`[AiEditor] Loaded current edition from ${edition.editionTime}`);
+  console.log(`[AiEditor] Loaded current edition from ${edition.editionTime || edition.edition}`);
 
   return edition;
 }
