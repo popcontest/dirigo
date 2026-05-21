@@ -77,6 +77,14 @@ interface ValidationResult {
   missingSource: number;
   distinctSources: number;
   duplicateUrls: number;
+  belowThreshold70: number;
+  belowThreshold50: number;
+  maineRelevanceCheck: {
+    allStoriesAbove70: boolean;
+    averageScore: number;
+    minScore: number;
+    maxScore: number;
+  };
   passed: boolean;
 }
 
@@ -145,16 +153,33 @@ function validateEdition(edition: HomepageEdition): ValidationResult {
   const distinctSources = new Set(allStories.map(s => s.source).filter(Boolean)).size;
   const duplicateUrls = urls.length - new Set(urls).size;
 
+  // Maine relevance validation (check maineRelevanceScore if available)
+  const scores = allStories
+    .map(s => s.score)
+    .filter(s => s !== undefined && s !== null && typeof s === 'number') as number[];
+
+  const belowThreshold70 = scores.filter(s => s < 70).length;
+  const belowThreshold50 = scores.filter(s => s < 50).length;
+  const allStoriesAbove70 = belowThreshold70 === 0 && scores.length > 0;
+
+  const maineRelevanceCheck = {
+    allStoriesAbove70,
+    averageScore: scores.length > 0 ? Math.round(scores.reduce((a, b) => a + b, 0) / scores.length) : 0,
+    minScore: scores.length > 0 ? Math.min(...scores) : 0,
+    maxScore: scores.length > 0 ? Math.max(...scores) : 0
+  };
+
   // Live mode requirements
   const isLive = edition.siteMode === 'live' && !edition.isSampleData;
   const hasMinimumStories = valid >= 10;
   const hasMinimumSources = distinctSources >= 3;
   const noPlaceholders = placeholder === 0;
   const noInvalid = invalid === 0;
+  const allScoresAbove70 = allStoriesAbove70 || scores.length === 0; // Pass if no scores available
 
-  const passed = isLive && hasMinimumStories && hasMinimumSources && noPlaceholders && noInvalid;
+  const passed = isLive && hasMinimumStories && hasMinimumSources && noPlaceholders && noInvalid && allScoresAbove70;
 
-  return { valid, invalid, placeholder, missingSource, distinctSources, duplicateUrls, passed };
+  return { valid, invalid, placeholder, missingSource, distinctSources, duplicateUrls, belowThreshold70, belowThreshold50, maineRelevanceCheck, passed };
 }
 
 // =============================================================================
@@ -275,6 +300,12 @@ async function stage5_ValidateLinks(): Promise<ValidationResult | null> {
     console.log(`  Missing source: ${result.missingSource}`);
     console.log(`  Distinct sources: ${result.distinctSources}`);
     console.log(`  Duplicate URLs: ${result.duplicateUrls}`);
+    console.log(`  Stories below 70 score: ${result.belowThreshold70}`);
+    console.log(`  Stories below 50 score: ${result.belowThreshold50}`);
+    console.log(`  All stories ≥ 70: ${result.maineRelevanceCheck.allStoriesAbove70 ? '✓' : '✗'}`);
+    console.log(`  Average score: ${result.maineRelevanceCheck.averageScore}`);
+    console.log(`  Min score: ${result.maineRelevanceCheck.minScore}`);
+    console.log(`  Max score: ${result.maineRelevanceCheck.maxScore}`);
 
     if (result.passed) {
       console.log('✓ Validation PASSED');
@@ -470,8 +501,11 @@ async function main() {
 
   if (!validationResult.passed) {
     console.error('\n✗ VALIDATION FAILED - Edition does not meet live requirements');
-    console.error('  Requirements: 10+ valid stories, 3+ sources, 0 placeholders, 0 invalid');
+    console.error('  Requirements: 10+ valid stories, 3+ sources, 0 placeholders, 0 invalid, all stories ≥ 70');
     console.error(`  Got: ${validationResult.valid} valid, ${validationResult.distinctSources} sources, ${validationResult.placeholder} placeholders, ${validationResult.invalid} invalid`);
+    if (!validationResult.maineRelevanceCheck.allStoriesAbove70) {
+      console.error(`  Maine relevance: ${validationResult.belowThreshold70} stories below 70 threshold`);
+    }
 
     if (previousEdition) {
       console.log('  Restoring previous edition...');
