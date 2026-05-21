@@ -232,7 +232,7 @@ function scoreMaineRelevance(story: ScoredStory): MaineRelevanceResult {
   if (sourceConfig) {
     switch (sourceConfig.sourceScope) {
       case "maine_local":
-        score += 30;
+        score += 25; // Reduced from 30 (require entity match)
         reasons.push("Maine local source");
         break;
       case "maine_official":
@@ -244,11 +244,12 @@ function scoreMaineRelevance(story: ScoredStory): MaineRelevanceResult {
         reasons.push("Maine weather source");
         break;
       case "new_england":
-        score += 10;
+        score += 5; // Reduced from 10 (require Maine entity)
         reasons.push("New England source");
         break;
       case "national":
-        // National sources start at 0 and need Maine entities
+        score += 0; // National sources start at 0, need Maine entities
+        reasons.push("National source (requires Maine entity match)");
         break;
       default:
         break;
@@ -333,9 +334,11 @@ function scoreMaineRelevance(story: ScoredStory): MaineRelevanceResult {
   // 13. Apply source-specific rules
   if (sourceConfig && sourceConfig.requiresMaineEntityMatch) {
     // If source requires Maine entity match and we don't have one, heavily penalize
-    if (stateTermMatches === 0 && cityMatches === 0 && countyMatches === 0) {
-      score = Math.max(0, score - 50);
-      reasons.push("National source without Maine entity - penalized");
+    const hasMaineEntity = stateTermMatches > 0 || cityMatches > 0 || countyMatches > 0 || institutionMatches > 0;
+
+    if (!hasMaineEntity) {
+      score = Math.max(0, score - 60); // Increased penalty from 50
+      reasons.push("Source requires Maine entity match - none found");
       relevanceStatus = "not_maine";
     }
   }
