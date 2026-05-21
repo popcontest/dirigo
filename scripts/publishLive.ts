@@ -175,54 +175,63 @@ async function main() {
     columns: {
       left: {
         title: "SOUTHERN MAINE",
-        stories: topStories.slice(10, 25).map(story => ({
-          storyId: story.id,
-          sourceHeadline: story.sourceHeadline,
-          displayHeadline: generateHeadline(story),
-          url: story.url,
-          source: story.source,
-          publishedAt: story.publishedAt || new Date().toISOString(),
-          fetchedAt: story.fetchedAt,
-          section: story.section,
-          labels: story.labels,
-          score: 0,
-          storyClass: story.storyClass,
-          linkTreatment: "NORMAL" as const
-        }))
+        stories: topStories
+          .filter(s => s.editorialSection === "SOUTHERN_MAINE" || s.editorialSection === "FRONT_PAGE")
+          .slice(0, 20)
+          .map(story => ({
+            storyId: story.id,
+            sourceHeadline: story.sourceHeadline,
+            displayHeadline: generateHeadline(story),
+            url: story.url,
+            source: story.source,
+            publishedAt: story.publishedAt || new Date().toISOString(),
+            fetchedAt: story.fetchedAt,
+            section: story.section,
+            labels: story.labels,
+            score: 0,
+            storyClass: story.storyClass,
+            linkTreatment: "NORMAL" as const
+          }))
       },
       center: {
         title: "CENTRAL & NORTHERN MAINE",
-        stories: topStories.slice(25, 40).map(story => ({
-          storyId: story.id,
-          sourceHeadline: story.sourceHeadline,
-          displayHeadline: generateHeadline(story),
-          url: story.url,
-          source: story.source,
-          publishedAt: story.publishedAt || new Date().toISOString(),
-          fetchedAt: story.fetchedAt,
-          section: story.section,
-          labels: story.labels,
-          score: 0,
-          storyClass: story.storyClass,
-          linkTreatment: "NORMAL" as const
-        }))
+        stories: topStories
+          .filter(s => s.editorialSection === "CENTRAL_MAINE" || s.editorialSection === "BANGOR_NORTHERN_MAINE" || s.editorialSection === "MIDCOAST")
+          .slice(0, 20)
+          .map(story => ({
+            storyId: story.id,
+            sourceHeadline: story.sourceHeadline,
+            displayHeadline: generateHeadline(story),
+            url: story.url,
+            source: story.source,
+            publishedAt: story.publishedAt || new Date().toISOString(),
+            fetchedAt: story.fetchedAt,
+            section: story.section,
+            labels: story.labels,
+            score: 0,
+            storyClass: story.storyClass,
+            linkTreatment: "NORMAL" as const
+          }))
       },
       right: {
         title: "STATEHOUSE & COURTS",
-        stories: topStories.slice(40, 50).map(story => ({
-          storyId: story.id,
-          sourceHeadline: story.sourceHeadline,
-          displayHeadline: generateHeadline(story),
-          url: story.url,
-          source: story.source,
-          publishedAt: story.publishedAt || new Date().toISOString(),
-          fetchedAt: story.fetchedAt,
-          section: story.section,
-          labels: story.labels,
-          score: 0,
-          storyClass: story.storyClass,
-          linkTreatment: "NORMAL" as const
-        }))
+        stories: topStories
+          .filter(s => s.editorialSection === "AUGUSTA_STATEHOUSE" || s.editorialSection === "COURTS_COPS" || s.editorialSection === "WEATHER_POWER")
+          .slice(0, 15)
+          .map(story => ({
+            storyId: story.id,
+            sourceHeadline: story.sourceHeadline,
+            displayHeadline: generateHeadline(story),
+            url: story.url,
+            source: story.source,
+            publishedAt: story.publishedAt || new Date().toISOString(),
+            fetchedAt: story.fetchedAt,
+            section: story.section,
+            labels: story.labels,
+            score: 0,
+            storyClass: story.storyClass,
+            linkTreatment: "NORMAL" as const
+          }))
       }
     }
   };
