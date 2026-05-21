@@ -485,7 +485,7 @@ async function main() {
   }
 
   // Validate generated edition
-  const validationResult = await stage6_ValidateLinks();
+  const validationResult = await stage5_ValidateLinks();
 
   if (!validationResult) {
     console.error('\n✗ VALIDATION ERROR - Could not validate edition');
