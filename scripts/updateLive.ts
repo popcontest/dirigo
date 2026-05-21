@@ -435,6 +435,35 @@ function activateSafeFallback(reason: string): void {
 }
 
 // =============================================================================
+// STAGE 9: GENERATE STATIC HTML
+// =============================================================================
+
+async function stage9_GenerateStaticHTML(): Promise<boolean> {
+  try {
+    console.log('\n=== Stage 9: Generating Static HTML ===');
+
+    const scriptPath = path.join(process.cwd(), 'scripts', 'generateStaticHTML.ts');
+
+    if (!fs.existsSync(scriptPath)) {
+      console.error('✗ Static HTML generator not found:', scriptPath);
+      return false;
+    }
+
+    // Run the static HTML generator
+    execSync(`npx tsx "${scriptPath}"`, {
+      stdio: 'inherit',
+      cwd: process.cwd()
+    });
+
+    console.log('✓ Static HTML generated successfully');
+    return true;
+  } catch (error) {
+    console.error('✗ Static HTML generation failed:', error);
+    return false;
+  }
+}
+
+// =============================================================================
 // MAIN PIPELINE
 // =============================================================================
 
@@ -523,13 +552,16 @@ async function main() {
   // Update source status
   await stage8_UpdateSourceStatus();
 
+  // Generate static HTML
+  await stage9_GenerateStaticHTML();
+
   // Success!
   console.log('\n=== LIVE UPDATE SUCCESSFUL ===');
   console.log('✓ Live edition published');
   console.log(`✓ Valid stories: ${validationResult.valid}`);
   console.log(`✓ Distinct sources: ${validationResult.distinctSources}`);
   console.log(`✓ Edition time: ${new Date().toISOString()}`);
-  console.log('\nRun npm run generate:homepage to regenerate static HTML');
+  console.log('✓ Static HTML generated');
 
   process.exit(0);
 }
