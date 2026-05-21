@@ -190,7 +190,8 @@ async function main() {
             labels: story.labels,
             score: 0,
             storyClass: story.storyClass,
-            linkTreatment: "NORMAL" as const
+            linkTreatment: "NORMAL" as const,
+            editorialSection: story.editorialSection
           }))
       },
       center: {
@@ -210,7 +211,8 @@ async function main() {
             labels: story.labels,
             score: 0,
             storyClass: story.storyClass,
-            linkTreatment: "NORMAL" as const
+            linkTreatment: "NORMAL" as const,
+            editorialSection: story.editorialSection
           }))
       },
       right: {
@@ -230,7 +232,8 @@ async function main() {
             labels: story.labels,
             score: 0,
             storyClass: story.storyClass,
-            linkTreatment: "NORMAL" as const
+            linkTreatment: "NORMAL" as const,
+            editorialSection: story.editorialSection
           }))
       }
     }
