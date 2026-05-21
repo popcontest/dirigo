@@ -222,6 +222,21 @@ async function stage4_ScoreMaineRelevance(): Promise<boolean> {
 }
 
 /**
+ * Stage 4.5: Assign Editorial Sections
+ */
+async function stage4_5_AssignSections(): Promise<boolean> {
+  console.log('\n=== Stage 4.5: Assign Editorial Sections ===');
+  try {
+    execSync('npx tsx scripts/assignEditorialSections.ts', { stdio: 'inherit' });
+    console.log('✓ Editorial section assignment complete');
+    return true;
+  } catch (error) {
+    console.error('✗ Editorial section assignment failed');
+    return false;
+  }
+}
+
+/**
  * Stage 5: Generate Live Edition
  */
 async function stage5_GenerateLiveEdition(): Promise<boolean> {
@@ -421,6 +436,7 @@ async function main() {
     await stage2_Normalize(),
     await stage3_Dedupe(),
     await stage4_ScoreMaineRelevance(),
+    await stage4_5_AssignSections(),
     await stage5_GenerateLiveEdition(),
   ];
 
