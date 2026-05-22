@@ -66,17 +66,17 @@ function generateHTML(edition: Edition): string {
 
   const renderColumn = (columnData: { title: string; stories: Story[] }) => `
     <div style="border-left: 1px solid #999; padding-left: 16px;">
-      <div style="font-size: 12px; font-weight: bold; margin-bottom: 12px; color: #666;">${columnData.title}</div>
+      <div class="section-title">${columnData.title}</div>
       ${columnData.stories.map(story => renderStory(story)).join('')}
     </div>
   `;
 
   const renderSourceRoll = () => `
-    <div style="margin-top: 40px; padding-top: 20px; border-top: 3px double #999;">
-      <div style="font-size: 12px; font-weight: bold; margin-bottom: 12px; color: #666;">MAINE SOURCES</div>
-      <div style="display: flex; flex-wrap: wrap; gap: 8px;">
+    <div class="source-roll">
+      <div class="title">Maine Sources We Follow</div>
+      <div class="sources">
         ${maineSources ? maineSources.map(source => `
-          <a href="${source.url}" style="font-size: 11px; color: #666; text-decoration: none;">${source.name}</a>
+          <a href="${source.url}">${source.name}</a>
         `).join(' • ') : 'Loading sources...'}
       </div>
     </div>
@@ -113,27 +113,67 @@ function generateHTML(edition: Edition): string {
 
     .header {
       text-align: center;
-      padding: 20px 0;
-      border-bottom: 2px solid #000;
-      margin-bottom: 20px;
+      padding: 30px 0;
+      border-bottom: 3px double #000;
+      margin-bottom: 25px;
+      position: relative;
+    }
+
+    .logo {
+      width: 120px;
+      height: 120px;
+      margin: 0 auto 15px;
+      background: linear-gradient(135deg, #1e3a5f 0%, #2c5282 100%);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+    }
+
+    .logo::before {
+      content: 'DR';
+      font-size: 48px;
+      font-weight: bold;
+      color: #fff;
+      letter-spacing: 2px;
+    }
+
+    .logo::after {
+      content: '';
+      position: absolute;
+      width: 140px;
+      height: 140px;
+      border: 3px solid #2c5282;
+      border-radius: 50%;
     }
 
     .header h1 {
-      font-size: 48px;
-      font-weight: bold;
-      letter-spacing: 2px;
+      font-size: 52px;
+      font-weight: 900;
+      letter-spacing: 4px;
       margin-bottom: 8px;
+      color: #000;
+      text-transform: uppercase;
+    }
+
+    .header .tagline {
+      font-size: 14px;
+      color: #666;
+      font-style: italic;
+      margin-bottom: 5px;
     }
 
     .header .date {
-      font-size: 12px;
-      color: #666;
+      font-size: 13px;
+      color: #999;
+      font-weight: 500;
     }
 
     .top-story {
-      margin-bottom: 30px;
-      padding-bottom: 20px;
-      border-bottom: 2px solid #999;
+      margin-bottom: 35px;
+      padding-bottom: 25px;
+      border-bottom: 3px double #999;
     }
 
     .three-columns {
@@ -154,6 +194,17 @@ function generateHTML(edition: Edition): string {
       padding-right: 0;
     }
 
+    .section-title {
+      font-size: 13px;
+      font-weight: bold;
+      margin-bottom: 15px;
+      color: #2c5282;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      border-bottom: 2px solid #2c5282;
+      padding-bottom: 5px;
+    }
+
     a {
       text-decoration: none;
       color: #000;
@@ -161,6 +212,32 @@ function generateHTML(edition: Edition): string {
 
     a:hover {
       text-decoration: underline;
+      color: #2c5282;
+    }
+
+    .source-roll {
+      margin-top: 50px;
+      padding: 25px 0;
+      border-top: 3px double #999;
+      border-bottom: 3px double #999;
+      background: #f8f9fa;
+    }
+
+    .source-roll .title {
+      font-size: 13px;
+      font-weight: bold;
+      margin-bottom: 15px;
+      color: #2c5282;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      text-align: center;
+    }
+
+    .source-roll .sources {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      justify-content: center;
     }
 
     .footer {
@@ -180,13 +257,34 @@ function generateHTML(edition: Edition): string {
         padding-left: 0 !important;
         margin-bottom: 20px;
       }
+
+      .header h1 {
+        font-size: 36px;
+        letter-spacing: 2px;
+      }
+
+      .logo {
+        width: 80px;
+        height: 80px;
+      }
+
+      .logo::before {
+        font-size: 32px;
+      }
+
+      .logo::after {
+        width: 100px;
+        height: 100px;
+      }
     }
   </style>
 </head>
 <body>
   <div class="container">
     <div class="header">
-      <h1>DIRIGO REPORT</h1>
+      <div class="logo"></div>
+      <h1>Dirigo Report</h1>
+      <div class="tagline">Narrower than the internet and sharper than local news</div>
       <div class="date">${editionDate}</div>
     </div>
 
