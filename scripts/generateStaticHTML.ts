@@ -93,7 +93,7 @@ function generateHTML(edition: Edition): string {
     }
 
     body {
-      font-family: 'Courier New', Courier, monospace;
+      font-family: Arial, Helvetica, sans-serif;
       font-size: 11px;
       line-height: 1.3;
       color: #000;
@@ -109,21 +109,49 @@ function generateHTML(edition: Edition): string {
 
     .header {
       text-align: center;
-      padding: 15px 0;
+      padding: 10px 0 15px 0;
       border-bottom: 2px solid #000;
-      margin-bottom: 20px;
+      margin-bottom: 15px;
+    }
+
+    .logo {
+      width: 100px;
+      height: 100px;
+      margin: 0 auto 10px;
+      background: linear-gradient(to bottom, #d32f2f, #b71c1c);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+    }
+
+    .logo::before {
+      content: '★';
+      font-size: 48px;
+      color: #fff;
+    }
+
+    .logo::after {
+      content: '';
+      position: absolute;
+      width: 110px;
+      height: 110px;
+      border: 3px solid #d32f2f;
+      border-radius: 50%;
     }
 
     .header h1 {
-      font-size: 28px;
+      font-size: 32px;
       font-weight: bold;
-      letter-spacing: 3px;
+      letter-spacing: 2px;
       margin-bottom: 5px;
       color: #000;
     }
 
     .header .tagline {
-      font-size: 10px;
+      font-size: 9px;
       color: #666;
       margin-bottom: 3px;
     }
@@ -165,7 +193,7 @@ function generateHTML(edition: Edition): string {
 
     a {
       text-decoration: none;
-      color: #000;
+      color: #cc0000;
     }
 
     a:hover {
@@ -228,6 +256,7 @@ function generateHTML(edition: Edition): string {
 <body>
   <div class="container">
     <div class="header">
+      <div class="logo"></div>
       <h1>DIRIGO REPORT</h1>
       <div class="tagline">~ MAINE NEWS THAT MATTERS ~</div>
     </div>
