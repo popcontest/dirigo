@@ -46,26 +46,23 @@ function generateHTML(edition: Edition): string {
   });
 
   const renderStory = (story: Story, isTopStory: boolean = false) => {
-    const fontSize = isTopStory ? '24px' : '14px';
+    const fontSize = isTopStory ? '16px' : '11px';
     const fontWeight = isTopStory ? 'bold' : 'normal';
-    const lineHeight = isTopStory ? '1.3' : '1.4';
+    const marginBottom = isTopStory ? '14px' : '10px';
 
     return `
-      <div style="margin-bottom: ${isTopStory ? '16px' : '12px'};">
-        <a href="${story.url}" style="text-decoration: none; color: #000;">
-          <div style="font-size: ${fontSize}; font-weight: ${fontWeight}; line-height: ${lineHeight}; color: #000;">
+      <div style="margin-bottom: ${marginBottom};">
+        <a href="${story.url}">
+          <div style="font-size: ${fontSize}; font-weight: ${fontWeight}; line-height: 1.3;">
             ${story.displayHeadline || story.sourceHeadline}
           </div>
         </a>
-        <div style="font-size: 9px; color: #999; margin-top: 2px;">
-          ${story.source}
-        </div>
       </div>
     `;
   };
 
   const renderColumn = (columnData: { title: string; stories: Story[] }) => `
-    <div style="border-left: 1px solid #999; padding-left: 16px;">
+    <div style="border-left: 1px solid #000; padding-left: 12px;">
       <div class="section-title">${columnData.title}</div>
       ${columnData.stories.map(story => renderStory(story)).join('')}
     </div>
@@ -73,11 +70,11 @@ function generateHTML(edition: Edition): string {
 
   const renderSourceRoll = () => `
     <div class="source-roll">
-      <div class="title">Maine Sources We Follow</div>
+      <div class="title">MAINE SOURCES</div>
       <div class="sources">
         ${maineSources ? maineSources.map(source => `
           <a href="${source.url}">${source.name}</a>
-        `).join(' • ') : 'Loading sources...'}
+        `).join(' • ') : ''}
       </div>
     </div>
   `;
@@ -87,8 +84,7 @@ function generateHTML(edition: Edition): string {
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Dirigo Report - Maine News</title>
-  <meta name="description" content="Maine news from across the state. Narrower than the internet and sharper than local news.">
+  <title>DIRIGO REPORT</title>
   <style>
     * {
       margin: 0;
@@ -97,93 +93,55 @@ function generateHTML(edition: Edition): string {
     }
 
     body {
-      font-family: Arial, Helvetica, sans-serif;
-      font-size: 14px;
-      line-height: 1.4;
+      font-family: 'Courier New', Courier, monospace;
+      font-size: 11px;
+      line-height: 1.3;
       color: #000;
       background: #fff;
     }
 
     .container {
       width: 100%;
-      max-width: 1480px;
+      max-width: 900px;
       margin: 0 auto;
-      padding: 20px;
+      padding: 10px;
     }
 
     .header {
       text-align: center;
-      padding: 30px 0;
-      border-bottom: 3px double #000;
-      margin-bottom: 25px;
-      position: relative;
-    }
-
-    .logo {
-      width: 120px;
-      height: 120px;
-      margin: 0 auto 15px;
-      background: linear-gradient(135deg, #1e3a5f 0%, #2c5282 100%);
-      border-radius: 50%;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      position: relative;
-    }
-
-    .logo::before {
-      content: 'DR';
-      font-size: 48px;
-      font-weight: bold;
-      color: #fff;
-      letter-spacing: 2px;
-    }
-
-    .logo::after {
-      content: '';
-      position: absolute;
-      width: 140px;
-      height: 140px;
-      border: 3px solid #2c5282;
-      border-radius: 50%;
+      padding: 15px 0;
+      border-bottom: 2px solid #000;
+      margin-bottom: 20px;
     }
 
     .header h1 {
-      font-size: 52px;
-      font-weight: 900;
-      letter-spacing: 4px;
-      margin-bottom: 8px;
+      font-size: 28px;
+      font-weight: bold;
+      letter-spacing: 3px;
+      margin-bottom: 5px;
       color: #000;
-      text-transform: uppercase;
     }
 
     .header .tagline {
-      font-size: 14px;
+      font-size: 10px;
       color: #666;
-      font-style: italic;
-      margin-bottom: 5px;
-    }
-
-    .header .date {
-      font-size: 13px;
-      color: #999;
-      font-weight: 500;
+      margin-bottom: 3px;
     }
 
     .top-story {
-      margin-bottom: 35px;
-      padding-bottom: 25px;
-      border-bottom: 3px double #999;
+      margin-bottom: 25px;
+      padding-bottom: 20px;
+      border-bottom: 2px solid #999;
     }
 
     .three-columns {
       display: grid;
-      grid-template-columns: 30% 45% 25%;
+      grid-template-columns: 32% 45% 23%;
       gap: 0;
     }
 
     .column {
-      padding: 0 16px;
+      padding: 0 12px;
     }
 
     .column:first-child {
@@ -195,14 +153,14 @@ function generateHTML(edition: Edition): string {
     }
 
     .section-title {
-      font-size: 13px;
+      font-size: 10px;
       font-weight: bold;
-      margin-bottom: 15px;
-      color: #2c5282;
+      margin-bottom: 12px;
+      color: #000;
       text-transform: uppercase;
+      border-bottom: 1px solid #000;
+      padding-bottom: 3px;
       letter-spacing: 1px;
-      border-bottom: 2px solid #2c5282;
-      padding-bottom: 5px;
     }
 
     a {
@@ -212,38 +170,40 @@ function generateHTML(edition: Edition): string {
 
     a:hover {
       text-decoration: underline;
-      color: #2c5282;
     }
 
     .source-roll {
-      margin-top: 50px;
-      padding: 25px 0;
-      border-top: 3px double #999;
-      border-bottom: 3px double #999;
-      background: #f8f9fa;
+      margin-top: 40px;
+      padding: 20px 0;
+      border-top: 2px solid #000;
+      border-bottom: 2px solid #000;
     }
 
     .source-roll .title {
-      font-size: 13px;
+      font-size: 10px;
       font-weight: bold;
-      margin-bottom: 15px;
-      color: #2c5282;
+      margin-bottom: 12px;
       text-transform: uppercase;
-      letter-spacing: 1px;
       text-align: center;
+      letter-spacing: 1px;
     }
 
     .source-roll .sources {
       display: flex;
       flex-wrap: wrap;
-      gap: 8px;
+      gap: 6px;
       justify-content: center;
+    }
+
+    .source-roll .sources a {
+      font-size: 9px;
+      color: #666;
     }
 
     .footer {
       text-align: center;
-      padding: 40px 0;
-      font-size: 11px;
+      padding: 30px 0;
+      font-size: 9px;
       color: #999;
     }
 
@@ -259,22 +219,8 @@ function generateHTML(edition: Edition): string {
       }
 
       .header h1 {
-        font-size: 36px;
+        font-size: 20px;
         letter-spacing: 2px;
-      }
-
-      .logo {
-        width: 80px;
-        height: 80px;
-      }
-
-      .logo::before {
-        font-size: 32px;
-      }
-
-      .logo::after {
-        width: 100px;
-        height: 100px;
       }
     }
   </style>
@@ -282,10 +228,8 @@ function generateHTML(edition: Edition): string {
 <body>
   <div class="container">
     <div class="header">
-      <div class="logo"></div>
-      <h1>Dirigo Report</h1>
-      <div class="tagline">Narrower than the internet and sharper than local news</div>
-      <div class="date">${editionDate}</div>
+      <h1>DIRIGO REPORT</h1>
+      <div class="tagline">~ MAINE NEWS THAT MATTERS ~</div>
     </div>
 
     ${topStory ? `
