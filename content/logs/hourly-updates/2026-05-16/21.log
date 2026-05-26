@@ -1,0 +1,29 @@
+{"timestamp":"2026-05-16T01:55:16.304Z","stage":"1-Fetch","level":"info","message":"Starting stage: 1-Fetch","data":{"date":"2026-05-16","hour":"21"}}
+{"timestamp":"2026-05-16T01:55:38.266Z","stage":"1-Fetch","level":"info","message":"Starting stage: 1-Fetch","data":{"date":"2026-05-16","hour":"21"}}
+{"timestamp":"2026-05-16T01:56:04.324Z","stage":"1-Fetch","level":"info","message":"Stage 1-Fetch completed","data":{"duration":"26059ms","warnings":0,"errors":0}}
+{"timestamp":"2026-05-16T01:56:04.324Z","stage":"1.5-GoogleTrends","level":"info","message":"Starting stage: 1.5-GoogleTrends","data":{"date":"2026-05-16","hour":"21"}}
+{"timestamp":"2026-05-16T01:56:04.537Z","stage":"1.5-GoogleTrends","level":"info","message":"Stage 1.5-GoogleTrends completed","data":{"duration":"213ms","warnings":0,"errors":0}}
+{"timestamp":"2026-05-16T01:56:04.537Z","stage":"2-Normalize","level":"info","message":"Starting stage: 2-Normalize","data":{"date":"2026-05-16","hour":"21"}}
+{"timestamp":"2026-05-16T01:56:04.575Z","stage":"2-Normalize","level":"info","message":"Stage 2-Normalize completed","data":{"duration":"38ms","warnings":0,"errors":0}}
+{"timestamp":"2026-05-16T01:56:04.575Z","stage":"3-Dedupe","level":"info","message":"Starting stage: 3-Dedupe","data":{"date":"2026-05-16","hour":"21"}}
+{"timestamp":"2026-05-16T01:56:05.005Z","stage":"3-Dedupe","level":"info","message":"Stage 3-Dedupe completed","data":{"duration":"430ms","warnings":0,"errors":0}}
+{"timestamp":"2026-05-16T01:56:05.006Z","stage":"4-Cluster","level":"info","message":"Starting stage: 4-Cluster","data":{"date":"2026-05-16","hour":"21"}}
+{"timestamp":"2026-05-16T01:56:05.151Z","stage":"4-Cluster","level":"info","message":"Stage 4-Cluster completed","data":{"duration":"145ms","warnings":0,"errors":0}}
+{"timestamp":"2026-05-16T01:56:05.151Z","stage":"5-Classify","level":"info","message":"Starting stage: 5-Classify","data":{"date":"2026-05-16","hour":"21"}}
+{"timestamp":"2026-05-16T01:56:05.253Z","stage":"5-Classify","level":"info","message":"Stage 5-Classify completed","data":{"duration":"102ms","warnings":0,"errors":0}}
+{"timestamp":"2026-05-16T01:56:05.253Z","stage":"6-Score","level":"info","message":"Starting stage: 6-Score","data":{"date":"2026-05-16","hour":"21"}}
+{"timestamp":"2026-05-16T01:56:05.269Z","stage":"6-Score","level":"info","message":"Stage 6-Score completed","data":{"duration":"16ms","warnings":0,"errors":0}}
+{"timestamp":"2026-05-16T01:56:05.269Z","stage":"7-LoadState","level":"info","message":"Starting stage: 7-LoadState","data":{"date":"2026-05-16","hour":"21"}}
+{"timestamp":"2026-05-16T01:56:05.270Z","stage":"7-LoadState","level":"info","message":"Stage 7-LoadState completed","data":{"duration":"1ms","warnings":0,"errors":0}}
+{"timestamp":"2026-05-16T01:56:05.271Z","stage":"8-AiEditor","level":"info","message":"Starting stage: 8-AiEditor","data":{"date":"2026-05-16","hour":"21"}}
+{"timestamp":"2026-05-16T01:56:05.302Z","stage":"8-AiEditor","level":"error","message":"Stage 8-AiEditor failed","data":{"duration":"31ms","warnings":0,"errors":1}}
+{"timestamp":"2026-05-16T01:56:05.302Z","stage":"8-AiEditor","level":"error","message":"undefined is not iterable (cannot read property Symbol(Symbol.iterator))"}
+{"timestamp":"2026-05-16T01:56:05.302Z","stage":"9-ValidateAi","level":"info","message":"Starting stage: 9-ValidateAi","data":{"date":"2026-05-16","hour":"21"}}
+{"timestamp":"2026-05-16T01:56:05.302Z","stage":"9-ValidateAi","level":"error","message":"Stage 9-ValidateAi failed","data":{"duration":"0ms","warnings":0,"errors":1}}
+{"timestamp":"2026-05-16T01:56:05.302Z","stage":"9-ValidateAi","level":"error","message":"Editorial decision not found: /Users/michaelhussey/code/dirigo/content/generated/editorial-decisions/2026-05-16/21.json"}
+{"timestamp":"2026-05-16T01:56:05.302Z","stage":"10-ManualOverrides","level":"info","message":"Starting stage: 10-ManualOverrides","data":{"date":"2026-05-16","hour":"21"}}
+{"timestamp":"2026-05-16T01:56:05.303Z","stage":"10-ManualOverrides","level":"error","message":"Stage 10-ManualOverrides failed","data":{"duration":"1ms","warnings":0,"errors":1}}
+{"timestamp":"2026-05-16T01:56:05.303Z","stage":"10-ManualOverrides","level":"error","message":"Homepage edition not found: /Users/michaelhussey/code/dirigo/content/generated/homepage-edition.json"}
+{"timestamp":"2026-05-16T01:56:05.303Z","stage":"11-ValidateFinal","level":"info","message":"Starting stage: 11-ValidateFinal","data":{"date":"2026-05-16","hour":"21"}}
+{"timestamp":"2026-05-16T01:56:05.303Z","stage":"11-ValidateFinal","level":"error","message":"Stage 11-ValidateFinal failed","data":{"duration":"0ms","warnings":0,"errors":1}}
+{"timestamp":"2026-05-16T01:56:05.303Z","stage":"11-ValidateFinal","level":"error","message":"Homepage edition not found: /Users/michaelhussey/code/dirigo/content/generated/homepage-edition.json"}

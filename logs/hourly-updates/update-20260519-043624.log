@@ -1,0 +1,138 @@
+=== Dirigo Report Hourly Update ===
+Started: 2026-05-19T04:36:24-04:00
+Stage 1: Fetching sources...
+=== Dirigo Source Fetcher ===
+
+Loading source configuration...
+✓ Found 35 enabled sources
+
+
+  Fetching: Working Waterfront (rss)
+  ✗ Failed to fetch Working Waterfront: Status code 404
+  → Using mock data for Working Waterfront (v1 development mode)
+
+  Fetching: National Fisherman (rss)
+  ✗ Failed to fetch National Fisherman: Status code 404
+  → Using mock data for National Fisherman (v1 development mode)
+
+  Fetching: WorkBoat Magazine (rss)
+  ✗ Failed to fetch WorkBoat Magazine: Status code 404
+  → Using mock data for WorkBoat Magazine (v1 development mode)
+
+  Fetching: Maine Boats, Homes & Harbors (rss)
+  ✗ Failed to fetch Maine Boats, Homes & Harbors: Status code 404
+  → Using mock data for Maine Boats, Homes & Harbors (v1 development mode)
+
+  Fetching: Down East Magazine (rss)
+  ✓ Fetched 12 items from Down East Magazine
+
+  Fetching: Portland Press Herald Things to Do (rss)
+  ✓ Fetched 0 items from Portland Press Herald Things to Do
+
+  Fetching: Appalachian Mountain Club (rss)
+  ✓ Fetched 10 items from Appalachian Mountain Club
+
+  Fetching: Maine Hiking (rss)
+  ✗ Failed to fetch Maine Hiking: Feed not recognized as RSS 1 or 2.
+  → Using mock data for Maine Hiking (v1 development mode)
+
+  Fetching: Portland Stage (rss)
+  ✗ Failed to fetch Portland Stage: Hostname/IP does not match certificate's altnames: Host: portlandstage.com. is not in the cert's altnames: DNS:*.wpengine.com, DNS:wpengine.com
+  → Using mock data for Portland Stage (v1 development mode)
+
+  Fetching: Colby College Museum of Art (rss)
+  ✗ Failed to fetch Colby College Museum of Art: Status code 403
+  → Using mock data for Colby College Museum of Art (v1 development mode)
+
+  Fetching: Bangor Daily News (rss)
+  ✓ Fetched 20 items from Bangor Daily News
+
+  Fetching: Portland Press Herald (rss)
+  ✓ Fetched 50 items from Portland Press Herald
+
+  Fetching: NWS Gray (weather_alert)
+  ⚠ Weather alert source not yet implemented: NWS Gray
+  ✓ Fetched 0 items from NWS Gray
+
+  Fetching: NWS Caribou (weather_alert)
+  ⚠ Weather alert source not yet implemented: NWS Caribou
+  ✓ Fetched 0 items from NWS Caribou
+
+  Fetching: Sun Journal (rss)
+  ✓ Fetched 50 items from Sun Journal
+
+  Fetching: Times Record (rss)
+  ✓ Fetched 50 items from Times Record
+
+  Fetching: Journal Tribune (rss)
+  ✓ Fetched 50 items from Journal Tribune
+
+  Fetching: The Forecaster (rss)
+  ✓ Fetched 50 items from The Forecaster
+
+  Fetching: The Weekly Packet (rss)
+  ✓ Fetched 10 items from The Weekly Packet
+
+  Fetching: Portland Press Herald Sports (rss)
+  ✓ Fetched 50 items from Portland Press Herald Sports
+
+  Fetching: Bowdoin Orient (rss)
+  ✓ Fetched 10 items from Bowdoin Orient
+
+  Fetching: The Bates Student (rss)
+  ✓ Fetched 0 items from The Bates Student
+
+  Fetching: University of Maine News (rss)
+  ✓ Fetched 24 items from University of Maine News
+
+  Fetching: Mainebiz (rss)
+  ✓ Fetched 10 items from Mainebiz
+
+  Fetching: Central Maine (rss)
+  ✓ Fetched 50 items from Central Maine
+
+  Fetching: NH Public Radio (rss)
+  ✗ Failed to fetch NH Public Radio: Attribute without value
+Line: 52
+Column: 71
+Char: >
+  → Using mock data for NH Public Radio (v1 development mode)
+
+  Fetching: VT Digger (rss)
+  ✓ Fetched 30 items from VT Digger
+
+  Fetching: MassLive (rss)
+  ✗ Failed to fetch MassLive: Status code 404
+  → Using mock data for MassLive (v1 development mode)
+
+  Fetching: Boston.com (rss)
+  ✓ Fetched 10 items from Boston.com
+
+  Fetching: National Fisherman (rss)
+  ✗ Failed to fetch National Fisherman: Status code 404
+  → Using mock data for National Fisherman (v1 development mode)
+
+  Fetching: WorkBoat Magazine (rss)
+  ✗ Failed to fetch WorkBoat Magazine: Status code 404
+  → Using mock data for WorkBoat Magazine (v1 development mode)
+
+  Fetching: Maine Boats, Homes & Harbors (rss)
+  ✗ Failed to fetch Maine Boats, Homes & Harbors: Status code 404
+  → Using mock data for Maine Boats, Homes & Harbors (v1 development mode)
+
+  Fetching: Appalachian Mountain Club (rss)
+  ✓ Fetched 10 items from Appalachian Mountain Club
+
+  Fetching: ISO New England (rss)
+  ✗ Failed to fetch ISO New England: Status code 404
+  → Using mock data for ISO New England (v1 development mode)
+
+  Fetching: Natural Resources Council of Maine (rss)
+  ✓ Fetched 10 items from Natural Resources Council of Maine
+
+✓ Total items fetched: 519
+✓ Saved 519 items to /Users/michaelhussey/code/dirigo/content/inbox/2026-05-19/04-raw.json
+✓ Updated source status
+
+=== Fetch Complete ===
+✗ Stage 1 failed

@@ -11,18 +11,22 @@
     "ZONE_NORMAL_LINK": 3
   },
   "aboveLogoAbsoluteGate": {
-    "finalEditorialScore": 95,
-    "urgencyScore": 90,
-    "statewideImpactScore": 85,
-    "confidenceScore": 90,
-    "legalRiskScore": 30
+    "finalEditorialScore": 75,
+    "urgencyScore": 70,
+    "statewideImpactScore": 65,
+    "confidenceScore": 80,
+    "legalRiskScore": 40
   },
   "aboveLogoAllowedClasses": [
     "MAJOR_BREAKING",
     "URGENT_PUBLIC_SAFETY",
     "WEATHER_POWER_ALARM",
     "POLITICAL_CONFLICT",
-    "INSTITUTIONAL_FAILURE"
+    "INSTITUTIONAL_FAILURE",
+    "COURTS_COPS",
+    "TAXPAYER_MONEY",
+    "SCHOOLS_TOWN_HALLS",
+    "MAINE_IDENTITY"
   ],
   "slotHalfLifeHours": {
     "ZONE_ABOVE_LOGO": "until resolved or replaced by bigger emergency",

@@ -277,6 +277,21 @@ async function stage5_GenerateLiveEdition(): Promise<boolean> {
 }
 
 /**
+ * Stage 5.5: Add Drudge-Style Editorial Treatments
+ */
+async function stage5_5_AddDrudgeEditorializing(): Promise<boolean> {
+  console.log('\n=== Stage 5.5: Adding Drudge Editorial Treatments ===');
+  try {
+    execSync('npx tsx scripts/addDrudgeEditorializing.ts', { stdio: 'inherit' });
+    console.log('✓ Editorial treatments added');
+    return true;
+  } catch (error) {
+    console.error('✗ Editorial treatment failed');
+    return false;
+  }
+}
+
+/**
  * Stage 6: Validate Links
  */
 async function stage5_ValidateLinks(): Promise<ValidationResult | null> {
@@ -498,6 +513,7 @@ async function main() {
     await stage4_ScoreMaineRelevance(),
     await stage4_5_AssignSections(),
     await stage5_GenerateLiveEdition(),
+    await stage5_5_AddDrudgeEditorializing(),
   ];
 
   // Check if critical stages passed
@@ -513,7 +529,7 @@ async function main() {
     process.exit(1);
   }
 
-  // Validate generated edition
+  // Validate generated edition (regenerate after editorial treatments)
   const validationResult = await stage5_ValidateLinks();
 
   if (!validationResult) {

@@ -1,0 +1,116 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - generic [ref=e4]:
+      - heading "DIRIGO REPORT" [level=1] [ref=e5]
+      - generic [ref=e6]: ~ MAINE NEWS THAT MATTERS ~
+    - link "There Have Been Lots of High Notes in This Lewiston Guitar Maker’s 50-Year Career" [ref=e9] [cursor=pointer]:
+      - /url: https://downeast.com/maine-made/dana-bourgeois-guitars/
+      - generic [ref=e10]: There Have Been Lots of High Notes in This Lewiston Guitar Maker’s 50-Year Career
+    - generic [ref=e11]:
+      - generic [ref=e13]:
+        - generic [ref=e14]: SOUTHERN MAINE
+        - link "After 48 years in the classroom, this Maine teacher says community volunteers changed everything" [ref=e16] [cursor=pointer]:
+          - /url: https://www.pressherald.com/2026/05/19/after-48-years-in-the-classroom-this-maine-teacher-says-community-volunteers-changed-everything/
+          - generic [ref=e17]: After 48 years in the classroom, this Maine teacher says community volunteers changed everything
+        - link "9 Maine art walks to stroll through this summer" [ref=e19] [cursor=pointer]:
+          - /url: https://www.pressherald.com/2026/05/18/9-maine-art-walks-to-stroll-through-this-summer/
+          - generic [ref=e20]: 9 Maine art walks to stroll through this summer
+        - link "Explore Maine’s rural future and how policy could shape it at Maine Policy Review panel May 20" [ref=e22] [cursor=pointer]:
+          - /url: https://umaine.edu/news/2026/05/explore-maines-rural-future-and-how-policy-could-shape-it-at-maine-policy-review-panel-may-20/
+          - generic [ref=e23]: Explore Maine’s rural future and how policy could shape it at Maine Policy Review panel May 20
+        - link "Portland recycling company embarks on $36M expansion" [ref=e25] [cursor=pointer]:
+          - /url: https://mainebiz.biz/article/portland-recycling-company-embarks-on-36m-expansion/
+          - generic [ref=e26]: Portland recycling company embarks on $36M expansion
+      - generic [ref=e28]:
+        - generic [ref=e29]: CENTRAL & NORTHERN MAINE
+        - link "Aroostook couple’s new lakeside restaurant brings urban fare to The County" [ref=e31] [cursor=pointer]:
+          - /url: https://www.bangordailynews.com/2026/05/19/aroostook/aroostook-business/lakeside-restaurant-new-limerick-maine/
+          - generic [ref=e32]: Aroostook couple’s new lakeside restaurant brings urban fare to The County
+        - link "A Penobscot County sporting camp that hosted star athletes is selling for $1M" [ref=e34] [cursor=pointer]:
+          - /url: https://www.bangordailynews.com/2026/05/19/business/business-housing/penobscot-county-sporting-camp-for-sale-joam40zk0w/
+          - generic [ref=e35]: A Penobscot County sporting camp that hosted star athletes is selling for $1M
+        - link "Maine native Cole Anderson wins PGA Americas event in Peru" [ref=e37] [cursor=pointer]:
+          - /url: https://www.pressherald.com/2026/05/18/maine-native-cole-anderson-wins-pga-america-event-in-peru/
+          - generic [ref=e38]: Maine native Cole Anderson wins PGA Americas event in Peru
+        - link "Maine native Cole Anderson wins PGA Americas event in Peru" [ref=e40] [cursor=pointer]:
+          - /url: https://www.sunjournal.com/2026/05/18/maine-native-cole-anderson-wins-pga-america-event-in-peru/
+          - generic [ref=e41]: Maine native Cole Anderson wins PGA Americas event in Peru
+        - 'link "Obituary: Margaret Deans Totten" [ref=e43] [cursor=pointer]':
+          - /url: https://www.pressherald.com/2026/05/15/obituarymargaret-deans-totten/
+          - generic [ref=e44]: "Obituary: Margaret Deans Totten"
+        - link "Mapping the life of a Bath-born American legacy | Column" [ref=e46] [cursor=pointer]:
+          - /url: https://www.pressherald.com/2026/05/13/mapping-the-life-of-a-bath-born-american-legacy-column/
+          - generic [ref=e47]: Mapping the life of a Bath-born American legacy | Column
+        - link "Brunswick nonprofit produce provider brings on first paid director" [ref=e49] [cursor=pointer]:
+          - /url: https://www.pressherald.com/2026/05/11/brunswick-nonprofit-produce-provider-brings-on-first-paid-director/
+          - generic [ref=e50]: Brunswick nonprofit produce provider brings on first paid director
+        - link "Maine native Cole Anderson wins PGA Americas event in Peru" [ref=e52] [cursor=pointer]:
+          - /url: https://www.pressherald.com/2026/05/18/maine-native-cole-anderson-wins-pga-america-event-in-peru/
+          - generic [ref=e53]: Maine native Cole Anderson wins PGA Americas event in Peru
+        - link "Andrea Gifford appointed University of Maine dean of students" [ref=e55] [cursor=pointer]:
+          - /url: https://umaine.edu/news/2026/05/andrea-gifford-appointed-university-of-maine-dean-of-students/
+          - generic [ref=e56]: Andrea Gifford appointed University of Maine dean of students
+        - link "Jenny Boyden appointed University of Maine vice president for finance and administration and chief business officer" [ref=e58] [cursor=pointer]:
+          - /url: https://umaine.edu/news/2026/05/jenny-boyden-appointed-university-of-maine-vice-president-for-finance-and-administration-and-chief-business-officer/
+          - generic [ref=e59]: Jenny Boyden appointed University of Maine vice president for finance and administration and chief business officer
+        - link "From Orono to Machias, UMaine commencement speakers reflect on courage, resilience and community" [ref=e61] [cursor=pointer]:
+          - /url: https://umaine.edu/news/2026/05/from-orono-to-machias-umaine-commencement-speakers-reflect-on-courage-resilience-and-community/
+          - generic [ref=e62]: From Orono to Machias, UMaine commencement speakers reflect on courage, resilience and community
+        - link "Bisson, Corey and Kennedy named winners of the Steve Gould Award for selfless service to UMaine" [ref=e64] [cursor=pointer]:
+          - /url: https://umaine.edu/news/2026/05/bisson-corey-and-kennedy-named-winners-of-the-steve-gould-award-for-selfless-service-to-umaine/
+          - generic [ref=e65]: Bisson, Corey and Kennedy named winners of the Steve Gould Award for selfless service to UMaine
+        - link "‘The Maine Question’ asks how to go from rural Maine to Hollywood with Tim Simons" [ref=e67] [cursor=pointer]:
+          - /url: https://umaine.edu/news/2026/05/the-maine-question-asks-how-to-go-from-rural-maine-to-hollywood-with-tim-simons/
+          - generic [ref=e68]: ‘The Maine Question’ asks how to go from rural Maine to Hollywood with Tim Simons
+      - generic [ref=e70]:
+        - generic [ref=e71]: STATEHOUSE & COURTS
+        - link "There Have Been Lots of High Notes in This Lewiston Guitar Maker’s 50-Year Career" [ref=e73] [cursor=pointer]:
+          - /url: https://downeast.com/maine-made/dana-bourgeois-guitars/
+          - generic [ref=e74]: There Have Been Lots of High Notes in This Lewiston Guitar Maker’s 50-Year Career
+        - link "A Restaurant Run By Friends Features Some Surprising Culinary Companions" [ref=e76] [cursor=pointer]:
+          - /url: https://downeast.com/food-drink/bread-and-friends-maine/
+          - generic [ref=e77]: A Restaurant Run By Friends Features Some Surprising Culinary Companions
+        - link "Maine’s biggest ski resort is in a dispute over $150K of taxpayer money" [ref=e79] [cursor=pointer]:
+          - /url: https://www.bangordailynews.com/2026/05/19/politics/state-politics/sugarloaf-ski-resort-tax-money-dispute-joam40zk0w/
+          - generic [ref=e80]: Maine’s biggest ski resort is in a dispute over $150K of taxpayer money
+        - link "Hammond Lumber donates $100K to support victims and their families after Searsmont disaster" [ref=e82] [cursor=pointer]:
+          - /url: https://www.bangordailynews.com/2026/05/18/midcoast/midcoast-business/searsmont-maine-robbins-lumber-fire-explosion-hammond-lumber-100k-donation/
+          - generic [ref=e83]: Hammond Lumber donates $100K to support victims and their families after Searsmont disaster
+        - link "Maine cannot tax and spend its way to affordability | Opinion" [ref=e85] [cursor=pointer]:
+          - /url: https://www.pressherald.com/2026/05/19/maine-cannot-tax-and-spend-its-way-to-affordability-opinion/
+          - generic [ref=e86]: Maine cannot tax and spend its way to affordability | Opinion
+        - link "US Senate confirms key new Maine officials" [ref=e88] [cursor=pointer]:
+          - /url: https://www.pressherald.com/2026/05/18/us-senate-confirms-key-new-maine-officials/
+          - generic [ref=e89]: US Senate confirms key new Maine officials
+        - link "Why Edgar Jones’ films matter to Mainers | Opinion" [ref=e91] [cursor=pointer]:
+          - /url: https://www.pressherald.com/2026/05/18/why-edgar-jones-films-matter-for-mainers-opinion/
+          - generic [ref=e92]: Why Edgar Jones’ films matter to Mainers | Opinion
+        - link "6 Maine events this week include ‘The Laugh Track,’ Sandy River Music Festival" [ref=e94] [cursor=pointer]:
+          - /url: https://www.pressherald.com/2026/05/18/6-maine-events-this-week-include-the-laugh-track-sandy-river-music-festival/
+          - generic [ref=e95]: 6 Maine events this week include ‘The Laugh Track,’ Sandy River Music Festival
+        - link "Righteous Brothers’ Bill Medley’s got that lovin’ feelin’ about his show in Maine" [ref=e97] [cursor=pointer]:
+          - /url: https://www.pressherald.com/2026/05/18/righteous-brothers-bill-medleys-got-that-lovin-feelin-about-maine/
+          - generic [ref=e98]: Righteous Brothers’ Bill Medley’s got that lovin’ feelin’ about his show in Maine
+        - link "Maine cannot tax and spend its way to affordability | Opinion" [ref=e100] [cursor=pointer]:
+          - /url: https://www.sunjournal.com/2026/05/19/maine-cannot-tax-and-spend-its-way-to-affordability-opinion/
+          - generic [ref=e101]: Maine cannot tax and spend its way to affordability | Opinion
+        - link "Where to observe Memorial Day in Lewiston-Auburn and western Maine" [ref=e103] [cursor=pointer]:
+          - /url: https://www.sunjournal.com/2026/05/19/where-to-observe-memorial-day-across-western-maine/
+          - generic [ref=e104]: Where to observe Memorial Day in Lewiston-Auburn and western Maine
+        - 'link "Obituary: Arthur J. Rouleau" [ref=e106] [cursor=pointer]':
+          - /url: https://www.sunjournal.com/2026/05/19/obituary-arthur-j-rouleau-2/
+          - generic [ref=e107]: "Obituary: Arthur J. Rouleau"
+        - link "US Senate confirms key new Maine officials" [ref=e109] [cursor=pointer]:
+          - /url: https://www.sunjournal.com/2026/05/18/us-senate-confirms-key-new-maine-officials/
+          - generic [ref=e110]: US Senate confirms key new Maine officials
+        - link "Why Edgar Jones’ films matter to Mainers | Opinion" [ref=e112] [cursor=pointer]:
+          - /url: https://www.sunjournal.com/2026/05/18/why-edgar-jones-films-matter-for-mainers-opinion/
+          - generic [ref=e113]: Why Edgar Jones’ films matter to Mainers | Opinion
+        - link "6 Maine events this week include ‘The Laugh Track,’ Sandy River Music Festival" [ref=e115] [cursor=pointer]:
+          - /url: https://www.sunjournal.com/2026/05/18/6-maine-events-this-week-include-the-laugh-track-sandy-river-music-festival/
+          - generic [ref=e116]: 6 Maine events this week include ‘The Laugh Track,’ Sandy River Music Festival
+    - generic [ref=e118]: MAINE SOURCES
+    - generic [ref=e119]:
+      - text: Dirigo Report - Maine News Aggregator
+      - text: Updated throughout the day
+  - alert [ref=e120]

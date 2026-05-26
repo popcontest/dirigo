@@ -46,16 +46,65 @@ function generateHTML(edition: Edition): string {
   });
 
   const renderStory = (story: Story, isTopStory: boolean = false) => {
-    const fontSize = isTopStory ? '16px' : '11px';
-    const fontWeight = isTopStory ? 'bold' : 'normal';
-    const marginBottom = isTopStory ? '14px' : '10px';
+    const treatment = story.linkTreatment || 'NORMAL';
+
+    // Drudge-style font sizing based on treatment
+    let fontSize = '11px';
+    let fontWeight = 'normal';
+    let textDecoration = 'none';
+    let color = '#000';
+    let textTransform = 'none';
+    const marginBottom = '10px';
+    const lineHeight = '1.3';
+
+    switch (treatment) {
+      case 'BREAKING':
+        fontSize = '18px';
+        fontWeight = 'bold';
+        textTransform = 'uppercase';
+        break;
+      case 'EXCLUSIVE':
+        fontSize = '14px';
+        fontWeight = 'bold';
+        color = '#cc0000'; // Red for exclusives
+        break;
+      case 'MUST_READ':
+      case 'MUST READ':
+        fontSize = '13px';
+        fontWeight = 'bold';
+        textDecoration = 'underline';
+        break;
+      case 'DEVELOPING':
+        fontSize = '12px';
+        fontWeight = 'normal';
+        color = '#666';
+        break;
+      case 'REPORT':
+        fontSize = '12px';
+        fontWeight = 'bold';
+        break;
+    }
+
+    // Top story gets even larger treatment
+    if (isTopStory) {
+      fontSize = treatment === 'BREAKING' ? '24px' : '20px';
+      fontWeight = 'bold';
+    }
 
     return `
-      <div style="margin-bottom: ${marginBottom};">
+      <div style="margin-bottom: ${isTopStory ? '14px' : marginBottom};">
         <a href="${story.url}">
-          <div style="font-size: ${fontSize}; font-weight: ${fontWeight}; line-height: 1.3;">
+          <div style="
+            font-size: ${fontSize};
+            font-weight: ${fontWeight};
+            line-height: ${lineHeight};
+            color: ${color};
+            text-transform: ${textTransform};
+            text-decoration: ${textDecoration};
+          ">
             ${story.displayHeadline || story.sourceHeadline}
           </div>
+          ${story.editorialNote ? `<div style="font-size: 9px; color: #999; margin-top: 2px;">${story.editorialNote}</div>` : ''}
         </a>
       </div>
     `;
@@ -167,6 +216,16 @@ function generateHTML(edition: Edition): string {
 
     a:hover {
       text-decoration: underline;
+    }
+
+    /* Drudge-style red links for exclusives */
+    .story-exclusive a {
+      color: #cc0000 !important;
+    }
+
+    /* Breaking news styling */
+    .story-breaking a {
+      text-transform: uppercase;
     }
 
     .source-roll {

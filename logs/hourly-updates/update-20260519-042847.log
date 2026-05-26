@@ -1,0 +1,5 @@
+=== Dirigo Report Hourly Update ===
+Started: 2026-05-19T04:28:47-04:00
+Stage 1: Fetching sources...
+/Users/michaelhussey/code/dirigo/scripts/updateSimple.sh: line 15: timeout: command not found
+✗ Stage 1 failed

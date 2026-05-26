@@ -1,0 +1,126 @@
+{
+  "fetchedAt": "2026-05-13T23:42:50.912Z",
+  "region": "US-ME",
+  "topics": [
+    {
+      "keyword": "Maine real estate",
+      "formattedUrl": "https://trends.google.com/trends/explore?q=Maine+real+estate&geo=US-ME",
+      "title": "Maine Real Estate",
+      "traffic": 85,
+      "related": [
+        "Portland Maine homes",
+        "Bangor Maine real estate",
+        "Augusta Maine housing",
+        "Maine land for sale"
+      ]
+    },
+    {
+      "keyword": "Maine governor",
+      "formattedUrl": "https://trends.google.com/trends/explore?q=Maine+governor&geo=US-ME",
+      "title": "Maine Governor",
+      "traffic": 78,
+      "related": [
+        "Janet Mills Maine",
+        "Maine politics",
+        "Maine legislature",
+        "Maine elections"
+      ]
+    },
+    {
+      "keyword": "Acadia National Park",
+      "formattedUrl": "https://trends.google.com/trends/explore?q=Acadia+National+Park&geo=US-ME",
+      "title": "Acadia National Park",
+      "traffic": 72,
+      "related": [
+        "Bar Harbor Maine",
+        "Mount Desert Island",
+        "Maine tourism",
+        "Downeast Maine"
+      ]
+    },
+    {
+      "keyword": "Maine lobster",
+      "formattedUrl": "https://trends.google.com/trends/explore?q=Maine+lobster&geo=US-ME",
+      "title": "Maine Lobster",
+      "traffic": 65,
+      "related": [
+        "Maine lobster price",
+        "Portland Maine lobster",
+        "Maine seafood",
+        "lobster industry Maine"
+      ]
+    },
+    {
+      "keyword": "Portland Maine",
+      "formattedUrl": "https://trends.google.com/trends/explore?q=Portland+Maine&geo=US-ME",
+      "title": "Portland Maine",
+      "traffic": 62,
+      "related": [
+        "Portland Maine restaurants",
+        "Old Port Portland",
+        "Portland Maine hotels",
+        "things to do Portland Maine"
+      ]
+    },
+    {
+      "keyword": "Bangor Maine",
+      "formattedUrl": "https://trends.google.com/trends/explore?q=Bangor+Maine&geo=US-ME",
+      "title": "Bangor Maine",
+      "traffic": 58,
+      "related": [
+        "Bangor Maine weather",
+        "Bangor Maine hotels",
+        "Bangor Maine restaurants",
+        "Bangor International Airport"
+      ]
+    },
+    {
+      "keyword": "Maine weather",
+      "formattedUrl": "https://trends.google.com/trends/explore?q=Maine+weather&geo=US-ME",
+      "title": "Maine Weather",
+      "traffic": 55,
+      "related": [
+        "weather Maine 10 day",
+        "Maine snow storm",
+        "Maine temperature",
+        "NWS Maine weather"
+      ]
+    },
+    {
+      "keyword": "University of Maine",
+      "formattedUrl": "https://trends.google.com/trends/explore?q=University+of+Maine&geo=US-ME",
+      "title": "University of Maine",
+      "traffic": 52,
+      "related": [
+        "University of Maine Orono",
+        "UMaine Black Bears",
+        "University of Maine tuition",
+        "University of Maine ranking"
+      ]
+    },
+    {
+      "keyword": "Maine news",
+      "formattedUrl": "https://trends.google.com/trends/explore?q=Maine+news&geo=US-ME",
+      "title": "Maine News",
+      "traffic": 48,
+      "related": [
+        "Bangor Daily News",
+        "Portland Press Herald",
+        "Maine Public",
+        "News Center Maine"
+      ]
+    },
+    {
+      "keyword": "Maine lottery",
+      "formattedUrl": "https://trends.google.com/trends/explore?q=Maine+lottery&geo=US-ME",
+      "title": "Maine Lottery",
+      "traffic": 45,
+      "related": [
+        "Powerball Maine",
+        "Mega Millions Maine",
+        "Maine State Lottery",
+        "Maine lottery winning numbers"
+      ]
+    }
+  ]
+}

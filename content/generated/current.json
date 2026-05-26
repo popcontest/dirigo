@@ -1,205 +1,537 @@
 {
-  "editionTime": "2026-05-12T14:00:00-04:00",
-  "dateLabel": "Tuesday, May 12, 2026",
-  "updateLabel": "2:00 PM EDT",
-  "nextUpdateLabel": "Next update at 3:00 PM EDT",
-  "mastheadNote": null,
-  "aboveLogo": null,
-  "topStrip": null,
-  "splash": {
-    "storyId": "sample-splash-1",
-    "sourceHeadline": "Augusta budget talks collapse as deadline approaches",
-    "displayHeadline": "AUGUSTA BUDGET FIGHT EXPLODES",
-    "url": "https://example.com/story1",
-    "source": "Bangor Daily News",
-    "publishedAt": "2026-05-12T13:45:00-04:00",
-    "fetchedAt": "2026-05-12T14:00:00-04:00",
-    "section": "AUGUSTA",
-    "labels": ["STATEHOUSE", "TAXES"],
-    "headlineMode": "POWER_CONFLICT",
-    "headlineIntensity": 4,
-    "publicNote": null,
-    "imageUrl": null,
-    "score": 87,
-    "storyClass": "POLITICAL_CONFLICT"
+  "siteMode": "live",
+  "isSampleData": false,
+  "dataIntegrityStatus": "valid",
+  "dataIntegrityWarnings": [],
+  "editionTime": "2026-05-21T19:51:44.472Z",
+  "topNarrativeStack": [
+    {
+      "storyId": "ea93290be665d424",
+      "sourceHeadline": "There Have Been Lots of High Notes in This Lewiston Guitar Maker’s 50-Year Career",
+      "displayHeadline": "There Have Been Lots of High Notes in This Lewiston Guitar Maker’s 50-Year Career",
+      "url": "https://downeast.com/maine-made/dana-bourgeois-guitars/",
+      "source": "Down East Magazine",
+      "publishedAt": "2026-04-28T16:59:18.000Z",
+      "fetchedAt": "2026-05-19T10:00:05.444Z",
+      "score": 0,
+      "linkTreatment": "NORMAL"
+    },
+    {
+      "storyId": "0004d11b20b95020",
+      "sourceHeadline": "A Restaurant Run By Friends Features Some Surprising Culinary Companions",
+      "displayHeadline": "A Restaurant Run By Friends Features Some Surprising Culinary Companions",
+      "url": "https://downeast.com/food-drink/bread-and-friends-maine/",
+      "source": "Down East Magazine",
+      "publishedAt": "2026-04-28T15:34:46.000Z",
+      "fetchedAt": "2026-05-19T10:00:05.444Z",
+      "score": 0,
+      "linkTreatment": "NORMAL"
+    },
+    {
+      "storyId": "aa673d11c160af33",
+      "sourceHeadline": "Aroostook couple’s new lakeside restaurant brings urban fare to The County",
+      "displayHeadline": "Aroostook couple’s new lakeside restaurant brings urban fare to The County... Developing",
+      "url": "https://www.bangordailynews.com/2026/05/19/aroostook/aroostook-business/lakeside-restaurant-new-limerick-maine/",
+      "source": "Bangor Daily News",
+      "publishedAt": "2026-05-19T05:00:00.000Z",
+      "fetchedAt": "2026-05-19T10:00:07.358Z",
+      "score": 0,
+      "linkTreatment": "DEVELOPING",
+      "editorialNote": "Check back for updates",
+      "publicNote": "Check back for updates"
+    },
+    {
+      "storyId": "918b32bf6615403a",
+      "sourceHeadline": "Maine’s biggest ski resort is in a dispute over $150K of taxpayer money",
+      "displayHeadline": "Maine’s biggest ski resort is in a dispute over $150K of taxpayer money",
+      "url": "https://www.bangordailynews.com/2026/05/19/politics/state-politics/sugarloaf-ski-resort-tax-money-dispute-joam40zk0w/",
+      "source": "Bangor Daily News",
+      "publishedAt": "2026-05-19T05:00:00.000Z",
+      "fetchedAt": "2026-05-19T10:00:07.358Z",
+      "score": 0,
+      "linkTreatment": "NORMAL"
+    },
+    {
+      "storyId": "b8006a36b24b259d",
+      "sourceHeadline": "A Penobscot County sporting camp that hosted star athletes is selling for $1M",
+      "displayHeadline": "A Penobscot County sporting camp that hosted star athletes is selling for $1M",
+      "url": "https://www.bangordailynews.com/2026/05/19/business/business-housing/penobscot-county-sporting-camp-for-sale-joam40zk0w/",
+      "source": "Bangor Daily News",
+      "publishedAt": "2026-05-19T05:00:00.000Z",
+      "fetchedAt": "2026-05-19T10:00:07.358Z",
+      "score": 0,
+      "linkTreatment": "NORMAL"
+    }
+  ],
+  "masthead": {
+    "title": "DIRIGO REPORT",
+    "subtitle": "Maine News that Matters • Updated hourly",
+    "mode": "STORY_FIRST"
   },
   "secondarySplash": [
     {
-      "storyId": "sample-secondary-1",
-      "sourceHeadline": "Property tax fears rise in coastal towns",
-      "displayHeadline": "PROPERTY TAX ANGER HITS COAST",
-      "url": "https://example.com/story2",
-      "source": "Portland Press Herald",
-      "publishedAt": "2026-05-12T12:30:00-04:00",
-      "fetchedAt": "2026-05-12T14:00:00-04:00",
-      "section": "AUGUSTA",
-      "labels": ["TAXES"],
-      "headlineMode": "TAXPAYER_ANGER",
-      "headlineIntensity": 3,
-      "publicNote": null,
-      "imageUrl": null,
-      "score": 72,
-      "storyClass": "TAXPAYER_MONEY"
+      "storyId": "164a6bb5c42ca5d1",
+      "sourceHeadline": "Hammond Lumber donates $100K to support victims and their families after Searsmont disaster",
+      "displayHeadline": "Hammond Lumber donates $100K to support victims and their families after Searsmont disaster",
+      "url": "https://www.bangordailynews.com/2026/05/18/midcoast/midcoast-business/searsmont-maine-robbins-lumber-fire-explosion-hammond-lumber-100k-donation/",
+      "source": "Bangor Daily News",
+      "publishedAt": "2026-05-18T18:04:38.000Z",
+      "fetchedAt": "2026-05-19T10:00:07.358Z",
+      "score": 0,
+      "linkTreatment": "NORMAL"
     },
     {
-      "storyId": "sample-secondary-2",
-      "sourceHeadline": "School districts warn of potential cuts",
-      "displayHeadline": "SCHOOL DISTRICTS WARN OF CUTS",
-      "url": "https://example.com/story3",
-      "source": "Maine Public",
-      "publishedAt": "2026-05-12T13:15:00-04:00",
-      "fetchedAt": "2026-05-12T14:00:00-04:00",
-      "section": "SCHOOLS / TOWN HALLS",
-      "labels": ["SCHOOLS"],
-      "headlineMode": "STRAIGHT_ALARM",
-      "headlineIntensity": 2,
-      "publicNote": null,
-      "imageUrl": null,
-      "score": 68,
-      "storyClass": "SCHOOLS_TOWN_HALLS"
+      "storyId": "d465391495d29e1c",
+      "sourceHeadline": "Maine cannot tax and spend its way to affordability | Opinion",
+      "displayHeadline": "Maine cannot tax and spend its way to affordability | Opinion",
+      "url": "https://www.pressherald.com/2026/05/19/maine-cannot-tax-and-spend-its-way-to-affordability-opinion/",
+      "source": "Portland Press Herald",
+      "publishedAt": "2026-05-19T08:28:00.000Z",
+      "fetchedAt": "2026-05-19T10:00:07.395Z",
+      "score": 0,
+      "linkTreatment": "NORMAL"
+    },
+    {
+      "storyId": "f64559333b3dbe07",
+      "sourceHeadline": "After 48 years in the classroom, this Maine teacher says community volunteers changed everything",
+      "displayHeadline": "After 48 years in the classroom, this Maine teacher says community volunteers changed everything",
+      "url": "https://www.pressherald.com/2026/05/19/after-48-years-in-the-classroom-this-maine-teacher-says-community-volunteers-changed-everything/",
+      "source": "Portland Press Herald",
+      "publishedAt": "2026-05-19T08:00:00.000Z",
+      "fetchedAt": "2026-05-19T10:00:07.395Z",
+      "score": 0,
+      "linkTreatment": "NORMAL"
+    },
+    {
+      "storyId": "dfa30d644617f2a8",
+      "sourceHeadline": "US Senate confirms key new Maine officials",
+      "displayHeadline": "US Senate confirms key new Maine officials... Developing",
+      "url": "https://www.pressherald.com/2026/05/18/us-senate-confirms-key-new-maine-officials/",
+      "source": "Portland Press Herald",
+      "publishedAt": "2026-05-18T22:56:15.000Z",
+      "fetchedAt": "2026-05-19T10:00:07.395Z",
+      "score": 0,
+      "linkTreatment": "DEVELOPING",
+      "editorialNote": "Check back for updates",
+      "publicNote": "Check back for updates"
+    },
+    {
+      "storyId": "2461fce80f060762",
+      "sourceHeadline": "Maine native Cole Anderson wins PGA Americas event in Peru",
+      "displayHeadline": "Maine native Cole Anderson wins PGA Americas event in Peru",
+      "url": "https://www.pressherald.com/2026/05/18/maine-native-cole-anderson-wins-pga-america-event-in-peru/",
+      "source": "Portland Press Herald",
+      "publishedAt": "2026-05-18T18:40:58.000Z",
+      "fetchedAt": "2026-05-19T10:00:07.395Z",
+      "score": 0,
+      "linkTreatment": "NORMAL"
     }
   ],
   "columns": {
-    "left": [
-      {
-        "title": "AUGUSTA",
-        "stories": [
-          {
-            "storyId": "sample-left-1",
-            "sourceHeadline": "Governor calls late meeting",
-            "displayHeadline": "GOVERNOR CALLS LATE MEETING",
-            "url": "https://example.com/story4",
-            "source": "News Center Maine",
-            "publishedAt": "2026-05-12T13:50:00-04:00",
-            "fetchedAt": "2026-05-12T14:00:00-04:00",
-            "section": "AUGUSTA",
-            "labels": ["STATEHOUSE"],
-            "headlineMode": "COMPRESSED",
-            "headlineIntensity": 1,
-            "publicNote": null,
-            "imageUrl": null,
-            "score": 65,
-            "storyClass": "POLITICAL_CONFLICT"
-          }
-        ]
-      },
-      {
-        "title": "SCHOOLS / TOWN HALLS",
-        "stories": [
-          {
-            "storyId": "sample-left-2",
-            "sourceHeadline": "Cape Elizabeth school board to vote on budget",
-            "displayHeadline": "CAPE SCHOOL BUDGET VOTE TONIGHT",
-            "url": "https://example.com/story5",
-            "source": "Portland Press Herald",
-            "publishedAt": "2026-05-12T11:00:00-04:00",
-            "fetchedAt": "2026-05-12T14:00:00-04:00",
-            "section": "SCHOOLS / TOWN HALLS",
-            "labels": ["SCHOOLS", "VOTE"],
-            "headlineMode": "COMPRESSED",
-            "headlineIntensity": 1,
-            "publicNote": null,
-            "imageUrl": null,
-            "score": 58,
-            "storyClass": "SCHOOLS_TOWN_HALLS"
-          }
-        ]
-      }
-    ],
-    "center": [
-      {
-        "title": "WEATHER / POWER",
-        "stories": [
-          {
-            "storyId": "sample-center-1",
-            "sourceHeadline": "High wind warning issued for coastal Maine",
-            "displayHeadline": "COAST WARNED: HIGH WINDS COMING",
-            "url": "https://example.com/story6",
-            "source": "NWS Gray",
-            "publishedAt": "2026-05-12T13:30:00-04:00",
-            "fetchedAt": "2026-05-12T14:00:00-04:00",
-            "section": "WEATHER / POWER",
-            "labels": ["ALERT", "WEATHER"],
-            "headlineMode": "STRAIGHT_ALARM",
-            "headlineIntensity": 3,
-            "publicNote": null,
-            "imageUrl": null,
-            "score": 74,
-            "storyClass": "WEATHER_POWER_ALARM"
-          }
-        ]
-      },
-      {
-        "title": "COURTS / COPS",
-        "stories": [
-          {
-            "storyId": "sample-center-2",
-            "sourceHeadline": "Man charged in connection with Portland assault",
-            "displayHeadline": "Man charged in connection with Portland assault",
-            "url": "https://example.com/story7",
-            "source": "Portland Press Herald",
-            "publishedAt": "2026-05-12T12:00:00-04:00",
-            "fetchedAt": "2026-05-12T14:00:00-04:00",
-            "section": "COURTS / COPS",
-            "labels": ["COURTS"],
-            "headlineMode": "SOURCE_HEADLINE",
-            "headlineIntensity": 0,
-            "publicNote": null,
-            "imageUrl": null,
-            "score": 52,
-            "storyClass": "COURTS_COPS"
-          }
-        ]
-      }
-    ],
-    "right": [
-      {
-        "title": "WEIRD MAINE",
-        "stories": [
-          {
-            "storyId": "sample-right-1",
-            "sourceHeadline": "Moose wanders into downtown Bangor parking garage",
-            "displayHeadline": "MOOSE WALKS INTO TROUBLE",
-            "url": "https://example.com/story8",
-            "source": "Bangor Daily News",
-            "publishedAt": "2026-05-12T13:00:00-04:00",
-            "fetchedAt": "2026-05-12T14:00:00-04:00",
-            "section": "WEIRD MAINE",
-            "labels": ["WEIRD"],
-            "headlineMode": "WEIRD_MAINE",
-            "headlineIntensity": 2,
-            "publicNote": null,
-            "imageUrl": null,
-            "score": 61,
-            "storyClass": "LOCAL_WEIRD"
-          }
-        ]
-      },
-      {
-        "title": "COAST / LOBSTER / FISHERIES",
-        "stories": [
-          {
-            "storyId": "sample-right-2",
-            "sourceHeadline": "Lobster prices hold steady as season opens",
-            "displayHeadline": "LOBSTER PRICES HOLD STEADY",
-            "url": "https://example.com/story9",
-            "source": "Maine Public",
-            "publishedAt": "2026-05-12T10:00:00-04:00",
-            "fetchedAt": "2026-05-12T14:00:00-04:00",
-            "section": "COAST / LOBSTER / FISHERIES",
-            "labels": [],
-            "headlineMode": "COMPRESSED",
-            "headlineIntensity": 1,
-            "publicNote": null,
-            "imageUrl": null,
-            "score": 49,
-            "storyClass": "MAINE_IDENTITY"
-          }
-        ]
-      }
-    ]
-  },
-  "footerLinks": [],
-  "editorialSummary": "Budget conflict and weather threat dominate this hour. No above-logo emergency selected.",
-  "archivePath": "/archive/2026-05-12/14"
+    "left": {
+      "title": "SOUTHERN MAINE",
+      "stories": [
+        {
+          "storyId": "f64559333b3dbe07",
+          "sourceHeadline": "After 48 years in the classroom, this Maine teacher says community volunteers changed everything",
+          "displayHeadline": "After 48 years in the classroom, this Maine teacher says community volunteers changed everything",
+          "url": "https://www.pressherald.com/2026/05/19/after-48-years-in-the-classroom-this-maine-teacher-says-community-volunteers-changed-everything/",
+          "source": "Portland Press Herald",
+          "publishedAt": "2026-05-19T08:00:00.000Z",
+          "fetchedAt": "2026-05-19T10:00:07.395Z",
+          "score": 0,
+          "linkTreatment": "NORMAL",
+          "editorialSection": "SOUTHERN_MAINE"
+        },
+        {
+          "storyId": "1da31d75d5068719",
+          "sourceHeadline": "9 Maine art walks to stroll through this summer",
+          "displayHeadline": "9 Maine art walks to stroll through this summer",
+          "url": "https://www.pressherald.com/2026/05/18/9-maine-art-walks-to-stroll-through-this-summer/",
+          "source": "Portland Press Herald",
+          "publishedAt": "2026-05-18T12:00:00.000Z",
+          "fetchedAt": "2026-05-19T10:00:07.395Z",
+          "score": 0,
+          "linkTreatment": "NORMAL",
+          "editorialSection": "SOUTHERN_MAINE"
+        },
+        {
+          "storyId": "acd03f267e054fa1",
+          "sourceHeadline": "Explore Maine’s rural future and how policy could shape it at Maine Policy Review panel May 20",
+          "displayHeadline": "Explore Maine’s rural future and how policy could shape it at Maine Policy Review panel May 20",
+          "url": "https://umaine.edu/news/2026/05/explore-maines-rural-future-and-how-policy-could-shape-it-at-maine-policy-review-panel-may-20/",
+          "source": "University of Maine News",
+          "publishedAt": "2026-05-15T13:05:30.000Z",
+          "fetchedAt": "2026-05-19T10:00:11.901Z",
+          "score": 0,
+          "linkTreatment": "NORMAL",
+          "editorialSection": "FRONT_PAGE"
+        },
+        {
+          "storyId": "2c3616c125c906b7",
+          "sourceHeadline": "Portland recycling company embarks on $36M expansion",
+          "displayHeadline": "Portland recycling company embarks on $36M expansion",
+          "url": "https://mainebiz.biz/article/portland-recycling-company-embarks-on-36m-expansion/",
+          "source": "Mainebiz",
+          "publishedAt": "2026-05-18T12:37:35.000Z",
+          "fetchedAt": "2026-05-19T10:00:14.356Z",
+          "score": 0,
+          "linkTreatment": "NORMAL",
+          "editorialSection": "SOUTHERN_MAINE"
+        }
+      ]
+    },
+    "center": {
+      "title": "CENTRAL & NORTHERN MAINE",
+      "stories": [
+        {
+          "storyId": "aa673d11c160af33",
+          "sourceHeadline": "Aroostook couple’s new lakeside restaurant brings urban fare to The County",
+          "displayHeadline": "Aroostook couple’s new lakeside restaurant brings urban fare to The County... Developing",
+          "url": "https://www.bangordailynews.com/2026/05/19/aroostook/aroostook-business/lakeside-restaurant-new-limerick-maine/",
+          "source": "Bangor Daily News",
+          "publishedAt": "2026-05-19T05:00:00.000Z",
+          "fetchedAt": "2026-05-19T10:00:07.358Z",
+          "score": 0,
+          "linkTreatment": "DEVELOPING",
+          "editorialSection": "BANGOR_NORTHERN_MAINE",
+          "editorialNote": "Check back for updates",
+          "publicNote": "Check back for updates"
+        },
+        {
+          "storyId": "b8006a36b24b259d",
+          "sourceHeadline": "A Penobscot County sporting camp that hosted star athletes is selling for $1M",
+          "displayHeadline": "A Penobscot County sporting camp that hosted star athletes is selling for $1M",
+          "url": "https://www.bangordailynews.com/2026/05/19/business/business-housing/penobscot-county-sporting-camp-for-sale-joam40zk0w/",
+          "source": "Bangor Daily News",
+          "publishedAt": "2026-05-19T05:00:00.000Z",
+          "fetchedAt": "2026-05-19T10:00:07.358Z",
+          "score": 0,
+          "linkTreatment": "NORMAL",
+          "editorialSection": "BANGOR_NORTHERN_MAINE"
+        },
+        {
+          "storyId": "2461fce80f060762",
+          "sourceHeadline": "Maine native Cole Anderson wins PGA Americas event in Peru",
+          "displayHeadline": "Maine native Cole Anderson wins PGA Americas event in Peru",
+          "url": "https://www.pressherald.com/2026/05/18/maine-native-cole-anderson-wins-pga-america-event-in-peru/",
+          "source": "Portland Press Herald",
+          "publishedAt": "2026-05-18T18:40:58.000Z",
+          "fetchedAt": "2026-05-19T10:00:07.395Z",
+          "score": 0,
+          "linkTreatment": "NORMAL",
+          "editorialSection": "MIDCOAST"
+        },
+        {
+          "storyId": "c7a3f18942b28f5c",
+          "sourceHeadline": "Maine native Cole Anderson wins PGA Americas event in Peru",
+          "displayHeadline": "Maine native Cole Anderson wins PGA Americas event in Peru",
+          "url": "https://www.sunjournal.com/2026/05/18/maine-native-cole-anderson-wins-pga-america-event-in-peru/",
+          "source": "Sun Journal",
+          "publishedAt": "2026-05-18T18:40:58.000Z",
+          "fetchedAt": "2026-05-19T10:00:08.184Z",
+          "score": 0,
+          "linkTreatment": "NORMAL",
+          "editorialSection": "MIDCOAST"
+        },
+        {
+          "storyId": "0e4e81a46cb12052",
+          "sourceHeadline": "Obituary: Margaret Deans Totten",
+          "displayHeadline": "Obituary: Margaret Deans Totten",
+          "url": "https://www.pressherald.com/2026/05/15/obituarymargaret-deans-totten/",
+          "source": "Times Record",
+          "publishedAt": "2026-05-15T05:01:01.000Z",
+          "fetchedAt": "2026-05-19T10:00:08.386Z",
+          "score": 0,
+          "linkTreatment": "NORMAL",
+          "editorialSection": "MIDCOAST"
+        },
+        {
+          "storyId": "1e42682aacaec296",
+          "sourceHeadline": "Mapping the life of a Bath-born American legacy | Column",
+          "displayHeadline": "Mapping the life of a Bath-born American legacy | Column",
+          "url": "https://www.pressherald.com/2026/05/13/mapping-the-life-of-a-bath-born-american-legacy-column/",
+          "source": "Times Record",
+          "publishedAt": "2026-05-13T19:24:16.000Z",
+          "fetchedAt": "2026-05-19T10:00:08.386Z",
+          "score": 0,
+          "linkTreatment": "NORMAL",
+          "editorialSection": "MIDCOAST"
+        },
+        {
+          "storyId": "47559a1152ce6b29",
+          "sourceHeadline": "Brunswick nonprofit produce provider brings on first paid director",
+          "displayHeadline": "EXCLUSIVE: Brunswick nonprofit produce provider brings on first paid director",
+          "url": "https://www.pressherald.com/2026/05/11/brunswick-nonprofit-produce-provider-brings-on-first-paid-director/",
+          "source": "Times Record",
+          "publishedAt": "2026-05-11T15:01:35.000Z",
+          "fetchedAt": "2026-05-19T10:00:08.387Z",
+          "score": 0,
+          "linkTreatment": "EXCLUSIVE",
+          "editorialSection": "MIDCOAST"
+        },
+        {
+          "storyId": "2461fce80f060762",
+          "sourceHeadline": "Maine native Cole Anderson wins PGA Americas event in Peru",
+          "displayHeadline": "Maine native Cole Anderson wins PGA Americas event in Peru",
+          "url": "https://www.pressherald.com/2026/05/18/maine-native-cole-anderson-wins-pga-america-event-in-peru/",
+          "source": "Portland Press Herald Sports",
+          "publishedAt": "2026-05-18T18:40:58.000Z",
+          "fetchedAt": "2026-05-19T10:00:11.147Z",
+          "score": 0,
+          "linkTreatment": "NORMAL",
+          "editorialSection": "MIDCOAST"
+        },
+        {
+          "storyId": "70260828f86a4ad4",
+          "sourceHeadline": "Andrea Gifford appointed University of Maine dean of students",
+          "displayHeadline": "Andrea Gifford appointed University of Maine dean of students",
+          "url": "https://umaine.edu/news/2026/05/andrea-gifford-appointed-university-of-maine-dean-of-students/",
+          "source": "University of Maine News",
+          "publishedAt": "2026-05-11T19:28:07.000Z",
+          "fetchedAt": "2026-05-19T10:00:11.901Z",
+          "score": 0,
+          "linkTreatment": "NORMAL",
+          "editorialSection": "BANGOR_NORTHERN_MAINE"
+        },
+        {
+          "storyId": "89f5ca1b8951a0fa",
+          "sourceHeadline": "Jenny Boyden appointed University of Maine vice president for finance and administration and chief business officer",
+          "displayHeadline": "Jenny Boyden appointed University of Maine vice president for finance and administration and chief business officer",
+          "url": "https://umaine.edu/news/2026/05/jenny-boyden-appointed-university-of-maine-vice-president-for-finance-and-administration-and-chief-business-officer/",
+          "source": "University of Maine News",
+          "publishedAt": "2026-05-11T18:50:45.000Z",
+          "fetchedAt": "2026-05-19T10:00:11.901Z",
+          "score": 0,
+          "linkTreatment": "NORMAL",
+          "editorialSection": "BANGOR_NORTHERN_MAINE"
+        },
+        {
+          "storyId": "b06455f631dcd233",
+          "sourceHeadline": "From Orono to Machias, UMaine commencement speakers reflect on courage, resilience and community",
+          "displayHeadline": "From Orono to Machias, UMaine commencement speakers reflect on courage, resilience and community",
+          "url": "https://umaine.edu/news/2026/05/from-orono-to-machias-umaine-commencement-speakers-reflect-on-courage-resilience-and-community/",
+          "source": "University of Maine News",
+          "publishedAt": "2026-05-11T13:41:46.000Z",
+          "fetchedAt": "2026-05-19T10:00:11.901Z",
+          "score": 0,
+          "linkTreatment": "NORMAL",
+          "editorialSection": "BANGOR_NORTHERN_MAINE"
+        },
+        {
+          "storyId": "4255ec18498b9d14",
+          "sourceHeadline": "Bisson, Corey and Kennedy named winners of the Steve Gould Award for selfless service to UMaine",
+          "displayHeadline": "Bisson, Corey and Kennedy named winners of the Steve Gould Award for selfless service to UMaine",
+          "url": "https://umaine.edu/news/2026/05/bisson-corey-and-kennedy-named-winners-of-the-steve-gould-award-for-selfless-service-to-umaine/",
+          "source": "University of Maine News",
+          "publishedAt": "2026-05-07T14:16:23.000Z",
+          "fetchedAt": "2026-05-19T10:00:11.901Z",
+          "score": 0,
+          "linkTreatment": "NORMAL",
+          "editorialSection": "MIDCOAST"
+        },
+        {
+          "storyId": "f268a5379bd2c033",
+          "sourceHeadline": "‘The Maine Question’ asks how to go from rural Maine to Hollywood with Tim Simons",
+          "displayHeadline": "‘The Maine Question’ asks how to go from rural Maine to Hollywood with Tim Simons",
+          "url": "https://umaine.edu/news/2026/05/the-maine-question-asks-how-to-go-from-rural-maine-to-hollywood-with-tim-simons/",
+          "source": "University of Maine News",
+          "publishedAt": "2026-05-01T17:42:33.000Z",
+          "fetchedAt": "2026-05-19T10:00:11.901Z",
+          "score": 0,
+          "linkTreatment": "NORMAL",
+          "editorialSection": "BANGOR_NORTHERN_MAINE"
+        }
+      ]
+    },
+    "right": {
+      "title": "STATEHOUSE & COURTS",
+      "stories": [
+        {
+          "storyId": "ea93290be665d424",
+          "sourceHeadline": "There Have Been Lots of High Notes in This Lewiston Guitar Maker’s 50-Year Career",
+          "displayHeadline": "There Have Been Lots of High Notes in This Lewiston Guitar Maker’s 50-Year Career",
+          "url": "https://downeast.com/maine-made/dana-bourgeois-guitars/",
+          "source": "Down East Magazine",
+          "publishedAt": "2026-04-28T16:59:18.000Z",
+          "fetchedAt": "2026-05-19T10:00:05.444Z",
+          "score": 0,
+          "linkTreatment": "NORMAL",
+          "editorialSection": "COURTS_COPS"
+        },
+        {
+          "storyId": "0004d11b20b95020",
+          "sourceHeadline": "A Restaurant Run By Friends Features Some Surprising Culinary Companions",
+          "displayHeadline": "A Restaurant Run By Friends Features Some Surprising Culinary Companions",
+          "url": "https://downeast.com/food-drink/bread-and-friends-maine/",
+          "source": "Down East Magazine",
+          "publishedAt": "2026-04-28T15:34:46.000Z",
+          "fetchedAt": "2026-05-19T10:00:05.444Z",
+          "score": 0,
+          "linkTreatment": "NORMAL",
+          "editorialSection": "WEATHER_POWER"
+        },
+        {
+          "storyId": "918b32bf6615403a",
+          "sourceHeadline": "Maine’s biggest ski resort is in a dispute over $150K of taxpayer money",
+          "displayHeadline": "Maine’s biggest ski resort is in a dispute over $150K of taxpayer money",
+          "url": "https://www.bangordailynews.com/2026/05/19/politics/state-politics/sugarloaf-ski-resort-tax-money-dispute-joam40zk0w/",
+          "source": "Bangor Daily News",
+          "publishedAt": "2026-05-19T05:00:00.000Z",
+          "fetchedAt": "2026-05-19T10:00:07.358Z",
+          "score": 0,
+          "linkTreatment": "NORMAL",
+          "editorialSection": "COURTS_COPS"
+        },
+        {
+          "storyId": "164a6bb5c42ca5d1",
+          "sourceHeadline": "Hammond Lumber donates $100K to support victims and their families after Searsmont disaster",
+          "displayHeadline": "Hammond Lumber donates $100K to support victims and their families after Searsmont disaster",
+          "url": "https://www.bangordailynews.com/2026/05/18/midcoast/midcoast-business/searsmont-maine-robbins-lumber-fire-explosion-hammond-lumber-100k-donation/",
+          "source": "Bangor Daily News",
+          "publishedAt": "2026-05-18T18:04:38.000Z",
+          "fetchedAt": "2026-05-19T10:00:07.358Z",
+          "score": 0,
+          "linkTreatment": "NORMAL",
+          "editorialSection": "COURTS_COPS"
+        },
+        {
+          "storyId": "d465391495d29e1c",
+          "sourceHeadline": "Maine cannot tax and spend its way to affordability | Opinion",
+          "displayHeadline": "Maine cannot tax and spend its way to affordability | Opinion",
+          "url": "https://www.pressherald.com/2026/05/19/maine-cannot-tax-and-spend-its-way-to-affordability-opinion/",
+          "source": "Portland Press Herald",
+          "publishedAt": "2026-05-19T08:28:00.000Z",
+          "fetchedAt": "2026-05-19T10:00:07.395Z",
+          "score": 0,
+          "linkTreatment": "NORMAL",
+          "editorialSection": "AUGUSTA_STATEHOUSE"
+        },
+        {
+          "storyId": "dfa30d644617f2a8",
+          "sourceHeadline": "US Senate confirms key new Maine officials",
+          "displayHeadline": "US Senate confirms key new Maine officials... Developing",
+          "url": "https://www.pressherald.com/2026/05/18/us-senate-confirms-key-new-maine-officials/",
+          "source": "Portland Press Herald",
+          "publishedAt": "2026-05-18T22:56:15.000Z",
+          "fetchedAt": "2026-05-19T10:00:07.395Z",
+          "score": 0,
+          "linkTreatment": "DEVELOPING",
+          "editorialSection": "AUGUSTA_STATEHOUSE",
+          "editorialNote": "Check back for updates",
+          "publicNote": "Check back for updates"
+        },
+        {
+          "storyId": "675ba089016a247a",
+          "sourceHeadline": "Why Edgar Jones’ films matter to Mainers | Opinion",
+          "displayHeadline": "Why Edgar Jones’ films matter to Mainers | Opinion",
+          "url": "https://www.pressherald.com/2026/05/18/why-edgar-jones-films-matter-for-mainers-opinion/",
+          "source": "Portland Press Herald",
+          "publishedAt": "2026-05-18T16:32:17.000Z",
+          "fetchedAt": "2026-05-19T10:00:07.395Z",
+          "score": 0,
+          "linkTreatment": "NORMAL",
+          "editorialSection": "AUGUSTA_STATEHOUSE"
+        },
+        {
+          "storyId": "3d9a7ec76d3e791b",
+          "sourceHeadline": "6 Maine events this week include ‘The Laugh Track,’ Sandy River Music Festival",
+          "displayHeadline": "6 Maine events this week include ‘The Laugh Track,’ Sandy River Music Festival",
+          "url": "https://www.pressherald.com/2026/05/18/6-maine-events-this-week-include-the-laugh-track-sandy-river-music-festival/",
+          "source": "Portland Press Herald",
+          "publishedAt": "2026-05-18T15:00:00.000Z",
+          "fetchedAt": "2026-05-19T10:00:07.395Z",
+          "score": 0,
+          "linkTreatment": "NORMAL",
+          "editorialSection": "COURTS_COPS"
+        },
+        {
+          "storyId": "44ecd4ae9363c299",
+          "sourceHeadline": "Righteous Brothers’ Bill Medley’s got that lovin’ feelin’ about his show in Maine",
+          "displayHeadline": "Righteous Brothers’ Bill Medley’s got that lovin’ feelin’ about his show in Maine",
+          "url": "https://www.pressherald.com/2026/05/18/righteous-brothers-bill-medleys-got-that-lovin-feelin-about-maine/",
+          "source": "Portland Press Herald",
+          "publishedAt": "2026-05-18T12:58:28.000Z",
+          "fetchedAt": "2026-05-19T10:00:07.395Z",
+          "score": 0,
+          "linkTreatment": "NORMAL",
+          "editorialSection": "AUGUSTA_STATEHOUSE"
+        },
+        {
+          "storyId": "b89eae66b142d04c",
+          "sourceHeadline": "Maine cannot tax and spend its way to affordability | Opinion",
+          "displayHeadline": "Maine cannot tax and spend its way to affordability | Opinion",
+          "url": "https://www.sunjournal.com/2026/05/19/maine-cannot-tax-and-spend-its-way-to-affordability-opinion/",
+          "source": "Sun Journal",
+          "publishedAt": "2026-05-19T08:28:00.000Z",
+          "fetchedAt": "2026-05-19T10:00:08.184Z",
+          "score": 0,
+          "linkTreatment": "NORMAL",
+          "editorialSection": "AUGUSTA_STATEHOUSE"
+        },
+        {
+          "storyId": "2fb540a11dc21b31",
+          "sourceHeadline": "Where to observe Memorial Day in Lewiston-Auburn and western Maine",
+          "displayHeadline": "Where to observe Memorial Day in Lewiston-Auburn and western Maine",
+          "url": "https://www.sunjournal.com/2026/05/19/where-to-observe-memorial-day-across-western-maine/",
+          "source": "Sun Journal",
+          "publishedAt": "2026-05-19T08:00:00.000Z",
+          "fetchedAt": "2026-05-19T10:00:08.184Z",
+          "score": 0,
+          "linkTreatment": "NORMAL",
+          "editorialSection": "COURTS_COPS"
+        },
+        {
+          "storyId": "e9608e00a6011e51",
+          "sourceHeadline": "Obituary: Arthur J. Rouleau",
+          "displayHeadline": "Obituary: Arthur J. Rouleau",
+          "url": "https://www.sunjournal.com/2026/05/19/obituary-arthur-j-rouleau-2/",
+          "source": "Sun Journal",
+          "publishedAt": "2026-05-19T05:01:01.000Z",
+          "fetchedAt": "2026-05-19T10:00:08.184Z",
+          "score": 0,
+          "linkTreatment": "NORMAL",
+          "editorialSection": "COURTS_COPS"
+        },
+        {
+          "storyId": "a826249b1ffbedd7",
+          "sourceHeadline": "US Senate confirms key new Maine officials",
+          "displayHeadline": "US Senate confirms key new Maine officials... Developing",
+          "url": "https://www.sunjournal.com/2026/05/18/us-senate-confirms-key-new-maine-officials/",
+          "source": "Sun Journal",
+          "publishedAt": "2026-05-18T22:56:15.000Z",
+          "fetchedAt": "2026-05-19T10:00:08.184Z",
+          "score": 0,
+          "linkTreatment": "DEVELOPING",
+          "editorialSection": "AUGUSTA_STATEHOUSE",
+          "editorialNote": "Check back for updates",
+          "publicNote": "Check back for updates"
+        },
+        {
+          "storyId": "1288cbf26bcef859",
+          "sourceHeadline": "Why Edgar Jones’ films matter to Mainers | Opinion",
+          "displayHeadline": "Why Edgar Jones’ films matter to Mainers | Opinion",
+          "url": "https://www.sunjournal.com/2026/05/18/why-edgar-jones-films-matter-for-mainers-opinion/",
+          "source": "Sun Journal",
+          "publishedAt": "2026-05-18T16:32:17.000Z",
+          "fetchedAt": "2026-05-19T10:00:08.184Z",
+          "score": 0,
+          "linkTreatment": "NORMAL",
+          "editorialSection": "AUGUSTA_STATEHOUSE"
+        },
+        {
+          "storyId": "488fe760da7d9330",
+          "sourceHeadline": "6 Maine events this week include ‘The Laugh Track,’ Sandy River Music Festival",
+          "displayHeadline": "6 Maine events this week include ‘The Laugh Track,’ Sandy River Music Festival",
+          "url": "https://www.sunjournal.com/2026/05/18/6-maine-events-this-week-include-the-laugh-track-sandy-river-music-festival/",
+          "source": "Sun Journal",
+          "publishedAt": "2026-05-18T15:00:00.000Z",
+          "fetchedAt": "2026-05-19T10:00:08.184Z",
+          "score": 0,
+          "linkTreatment": "NORMAL",
+          "editorialSection": "COURTS_COPS"
+        }
+      ]
+    }
+  }
 }

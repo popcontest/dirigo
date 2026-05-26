@@ -1,0 +1,195 @@
+{
+  "editionTime": "2026-05-21T20:56:23.641Z",
+  "inputStoryCount": 519,
+  "acceptedStoryCount": 79,
+  "rejectedStoryCount": 440,
+  "acceptedBySource": {
+    "Down East Magazine": 2,
+    "Bangor Daily News": 9,
+    "Portland Press Herald": 1,
+    "Sun Journal": 4,
+    "Times Record": 4,
+    "Journal Tribune": 11,
+    "The Forecaster": 8,
+    "Portland Press Herald Sports": 4,
+    "University of Maine News": 19,
+    "Mainebiz": 9,
+    "Central Maine": 5,
+    "Natural Resources Council of Maine": 3
+  },
+  "rejectedBySource": {
+    "Working Waterfront": 1,
+    "National Fisherman": 2,
+    "WorkBoat Magazine": 2,
+    "Maine Boats, Homes & Harbors": 2,
+    "Down East Magazine": 10,
+    "Appalachian Mountain Club": 20,
+    "Maine Hiking": 1,
+    "Portland Stage": 1,
+    "Colby College Museum of Art": 1,
+    "Bangor Daily News": 11,
+    "Portland Press Herald": 49,
+    "Sun Journal": 46,
+    "Times Record": 46,
+    "Journal Tribune": 39,
+    "The Forecaster": 42,
+    "The Weekly Packet": 10,
+    "Portland Press Herald Sports": 46,
+    "Bowdoin Orient": 10,
+    "University of Maine News": 5,
+    "Mainebiz": 1,
+    "Central Maine": 45,
+    "NH Public Radio": 1,
+    "VT Digger": 30,
+    "MassLive": 1,
+    "Boston.com": 10,
+    "ISO New England": 1,
+    "Natural Resources Council of Maine": 7
+  },
+  "topRejectedStories": [
+    {
+      "headline": "[Mock] Sample story from Working Waterfront",
+      "source": "Working Waterfront",
+      "url": "https://workingwaterfront.com",
+      "maineRelevanceScore": 33,
+      "reason": "Maine local source; Mentions Maine industries/topics (1 times)"
+    },
+    {
+      "headline": "[Mock] Sample story from National Fisherman",
+      "source": "National Fisherman",
+      "url": "https://nationalfisherman.com",
+      "maineRelevanceScore": 0,
+      "reason": "National source (requires Maine entity match); Source requires Maine entity match - none found"
+    },
+    {
+      "headline": "[Mock] Sample story from WorkBoat Magazine",
+      "source": "WorkBoat Magazine",
+      "url": "https://workboat.com",
+      "maineRelevanceScore": 0,
+      "reason": "Source requires Maine entity match - none found"
+    },
+    {
+      "headline": "[Mock] Sample story from Maine Boats, Homes & Harbors",
+      "source": "Maine Boats, Homes & Harbors",
+      "url": "https://maineboats.com",
+      "maineRelevanceScore": 55,
+      "reason": "Maine local source; Mentions Maine (1 times); URL contains Maine indicators"
+    },
+    {
+      "headline": "Vote for Your Faves in Our 2026 Best of Maine Reader Poll!",
+      "source": "Down East Magazine",
+      "url": "https://downeast.com/best-of-maine/poll/",
+      "maineRelevanceScore": 55,
+      "reason": "Maine local source; Mentions Maine (3 times); URL contains Maine indicators"
+    },
+    {
+      "headline": "This Woman Doesn’t Want You to Mow",
+      "source": "Down East Magazine",
+      "url": "https://downeast.com/land-wildlife/ag-allies-grassland-birds/",
+      "maineRelevanceScore": 50,
+      "reason": "Maine local source; Mentions Maine (1 times)"
+    },
+    {
+      "headline": "When It Comes to Heading Back to School, There Is No Age Limit",
+      "source": "Down East Magazine",
+      "url": "https://downeast.com/sponsored-content/no-age-limit-on-heading-back-to-school/",
+      "maineRelevanceScore": 25,
+      "reason": "Maine local source"
+    },
+    {
+      "headline": "The Great Maine Scavenger Hunt",
+      "source": "Down East Magazine",
+      "url": "https://downeast.com/travel-outdoors/greatmainescavengerhunt/",
+      "maineRelevanceScore": 55,
+      "reason": "Maine local source; Mentions Maine (2 times); URL contains Maine indicators"
+    },
+    {
+      "headline": "Daunting Projects (And Ghosts) Don’t Spook a Rockland DIYer",
+      "source": "Down East Magazine",
+      "url": "https://downeast.com/home-and-garden/meg-rich-diy-rockland-home-renovation/",
+      "maineRelevanceScore": 55,
+      "reason": "Maine local source; Mentions Maine cities/towns (2 times)"
+    },
+    {
+      "headline": "May 2026",
+      "source": "Down East Magazine",
+      "url": "https://downeast.com/issues/may-2026/",
+      "maineRelevanceScore": 50,
+      "reason": "Maine local source; Mentions Maine (2 times)"
+    },
+    {
+      "headline": "Down East Magazine’s Cartoon Caption Contest",
+      "source": "Down East Magazine",
+      "url": "https://downeast.com/contests/cartoon-caption-contest/",
+      "maineRelevanceScore": 25,
+      "reason": "Maine local source"
+    },
+    {
+      "headline": "Have You Checked Out Maine’s Libraries of Things?",
+      "source": "Down East Magazine",
+      "url": "https://downeast.com/arts-leisure/maine-library-of-things/",
+      "maineRelevanceScore": 55,
+      "reason": "Maine local source; Mentions Maine (3 times); URL contains Maine indicators"
+    },
+    {
+      "headline": "Andwell Health Partners and Hospice of Southern Maine Announce Merger",
+      "source": "Down East Magazine",
+      "url": "https://downeast.com/sponsored-content/andwell-health-partners-and-hospice-of-southern-maine-announce-merger/",
+      "maineRelevanceScore": 55,
+      "reason": "Maine local source; Mentions Maine (3 times); URL contains Maine indicators"
+    },
+    {
+      "headline": "After Retiring from the MLB, Micah Johnson Took a Big Swing in the Art World",
+      "source": "Down East Magazine",
+      "url": "https://downeast.com/maine-made/micah-johnson-aku-journey-to-ibra/",
+      "maineRelevanceScore": 55,
+      "reason": "Maine local source; Mentions Maine (1 times); URL contains Maine indicators"
+    },
+    {
+      "headline": "Dispatches from the AMC 150 Relay: One Month In",
+      "source": "Appalachian Mountain Club",
+      "url": "https://www.outdoors.org/resources/amc-outdoors/features/dispatches-from-the-amc-150-relay-one-month-in/",
+      "maineRelevanceScore": 50,
+      "reason": "Maine local source; Mentions Maine (1 times)"
+    },
+    {
+      "headline": "AMC’s First Youth Climate Summit",
+      "source": "Appalachian Mountain Club",
+      "url": "https://www.outdoors.org/resources/amc-outdoors/features/amcs-first-youth-climate-summit/",
+      "maineRelevanceScore": 50,
+      "reason": "Maine local source; Mentions Maine (1 times)"
+    },
+    {
+      "headline": "$100 Million a Year for Nature in Massachusetts",
+      "source": "Appalachian Mountain Club",
+      "url": "https://www.outdoors.org/resources/amc-outdoors/conservation-and-climate/100-million-nature-massachusetts/",
+      "maineRelevanceScore": 25,
+      "reason": "Maine local source"
+    },
+    {
+      "headline": "Bear-Resistant Canisters Required in the Pemigewasset Wilderness",
+      "source": "Appalachian Mountain Club",
+      "url": "https://www.outdoors.org/resources/amc-outdoors/news/bear-canisters-required-pemigewasett/",
+      "maineRelevanceScore": 25,
+      "reason": "Maine local source"
+    },
+    {
+      "headline": "Grow Outdoors: Why This Partnership Matters",
+      "source": "Appalachian Mountain Club",
+      "url": "https://www.outdoors.org/resources/amc-outdoors/features/grow-outdoors-why-this-partnership-matters/",
+      "maineRelevanceScore": 25,
+      "reason": "Maine local source"
+    },
+    {
+      "headline": "Which AMC Volunteer Opportunity Is Right for You?",
+      "source": "Appalachian Mountain Club",
+      "url": "https://www.outdoors.org/resources/amc-outdoors/features/amc-volunteer-guide/",
+      "maineRelevanceScore": 25,
+      "reason": "Maine local source"
+    }
+  ],
+  "warnings": [
+    "Low acceptance rate: 15.2% (79/519 stories accepted at 70+ threshold)",
+    "201 stories scored 50-69 (reviewed but not homepage)"
+  ]
+}

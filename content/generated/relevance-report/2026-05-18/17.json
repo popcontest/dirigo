@@ -1,0 +1,196 @@
+{
+  "editionTime": "2026-05-18T22:12:08.793Z",
+  "inputStoryCount": 519,
+  "acceptedStoryCount": 239,
+  "rejectedStoryCount": 280,
+  "acceptedBySource": {
+    "Maine Boats, Homes & Harbors": 1,
+    "Down East Magazine": 11,
+    "Appalachian Mountain Club": 3,
+    "Maine Hiking": 1,
+    "Portland Stage": 1,
+    "Bangor Daily News": 14,
+    "Portland Press Herald": 32,
+    "Sun Journal": 27,
+    "Times Record": 17,
+    "Journal Tribune": 28,
+    "The Forecaster": 36,
+    "The Weekly Packet": 1,
+    "Portland Press Herald Sports": 1,
+    "Bowdoin Orient": 3,
+    "University of Maine News": 18,
+    "Mainebiz": 8,
+    "Central Maine": 34,
+    "Natural Resources Council of Maine": 3
+  },
+  "rejectedBySource": {
+    "Working Waterfront": 1,
+    "National Fisherman": 2,
+    "WorkBoat Magazine": 2,
+    "Down East Magazine": 1,
+    "Appalachian Mountain Club": 17,
+    "Colby College Museum of Art": 1,
+    "Bangor Daily News": 6,
+    "Portland Press Herald": 18,
+    "Sun Journal": 23,
+    "Times Record": 33,
+    "Journal Tribune": 22,
+    "The Forecaster": 14,
+    "The Weekly Packet": 9,
+    "Portland Press Herald Sports": 49,
+    "Bowdoin Orient": 7,
+    "University of Maine News": 6,
+    "Mainebiz": 2,
+    "Central Maine": 16,
+    "NH Public Radio": 1,
+    "VT Digger": 30,
+    "MassLive": 1,
+    "Boston.com": 10,
+    "Maine Boats, Homes & Harbors": 1,
+    "ISO New England": 1,
+    "Natural Resources Council of Maine": 7
+  },
+  "topRejectedStories": [
+    {
+      "headline": "[Mock] Sample story from Working Waterfront",
+      "source": "Working Waterfront",
+      "url": "https://workingwaterfront.com",
+      "maineRelevanceScore": 38,
+      "reason": "Maine local source; Mentions Maine industries/topics (1 times)"
+    },
+    {
+      "headline": "[Mock] Sample story from National Fisherman",
+      "source": "National Fisherman",
+      "url": "https://nationalfisherman.com",
+      "maineRelevanceScore": 0,
+      "reason": "National source without Maine entity - penalized"
+    },
+    {
+      "headline": "[Mock] Sample story from WorkBoat Magazine",
+      "source": "WorkBoat Magazine",
+      "url": "https://workboat.com",
+      "maineRelevanceScore": 0,
+      "reason": "National source without Maine entity - penalized"
+    },
+    {
+      "headline": "Down East Magazine’s Cartoon Caption Contest",
+      "source": "Down East Magazine",
+      "url": "https://downeast.com/contests/cartoon-caption-contest/",
+      "maineRelevanceScore": 30,
+      "reason": "Maine local source"
+    },
+    {
+      "headline": "$100 Million a Year for Nature in Massachusetts",
+      "source": "Appalachian Mountain Club",
+      "url": "https://www.outdoors.org/resources/amc-outdoors/conservation-and-climate/100-million-nature-massachusetts/",
+      "maineRelevanceScore": 30,
+      "reason": "Maine local source"
+    },
+    {
+      "headline": "Bear-Resistant Canisters Required in the Pemigewasset Wilderness",
+      "source": "Appalachian Mountain Club",
+      "url": "https://www.outdoors.org/resources/amc-outdoors/news/bear-canisters-required-pemigewasett/",
+      "maineRelevanceScore": 30,
+      "reason": "Maine local source"
+    },
+    {
+      "headline": "Grow Outdoors: Why This Partnership Matters",
+      "source": "Appalachian Mountain Club",
+      "url": "https://www.outdoors.org/resources/amc-outdoors/features/grow-outdoors-why-this-partnership-matters/",
+      "maineRelevanceScore": 30,
+      "reason": "Maine local source"
+    },
+    {
+      "headline": "Which AMC Volunteer Opportunity Is Right for You?",
+      "source": "Appalachian Mountain Club",
+      "url": "https://www.outdoors.org/resources/amc-outdoors/features/amc-volunteer-guide/",
+      "maineRelevanceScore": 30,
+      "reason": "Maine local source"
+    },
+    {
+      "headline": "How the Bipartisan America the Beautiful Act Protects Public Lands",
+      "source": "Appalachian Mountain Club",
+      "url": "https://www.outdoors.org/resources/amc-outdoors/conservation-and-climate/how-the-bipartisan-america-the-beautiful-act-protects-public-lands/",
+      "maineRelevanceScore": 30,
+      "reason": "Maine local source"
+    },
+    {
+      "headline": "“Mommy’s Going to March Us Up the Mountain”: Jean Camuso on Her Family’s Lifelong Love of the AMC Huts",
+      "source": "Appalachian Mountain Club",
+      "url": "https://www.outdoors.org/resources/amc-outdoors/destinations-travel/family-connection-amc-huts/",
+      "maineRelevanceScore": 30,
+      "reason": "Maine local source"
+    },
+    {
+      "headline": "Hiking the White Mountains? Here’s What Staying at an AMC Hut Is Really Like",
+      "source": "Appalachian Mountain Club",
+      "url": "https://www.outdoors.org/resources/amc-outdoors/features/lakes-of-the-clouds-amc-hut-experience/",
+      "maineRelevanceScore": 30,
+      "reason": "Maine local source"
+    },
+    {
+      "headline": "[Mock] Sample story from Colby College Museum of Art",
+      "source": "Colby College Museum of Art",
+      "url": "https://colby.edu/museum",
+      "maineRelevanceScore": 0,
+      "reason": "National source without Maine entity - penalized"
+    },
+    {
+      "headline": "High winds hinder investigation of Searsmont mill explosion",
+      "source": "Bangor Daily News",
+      "url": "https://www.bangordailynews.com/2026/05/18/midcoast/midcoast-police-courts/investigation-searsmont-mill-explosion/",
+      "maineRelevanceScore": 30,
+      "reason": "Maine local source"
+    },
+    {
+      "headline": "Lincolnville firefighter injured in Searsmont lumber mill fire returns home",
+      "source": "Bangor Daily News",
+      "url": "https://www.bangordailynews.com/2026/05/18/midcoast/midcoast-police-courts/lincolnville-firefighter-injured-searsmont-mill-fire-returns-home/",
+      "maineRelevanceScore": 48,
+      "reason": "Maine local source; Mentions Maine industries/topics (1 times); Mentions Bangor (with Maine context)"
+    },
+    {
+      "headline": "Election officials prepare for possible midterm election interference",
+      "source": "Bangor Daily News",
+      "url": "https://www.bangordailynews.com/2026/05/18/nation/election-officials-prepare-possible-midterm-interference/",
+      "maineRelevanceScore": 40,
+      "reason": "Maine local source; Mentions Bangor (with Maine context)"
+    },
+    {
+      "headline": "Israel, Hezbollah war persists despite truce extension; Lebanon’s death toll nears 3,000",
+      "source": "Bangor Daily News",
+      "url": "https://www.bangordailynews.com/2026/05/18/politics/israel-hezbollah-war-persists-truce-extension/",
+      "maineRelevanceScore": 30,
+      "reason": "Maine local source"
+    },
+    {
+      "headline": "Trump dismisses lawsuit against IRS, court filing shows",
+      "source": "Bangor Daily News",
+      "url": "https://www.bangordailynews.com/2026/05/18/politics/trump-irs-lawsuit-dismissed/",
+      "maineRelevanceScore": 30,
+      "reason": "Maine local source"
+    },
+    {
+      "headline": "US Supreme Court turns away Eli Lilly’s challenge to whistleblower law",
+      "source": "Bangor Daily News",
+      "url": "https://www.bangordailynews.com/2026/05/18/nation/supreme-courte-denies-eli-lilly-whistleblower-challenge/",
+      "maineRelevanceScore": 40,
+      "reason": "Maine local source; Mentions Bangor (with Maine context)"
+    },
+    {
+      "headline": "Trump needs a reminder of what the president’s job is | Letter",
+      "source": "Portland Press Herald",
+      "url": "https://www.pressherald.com/2026/05/18/trump-needs-a-reminder-of-what-the-presidents-job-is-letter/",
+      "maineRelevanceScore": 30,
+      "reason": "Maine local source"
+    },
+    {
+      "headline": "Edward Hopper’s ‘Monhegan Lighthouse’ to be auctioned starting at $1M",
+      "source": "Portland Press Herald",
+      "url": "https://www.pressherald.com/2026/05/18/edward-hoppers-monhegan-lighthouse-to-be-auctioned-starting-at-1m/",
+      "maineRelevanceScore": 45,
+      "reason": "Maine local source; Mentions Maine cities/towns (1 times)"
+    }
+  ],
+  "warnings": []
+}

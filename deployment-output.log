@@ -1,0 +1,277 @@
+🚀 Deploying Dirigo Report to Hetzner VPS...
+Host: 87.99.151.133
+
+📦 Step 1: Installing system dependencies...
+Hit:1 https://mirror.hetzner.com/ubuntu/packages noble InRelease
+Hit:2 https://mirror.hetzner.com/ubuntu/packages noble-updates InRelease
+Hit:3 https://mirror.hetzner.com/ubuntu/packages noble-backports InRelease
+Hit:4 https://mirror.hetzner.com/ubuntu/security noble-security InRelease
+Hit:5 https://deb.nodesource.com/node_20.x nodistro InRelease
+Get:6 https://dl.cloudsmith.io/public/caddy/stable/deb/debian any-version InRelease [14.8 kB]
+Fetched 14.8 kB in 0s (38.6 kB/s)
+Reading package lists...
+Reading package lists...
+Building dependency tree...
+Reading state information...
+Calculating upgrade...
+The following packages will be upgraded:
+  libgnutls30t64 rsync
+debconf: unable to initialize frontend: Dialog
+debconf: (TERM is not set, so the dialog frontend is not usable.)
+debconf: falling back to frontend: Readline
+debconf: unable to initialize frontend: Readline
+debconf: (This frontend requires a controlling tty.)
+debconf: falling back to frontend: Teletype
+dpkg-preconfigure: unable to re-open stdin: 
+2 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.
+Need to get 0 B/1,445 kB of archives.
+After this operation, 20.5 kB of additional disk space will be used.
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 52506 files and directories currently installed.)
+Preparing to unpack .../rsync_3.2.7-1ubuntu1.4_amd64.deb ...
+Unpacking rsync (3.2.7-1ubuntu1.4) over (3.2.7-1ubuntu1.2) ...
+Preparing to unpack .../libgnutls30t64_3.8.3-1.1ubuntu3.6_amd64.deb ...
+Unpacking libgnutls30t64:amd64 (3.8.3-1.1ubuntu3.6) over (3.8.3-1.1ubuntu3.5) ...
+Setting up libgnutls30t64:amd64 (3.8.3-1.1ubuntu3.6) ...
+Setting up rsync (3.2.7-1ubuntu1.4) ...
+rsync.service is a disabled or a static unit not running, not starting it.
+Processing triggers for man-db (2.12.0-4build2) ...
+Processing triggers for libc-bin (2.39-0ubuntu8.7) ...
+debconf: unable to initialize frontend: Dialog
+debconf: (TERM is not set, so the dialog frontend is not usable.)
+debconf: falling back to frontend: Readline
+debconf: unable to initialize frontend: Readline
+debconf: (This frontend requires a controlling tty.)
+debconf: falling back to frontend: Teletype
+
+Restarting services...
+ systemctl restart packagekit.service
+
+Service restarts being deferred:
+ /etc/needrestart/restart.d/dbus.service
+ systemctl restart getty@tty1.service
+ systemctl restart serial-getty@ttyS0.service
+ systemctl restart systemd-logind.service
+ systemctl restart unattended-upgrades.service
+
+No containers need to be restarted.
+
+User sessions running outdated binaries:
+ root @ user manager service: systemd[432296]
+
+No VM guests are running outdated hypervisor (qemu) binaries on this host.
+Pending kernel upgrade
+----------------------
+
+Newer kernel available
+
+The currently running kernel version is 6.8.0-90-generic which is not the 
+expected kernel version 6.8.0-117-generic.
+
+Restarting the system to load the new kernel will not be handled automatically, 
+so you should consider rebooting.
+
+Reading package lists...
+Building dependency tree...
+Reading state information...
+curl is already the newest version (8.5.0-2ubuntu10.9).
+git is already the newest version (1:2.43.0-1ubuntu7.3).
+nginx is already the newest version (1.24.0-2ubuntu7.8).
+ufw is already the newest version (0.36.2-6).
+0 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.
+📦 Step 2: Installing Node.js 20.x...
+v20.20.2
+10.8.2
+📦 Step 3: Installing PM2...
+
+changed 90 packages in 3s
+
+8 packages are looking for funding
+  run `npm fund` for details
+npm notice
+npm notice New major version of npm available! 10.8.2 -> 11.15.0
+npm notice Changelog: https://github.com/npm/cli/releases/tag/v11.15.0
+npm notice To update run: npm install -g npm@11.15.0
+npm notice
+7.0.1
+👤 Step 4: Creating dirigo user...
+🌍 Step 5: Setting timezone...
+📤 Step 6: Uploading code...
+Transfer starting: 271 files
+./
+DEPLOYMENT-BACKUP-20260521-165844.md
+DEPLOYMENT-SUMMARY.md
+DIRIGO_PROMPT.txt
+FIXES_APPLIED.md
+MIGRATION-COMPLETE.md
+PERPLEXITY-NEXT-STEPS.md
+PERPLEXITY-SETUP-COMPLETE.md
+PERPLEXITY-SETUP.md
+SETUP_CRON.md
+SOLUTION.md
+STATIC-HTML-COMPLETE.md
+VPS-COMPLETE.md
+VPS-CRON-SETUP.md
+VPS-DEPLOY.md
+add-perplexity-key.sh
+com.dirigo.report.hourly-update.plist
+next-env.d.ts
+next.config.ts
+package.json
+setup-vps-cron.sh
+tsconfig.tsbuildinfo
+.claude/
+app/
+app/page.tsx
+app/admin-preview/
+app/admin-preview/page.tsx
+app/api/
+app/api/admin/
+app/api/admin/current-edition/
+app/api/admin/manual-overrides/
+app/api/admin/scored-stories/
+app/api/analytics/
+app/api/homepage/
+app/api/search/
+components/
+content/
+content/config/
+content/config/maineEntities.json
+content/config/sources.json
+content/generated/
+content/generated/07-classified.json
+content/generated/07-scored.json
+content/generated/21-classified.json
+content/generated/21-scored.json
+content/generated/current.json
+content/generated/current.json.pre-deploy.backup
+content/generated/current.safe-placeholder.json
+content/generated/current.sample-drudge-rich.json
+content/generated/source-status.json
+content/generated/archive/
+content/generated/archive/2026-05-13/
+content/generated/archive/2026-05-16/
+content/generated/editorial-decisions/
+content/generated/editorial-decisions/2026-05-13/
+content/generated/editorial-decisions/2026-05-16/
+content/generated/relevance-report/
+content/generated/relevance-report/2026-05-16/
+content/generated/relevance-report/2026-05-16/22.json
+content/generated/relevance-report/2026-05-18/
+content/generated/relevance-report/2026-05-18/17.json
+content/generated/relevance-report/2026-05-19/
+content/generated/relevance-report/2026-05-19/05.json
+content/generated/relevance-report/2026-05-19/06.json
+content/generated/relevance-report/2026-05-21/
+content/generated/relevance-report/2026-05-21/15.json
+content/generated/validation/
+content/generated/validation/2026-05-13/
+content/generated/validation/2026-05-16/
+content/inbox/
+content/inbox/2026-05-12/
+content/inbox/2026-05-13/
+content/inbox/2026-05-14/
+content/inbox/2026-05-16/
+content/inbox/2026-05-16/11-raw.json
+content/inbox/2026-05-16/21-clustered.json
+content/inbox/2026-05-16/21-clusters.json
+content/inbox/2026-05-16/21-deduped.json
+content/inbox/2026-05-16/21-google-trends.json
+content/inbox/2026-05-16/21-normalized.json
+content/inbox/2026-05-16/21-raw.json
+content/inbox/2026-05-16/22-deduped.json
+content/inbox/2026-05-16/22-maine-filtered.json
+content/inbox/2026-05-16/22-normalized.json
+content/inbox/2026-05-16/22-raw.json
+content/inbox/2026-05-18/
+content/inbox/2026-05-18/17-deduped.json
+content/inbox/2026-05-18/17-maine-filtered.json
+content/inbox/2026-05-18/17-normalized.json
+content/inbox/2026-05-18/17-raw.json
+content/inbox/2026-05-19/
+content/inbox/2026-05-19/04-normalized.json
+content/inbox/2026-05-19/04-raw.json
+content/inbox/2026-05-19/05-deduped.json
+content/inbox/2026-05-19/05-maine-filtered.json
+content/inbox/2026-05-19/05-normalized.json
+content/inbox/2026-05-19/05-raw.json
+content/inbox/2026-05-19/06-deduped.json
+content/inbox/2026-05-19/06-maine-filtered.json
+content/inbox/2026-05-19/06-normalized.json
+content/inbox/2026-05-19/06-raw.json
+content/inbox/2026-05-21/
+content/inbox/2026-05-21/15-deduped.json
+content/inbox/2026-05-21/15-maine-filtered.json
+content/inbox/2026-05-21/15-normalized.json
+content/inbox/2026-05-21/15-raw.json
+content/inbox/2026-05-21/15-sectioned.json
+content/inbox/2026-05-21/16-maine-filtered.json
+content/inbox/2026-05-21/16-sectioned.json
+content/logs/
+content/logs/emergency-checks/
+content/logs/emergency-checks/2026-05-13/
+content/logs/hourly-updates/
+content/logs/hourly-updates/2026-05-13/
+content/logs/hourly-updates/2026-05-13/hourly-updates/
+content/logs/hourly-updates/2026-05-16/
+content/logs/hourly-updates/2026-05-16/hourly-updates/
+content/manual/
+content/memory/
+deployment/
+docs/
+docs/plans/
+docs/plans/2026-05-21-maine-relevance-and-drudge-layout.md
+lib/
+lib/editor/
+lib/editor/scoreMaineRelevance.ts
+lib/editor/__tests__/
+lib/editor/__tests__/integration/
+lib/editor/__tests__/testScenarios/
+lib/pipeline/
+logs/
+logs/last-update.txt
+logs/hourly-updates/
+public/
+public/index.html
+scripts/
+scripts/assignEditorialSections.ts
+scripts/filterMaineRelevantStories.ts
+scripts/generateHomepage.ts
+scripts/hourly-update.sh
+scripts/publishLive.ts
+scripts/seedRichEdition.ts
+scripts/updateLive.ts
+scripts/updateSimple.sh
+scripts/updateSourceCategories.ts
+scripts/validateLinks.ts
+tmp/
+tmp/parse-editorial.sh
+
+sent 2517009 bytes  received 24682 bytes  9551638 bytes/sec
+total size is 15155192  speedup is 5.96
+📦 Step 7: Installing dependencies...
+npm error code EACCES
+npm error syscall open
+npm error path /home/dirigo/dirigo/package-lock.json
+npm error errno -13
+npm error Error: EACCES: permission denied, open '/home/dirigo/dirigo/package-lock.json'
+npm error     at async open (node:internal/fs/promises:637:25)
+npm error     at async writeFile (node:internal/fs/promises:1219:14)
+npm error     at async Promise.all (index 0)
+npm error     at async [saveIdealTree] (/usr/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/reify.js:1526:7)
+npm error     at async Arborist.reify (/usr/lib/node_modules/npm/node_modules/@npmcli/arborist/lib/arborist/reify.js:148:5)
+npm error     at async Install.exec (/usr/lib/node_modules/npm/lib/commands/install.js:150:5)
+npm error     at async Npm.exec (/usr/lib/node_modules/npm/lib/npm.js:207:9)
+npm error     at async module.exports (/usr/lib/node_modules/npm/lib/cli/entry.js:74:5) {
+npm error   errno: -13,
+npm error   code: 'EACCES',
+npm error   syscall: 'open',
+npm error   path: '/home/dirigo/dirigo/package-lock.json'
+npm error }
+npm error
+npm error The operation was rejected by your operating system.
+npm error It is likely you do not have the permissions to access this file as the current user
+npm error
+npm error If you believe this might be a permissions issue, please double-check the
+npm error permissions of the file and its containing directories, or try running
+npm error the command again as root/Administrator.
+npm error A complete log of this run can be found in: /home/dirigo/.npm/_logs/2026-05-21T20_59_36_332Z-debug-0.log

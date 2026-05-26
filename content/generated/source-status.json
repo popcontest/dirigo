@@ -1,40 +1,386 @@
 {
   "sources": {
     "bangor-daily-news": {
-      "lastFetchAt": "2026-05-13T11:20:07.182Z",
-      "lastSuccessAt": "2026-05-13T11:20:07.182Z",
+      "lastFetchAt": "2026-05-21T19:56:14.029Z",
+      "lastSuccessAt": "2026-05-21T19:56:14.029Z",
       "consecutiveFailures": 0
     },
     "portland-press-herald": {
-      "lastFetchAt": "2026-05-13T11:20:07.182Z",
-      "lastSuccessAt": "2026-05-13T11:20:07.182Z",
+      "lastFetchAt": "2026-05-21T19:56:14.029Z",
+      "lastSuccessAt": "2026-05-21T19:56:14.029Z",
       "consecutiveFailures": 0
     },
     "maine-public": {
-      "lastFetchAt": "2026-05-13T11:20:07.182Z",
-      "consecutiveFailures": 12,
+      "lastFetchAt": "2026-05-14T00:13:16.493Z",
+      "consecutiveFailures": 14,
       "lastError": "Status code 404"
     },
     "news-center-maine": {
-      "lastFetchAt": "2026-05-13T11:20:07.182Z",
-      "consecutiveFailures": 12,
+      "lastFetchAt": "2026-05-14T00:13:16.493Z",
+      "consecutiveFailures": 14,
       "lastError": "Invalid character in entity name\nLine: 5\nColumn: 612\nChar: ="
     },
     "nws-gray": {
-      "lastFetchAt": "2026-05-13T11:20:07.182Z",
-      "lastSuccessAt": "2026-05-13T11:20:07.182Z",
+      "lastFetchAt": "2026-05-21T19:56:14.029Z",
+      "lastSuccessAt": "2026-05-21T19:56:14.029Z",
       "consecutiveFailures": 0
     },
     "nws-caribou": {
-      "lastFetchAt": "2026-05-13T11:20:07.182Z",
-      "lastSuccessAt": "2026-05-13T11:20:07.182Z",
+      "lastFetchAt": "2026-05-21T19:56:14.029Z",
+      "lastSuccessAt": "2026-05-21T19:56:14.029Z",
       "consecutiveFailures": 0
     },
     "maine-gov-news": {
-      "lastFetchAt": "2026-05-13T11:20:07.182Z",
-      "consecutiveFailures": 12,
+      "lastFetchAt": "2026-05-14T00:13:16.493Z",
+      "consecutiveFailures": 14,
       "lastError": "Status code 404"
+    },
+    "sun-journal": {
+      "lastFetchAt": "2026-05-21T19:56:14.029Z",
+      "lastSuccessAt": "2026-05-21T19:56:14.029Z",
+      "consecutiveFailures": 0
+    },
+    "times-record": {
+      "lastFetchAt": "2026-05-21T19:56:14.029Z",
+      "lastSuccessAt": "2026-05-21T19:56:14.029Z",
+      "consecutiveFailures": 0
+    },
+    "journal-tribune": {
+      "lastFetchAt": "2026-05-21T19:56:14.029Z",
+      "lastSuccessAt": "2026-05-21T19:56:14.029Z",
+      "consecutiveFailures": 0
+    },
+    "forecaster": {
+      "lastFetchAt": "2026-05-21T19:56:14.029Z",
+      "lastSuccessAt": "2026-05-21T19:56:14.029Z",
+      "consecutiveFailures": 0
+    },
+    "wmtw": {
+      "lastFetchAt": "2026-05-14T00:13:16.493Z",
+      "consecutiveFailures": 2,
+      "lastError": "Attribute without value\nLine: 104\nColumn: 73\nChar: >"
+    },
+    "wgme": {
+      "lastFetchAt": "2026-05-14T00:13:16.493Z",
+      "consecutiveFailures": 2,
+      "lastError": "Status code 404"
+    },
+    "wpfo": {
+      "lastFetchAt": "2026-05-14T00:13:16.493Z",
+      "consecutiveFailures": 2,
+      "lastError": "Status code 404"
+    },
+    "spectrum-news-maine": {
+      "lastFetchAt": "2026-05-14T00:13:16.493Z",
+      "consecutiveFailures": 2,
+      "lastError": "Feed not recognized as RSS 1 or 2."
+    },
+    "ellsworth-american": {
+      "lastFetchAt": "2026-05-14T00:13:16.493Z",
+      "consecutiveFailures": 2,
+      "lastError": "Status code 404"
+    },
+    "mountain-desert": {
+      "lastFetchAt": "2026-05-14T00:13:16.493Z",
+      "consecutiveFailures": 2,
+      "lastError": "Status code 404"
+    },
+    "weekly-packet": {
+      "lastFetchAt": "2026-05-21T19:56:14.029Z",
+      "lastSuccessAt": "2026-05-21T19:56:14.029Z",
+      "consecutiveFailures": 0
+    },
+    "boothbay-register": {
+      "lastFetchAt": "2026-05-14T00:13:16.493Z",
+      "consecutiveFailures": 2,
+      "lastError": "Status code 404"
+    },
+    "brunswick-record": {
+      "lastFetchAt": "2026-05-14T00:13:16.493Z",
+      "consecutiveFailures": 2,
+      "lastError": "getaddrinfo ENOTFOUND www.brunswickrecord.com"
+    },
+    "camden-herald": {
+      "lastFetchAt": "2026-05-14T00:13:16.493Z",
+      "consecutiveFailures": 2,
+      "lastError": "Status code 404"
+    },
+    "wiscasset-newspaper": {
+      "lastFetchAt": "2026-05-14T00:13:16.493Z",
+      "consecutiveFailures": 2,
+      "lastError": "Status code 404"
+    },
+    "fosters-daily-democrat": {
+      "lastFetchAt": "2026-05-14T00:13:16.493Z",
+      "consecutiveFailures": 2,
+      "lastError": "Status code 404"
+    },
+    "seacoast-online": {
+      "lastFetchAt": "2026-05-14T00:13:16.493Z",
+      "consecutiveFailures": 2,
+      "lastError": "Status code 404"
+    },
+    "press-herald-sports": {
+      "lastFetchAt": "2026-05-21T19:56:14.029Z",
+      "lastSuccessAt": "2026-05-21T19:56:14.029Z",
+      "consecutiveFailures": 0
+    },
+    "bdn-sports": {
+      "lastFetchAt": "2026-05-14T00:13:16.493Z",
+      "consecutiveFailures": 2,
+      "lastError": "Attribute without value\nLine: 6\nColumn: 63\nChar: s"
+    },
+    "maine-dept-ed": {
+      "lastFetchAt": "2026-05-14T00:13:16.493Z",
+      "consecutiveFailures": 2,
+      "lastError": "Status code 404"
+    },
+    "maine-dhhs": {
+      "lastFetchAt": "2026-05-14T00:13:16.493Z",
+      "consecutiveFailures": 2,
+      "lastError": "Status code 404"
+    },
+    "maine-dc": {
+      "lastFetchAt": "2026-05-14T00:13:16.493Z",
+      "consecutiveFailures": 2,
+      "lastError": "Status code 404"
+    },
+    "maine-ifw": {
+      "lastFetchAt": "2026-05-14T00:13:16.493Z",
+      "consecutiveFailures": 2,
+      "lastError": "Status code 404"
+    },
+    "bowdoin-orient": {
+      "lastFetchAt": "2026-05-21T19:56:14.029Z",
+      "lastSuccessAt": "2026-05-21T19:56:14.029Z",
+      "consecutiveFailures": 0
+    },
+    "colby-echo": {
+      "lastFetchAt": "2026-05-14T00:13:16.493Z",
+      "consecutiveFailures": 2,
+      "lastError": "getaddrinfo ENOTFOUND colbyecho.com"
+    },
+    "bates-student": {
+      "lastFetchAt": "2026-05-21T19:56:14.029Z",
+      "lastSuccessAt": "2026-05-21T19:56:14.029Z",
+      "consecutiveFailures": 0
+    },
+    "university-of-maine": {
+      "lastFetchAt": "2026-05-21T19:56:14.029Z",
+      "lastSuccessAt": "2026-05-21T19:56:14.029Z",
+      "consecutiveFailures": 0
+    },
+    "maine-business-online": {
+      "lastFetchAt": "2026-05-14T00:13:16.493Z",
+      "consecutiveFailures": 2,
+      "lastError": "getaddrinfo ENOTFOUND www.mainebusinessonline.com"
+    },
+    "mainebiz": {
+      "lastFetchAt": "2026-05-21T19:56:14.029Z",
+      "lastSuccessAt": "2026-05-21T19:56:14.029Z",
+      "consecutiveFailures": 0
+    },
+    "central-maine": {
+      "lastFetchAt": "2026-05-21T19:56:14.029Z",
+      "lastSuccessAt": "2026-05-21T19:56:14.029Z",
+      "consecutiveFailures": 0
+    },
+    "knox-county": {
+      "lastFetchAt": "2026-05-14T00:13:16.493Z",
+      "consecutiveFailures": 2,
+      "lastError": "getaddrinfo ENOTFOUND knoxcounty.villagesoup.com"
+    },
+    "waldo-county": {
+      "lastFetchAt": "2026-05-14T00:13:16.493Z",
+      "consecutiveFailures": 2,
+      "lastError": "getaddrinfo ENOTFOUND waldocounty.villagesoup.com"
+    },
+    "associated-press-maine": {
+      "lastFetchAt": "2026-05-14T00:13:16.493Z",
+      "consecutiveFailures": 1,
+      "lastError": "Status code 401"
+    },
+    "associated-press": {
+      "lastFetchAt": "2026-05-14T00:13:16.493Z",
+      "consecutiveFailures": 1,
+      "lastError": "Status code 401"
+    },
+    "new-york-times": {
+      "lastFetchAt": "2026-05-14T00:13:16.493Z",
+      "consecutiveFailures": 1,
+      "lastError": "Cannot convert object to primitive value"
+    },
+    "washington-post": {
+      "lastFetchAt": "2026-05-16T01:59:40.031Z",
+      "lastSuccessAt": "2026-05-16T01:59:40.031Z",
+      "consecutiveFailures": 0
+    },
+    "cnn": {
+      "lastFetchAt": "2026-05-16T01:59:40.031Z",
+      "lastSuccessAt": "2026-05-16T01:59:40.031Z",
+      "consecutiveFailures": 0
+    },
+    "nbc-news": {
+      "lastFetchAt": "2026-05-16T01:59:40.031Z",
+      "lastSuccessAt": "2026-05-16T01:59:40.031Z",
+      "consecutiveFailures": 0
+    },
+    "cbs-news": {
+      "lastFetchAt": "2026-05-16T01:59:40.031Z",
+      "lastSuccessAt": "2026-05-16T01:59:40.031Z",
+      "consecutiveFailures": 0
+    },
+    "abc-news": {
+      "lastFetchAt": "2026-05-16T01:59:40.031Z",
+      "lastSuccessAt": "2026-05-16T01:59:40.031Z",
+      "consecutiveFailures": 0
+    },
+    "bbc-news": {
+      "lastFetchAt": "2026-05-16T01:59:40.031Z",
+      "lastSuccessAt": "2026-05-16T01:59:40.031Z",
+      "consecutiveFailures": 0
+    },
+    "reuters": {
+      "lastFetchAt": "2026-05-14T00:13:16.493Z",
+      "consecutiveFailures": 1,
+      "lastError": "Status code 404"
+    },
+    "boston-globe": {
+      "lastFetchAt": "2026-05-14T00:13:16.493Z",
+      "consecutiveFailures": 1,
+      "lastError": "Status code 404"
+    },
+    "politico": {
+      "lastFetchAt": "2026-05-16T01:59:40.031Z",
+      "lastSuccessAt": "2026-05-16T01:59:40.031Z",
+      "consecutiveFailures": 0
+    },
+    "the-hill": {
+      "lastFetchAt": "2026-05-16T01:59:40.031Z",
+      "lastSuccessAt": "2026-05-16T01:59:40.031Z",
+      "consecutiveFailures": 0
+    },
+    "nhpr": {
+      "lastFetchAt": "2026-05-21T19:56:14.029Z",
+      "consecutiveFailures": 16,
+      "lastError": "Attribute without value\nLine: 52\nColumn: 71\nChar: >"
+    },
+    "vt-digger": {
+      "lastFetchAt": "2026-05-21T19:56:14.029Z",
+      "lastSuccessAt": "2026-05-21T19:56:14.029Z",
+      "consecutiveFailures": 0
+    },
+    "masslive": {
+      "lastFetchAt": "2026-05-21T19:56:14.029Z",
+      "consecutiveFailures": 16,
+      "lastError": "Status code 404"
+    },
+    "boston-dotcom": {
+      "lastFetchAt": "2026-05-21T19:56:14.029Z",
+      "lastSuccessAt": "2026-05-21T19:56:14.029Z",
+      "consecutiveFailures": 0
+    },
+    "cbc-nova-scotia": {
+      "lastFetchAt": "2026-05-16T01:59:40.031Z",
+      "lastSuccessAt": "2026-05-16T01:55:38.266Z",
+      "consecutiveFailures": 1,
+      "lastError": "Status code 406"
+    },
+    "wall-street-journal": {
+      "lastFetchAt": "2026-05-16T01:59:40.031Z",
+      "consecutiveFailures": 4,
+      "lastError": "Cannot convert object to primitive value"
+    },
+    "usa-today": {
+      "lastFetchAt": "2026-05-16T01:59:40.031Z",
+      "consecutiveFailures": 4,
+      "lastError": "Unquoted attribute value\nLine: 0\nColumn: 27\nChar: e"
+    },
+    "bloomberg": {
+      "lastFetchAt": "2026-05-16T01:59:40.031Z",
+      "consecutiveFailures": 4,
+      "lastError": "Cannot convert object to primitive value"
+    },
+    "axios": {
+      "lastFetchAt": "2026-05-16T01:59:40.031Z",
+      "consecutiveFailures": 4,
+      "lastError": "Status code 404"
+    },
+    "national-fisherman": {
+      "lastFetchAt": "2026-05-21T19:56:14.029Z",
+      "consecutiveFailures": 31,
+      "lastError": "Status code 404"
+    },
+    "workboat": {
+      "lastFetchAt": "2026-05-21T19:56:14.029Z",
+      "consecutiveFailures": 16,
+      "lastError": "Status code 404"
+    },
+    "maine-boats": {
+      "lastFetchAt": "2026-05-21T19:56:14.029Z",
+      "consecutiveFailures": 16,
+      "lastError": "Status code 404"
+    },
+    "appalachian-mountain-club": {
+      "lastFetchAt": "2026-05-21T19:56:14.029Z",
+      "lastSuccessAt": "2026-05-21T19:56:14.029Z",
+      "consecutiveFailures": 0
+    },
+    "iso-new-england": {
+      "lastFetchAt": "2026-05-21T19:56:14.029Z",
+      "consecutiveFailures": 16,
+      "lastError": "Status code 404"
+    },
+    "nrc-maine": {
+      "lastFetchAt": "2026-05-21T19:56:14.029Z",
+      "lastSuccessAt": "2026-05-21T19:56:14.029Z",
+      "consecutiveFailures": 0
+    },
+    "working-waterfront": {
+      "lastFetchAt": "2026-05-21T19:56:14.029Z",
+      "consecutiveFailures": 15,
+      "lastError": "Status code 404"
+    },
+    "workboat-magazine": {
+      "lastFetchAt": "2026-05-21T19:56:14.029Z",
+      "consecutiveFailures": 15,
+      "lastError": "Status code 404"
+    },
+    "maine-boats-homes-harbors": {
+      "lastFetchAt": "2026-05-21T19:56:14.029Z",
+      "consecutiveFailures": 15,
+      "lastError": "Status code 404"
+    },
+    "downeast-magazine": {
+      "lastFetchAt": "2026-05-21T19:56:14.029Z",
+      "lastSuccessAt": "2026-05-21T19:56:14.029Z",
+      "consecutiveFailures": 0
+    },
+    "portland-press-herald-thingstodo": {
+      "lastFetchAt": "2026-05-21T19:56:14.029Z",
+      "lastSuccessAt": "2026-05-21T19:56:14.029Z",
+      "consecutiveFailures": 0
+    },
+    "amc-outdoors": {
+      "lastFetchAt": "2026-05-21T19:56:14.029Z",
+      "lastSuccessAt": "2026-05-21T19:56:14.029Z",
+      "consecutiveFailures": 0
+    },
+    "maine-hiking": {
+      "lastFetchAt": "2026-05-21T19:56:14.029Z",
+      "consecutiveFailures": 15,
+      "lastError": "Feed not recognized as RSS 1 or 2."
+    },
+    "portland-stage": {
+      "lastFetchAt": "2026-05-21T19:56:14.029Z",
+      "consecutiveFailures": 15,
+      "lastError": "Hostname/IP does not match certificate's altnames: Host: portlandstage.com. is not in the cert's altnames: DNS:*.wpengine.com, DNS:wpengine.com"
+    },
+    "colleg-classic": {
+      "lastFetchAt": "2026-05-21T19:56:14.029Z",
+      "consecutiveFailures": 15,
+      "lastError": "Status code 403"
     }
   },
-  "updatedAt": "2026-05-13T11:20:07.182Z"
+  "updatedAt": "2026-05-21T19:56:14.029Z"
 }

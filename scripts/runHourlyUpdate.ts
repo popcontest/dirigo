@@ -41,6 +41,7 @@ import * as loadPreviousEdition from '../lib/pipeline/loadPreviousEdition';
 
 // Pipeline stages (to be imported as modules)
 import { fetchSources } from './fetchSources';
+import { fetchGoogleTrends } from './fetchGoogleTrends';
 import { normalizeItemsMain } from './normalizeItems';
 import { dedupeItemsMain } from './dedupeItems';
 import { clusterStoriesMain } from './clusterStories';
@@ -171,6 +172,29 @@ async function stage1_Fetch(
     }
     const data = JSON.parse(fs.readFileSync(rawPath, 'utf-8'));
     return { itemCount: data.length };
+  });
+}
+
+/**
+ * Stage 1.5: Fetch Google Trends
+ */
+async function stage1_5_GoogleTrends(
+  options: PipelineOptions,
+  dateStr: string,
+  hour: string
+): Promise<StageResult> {
+  const stageName = '1.5-GoogleTrends';
+  const startTime = Date.now();
+
+  return await logPipeline.executeStage(stageName, dateStr, hour, async () => {
+    await fetchGoogleTrends();
+    // Verify output file exists
+    const trendsPath = getInboxPath(dateStr, hour, 'google-trends');
+    if (!fs.existsSync(trendsPath)) {
+      throw new Error(`Google Trends stage did not create expected output: ${trendsPath}`);
+    }
+    const data = JSON.parse(fs.readFileSync(trendsPath, 'utf-8'));
+    return { itemCount: data.topics.length };
   });
 }
 
@@ -661,6 +685,9 @@ async function runPipeline(options: PipelineOptions): Promise<PipelineResult> {
       exitCode = 1;
       throw new Error('Stage 1 (Fetch) failed - critical for pipeline');
     }
+
+    stages.push(await stage1_5_GoogleTrends(options, dateStr, hour));
+    // Google Trends failures are non-critical, just log warning
 
     stages.push(await stage2_Normalize(options, dateStr, hour));
     if (!stages[1].success) {

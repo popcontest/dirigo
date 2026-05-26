@@ -1,0 +1,33 @@
+{
+  "siteMode": "development",
+  "isSampleData": false,
+  "dataIntegrityStatus": "invalid",
+  "dataIntegrityWarnings": [
+    "No live stories available yet",
+    "Real RSS feed ingestion not yet configured",
+    "Site is in development - not ready for live publication"
+  ],
+  "topAd": null,
+  "leadImage": null,
+  "topNarrativeStack": [],
+  "masthead": {
+    "title": "DIRIGO REPORT",
+    "subtitle": "Maine News that Matters - Site Under Development",
+    "mode": "MASTHEAD_FIRST"
+  },
+  "secondarySplash": [],
+  "columns": {
+    "left": {
+      "title": "DEVELOPMENT",
+      "stories": []
+    },
+    "center": {
+      "title": "MODE",
+      "stories": []
+    },
+    "right": {
+      "title": "NO STORIES",
+      "stories": []
+    }
+  }
+}

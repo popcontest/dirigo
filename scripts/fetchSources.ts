@@ -184,9 +184,20 @@ async function fetchWeatherAlertSource(source: SourceConfig): Promise<RawFetched
 }
 
 async function fetchJsonSource(source: SourceConfig): Promise<RawFetchedItem[]> {
-  // Placeholder for JSON endpoint sources
-  // In v1, we'll return an empty array
+  // Check if this is an AP source that needs special handling
+  if (source.homepage.includes('apnews.com')) {
+    return await fetchApNews(source);
+  }
+
+  // Placeholder for other JSON endpoint sources
   console.log(`  ⚠ JSON source not yet implemented: ${source.name}`);
+  return [];
+}
+
+async function fetchApNews(source: SourceConfig): Promise<RawFetchedItem[]> {
+  // For AP, we'll use mock data in v1 since their RSS requires authentication
+  // In v2, we can implement web scraping of apnews.com/hub/maine
+  console.log(`  ⊘ Skipping AP source (premium RSS): ${source.name}`);
   return [];
 }
 

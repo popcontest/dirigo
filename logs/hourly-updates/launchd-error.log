@@ -1,0 +1,1 @@
+/Users/michaelhussey/code/dirigo/scripts/updateSimple.sh: line 15: 96673 Killed: 9               $TSX scripts/fetchSources.ts >> "$LOG_FILE" 2>&1

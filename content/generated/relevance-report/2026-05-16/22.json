@@ -1,0 +1,207 @@
+{
+  "editionTime": "2026-05-16T15:31:25.347Z",
+  "inputStoryCount": 819,
+  "acceptedStoryCount": 66,
+  "rejectedStoryCount": 753,
+  "acceptedBySource": {
+    "Down East Magazine": 2,
+    "Bangor Daily News": 6,
+    "Portland Press Herald": 5,
+    "Sun Journal": 5,
+    "Times Record": 5,
+    "Journal Tribune": 9,
+    "The Forecaster": 13,
+    "The Weekly Packet": 1,
+    "Portland Press Herald Sports": 2,
+    "University of Maine News": 4,
+    "Mainebiz": 5,
+    "Central Maine": 9
+  },
+  "rejectedBySource": {
+    "Working Waterfront": 1,
+    "National Fisherman": 2,
+    "WorkBoat Magazine": 2,
+    "Maine Boats, Homes & Harbors": 2,
+    "Down East Magazine": 10,
+    "Appalachian Mountain Club": 20,
+    "Maine Hiking": 1,
+    "Portland Stage": 1,
+    "Colby College Museum of Art": 1,
+    "Washington Post": 12,
+    "CNN": 50,
+    "NBC News": 25,
+    "CBS News": 30,
+    "ABC News": 25,
+    "BBC News": 23,
+    "Politico": 30,
+    "The Hill": 100,
+    "Bangor Daily News": 14,
+    "Portland Press Herald": 45,
+    "Sun Journal": 45,
+    "Times Record": 45,
+    "Journal Tribune": 41,
+    "The Forecaster": 37,
+    "The Weekly Packet": 9,
+    "Portland Press Herald Sports": 48,
+    "Bowdoin Orient": 10,
+    "University of Maine News": 20,
+    "Mainebiz": 5,
+    "Central Maine": 41,
+    "NH Public Radio": 1,
+    "VT Digger": 30,
+    "MassLive": 1,
+    "Boston.com": 10,
+    "CBC Nova Scotia": 1,
+    "Wall Street Journal": 1,
+    "USA Today": 1,
+    "Bloomberg": 1,
+    "Axios": 1,
+    "ISO New England": 1,
+    "Natural Resources Council of Maine": 10
+  },
+  "topRejectedStories": [
+    {
+      "headline": "[Mock] Sample story from Working Waterfront",
+      "source": "Working Waterfront",
+      "url": "https://workingwaterfront.com",
+      "maineRelevanceScore": 38,
+      "reason": "Maine local source; Mentions Maine industries/topics (1 times)"
+    },
+    {
+      "headline": "[Mock] Sample story from National Fisherman",
+      "source": "National Fisherman",
+      "url": "https://nationalfisherman.com",
+      "maineRelevanceScore": 0,
+      "reason": "National source without Maine entity - penalized"
+    },
+    {
+      "headline": "[Mock] Sample story from WorkBoat Magazine",
+      "source": "WorkBoat Magazine",
+      "url": "https://workboat.com",
+      "maineRelevanceScore": 0,
+      "reason": "National source without Maine entity - penalized"
+    },
+    {
+      "headline": "[Mock] Sample story from Maine Boats, Homes & Harbors",
+      "source": "Maine Boats, Homes & Harbors",
+      "url": "https://maineboats.com",
+      "maineRelevanceScore": 60,
+      "reason": "Maine local source; Mentions Maine (1 times); URL contains Maine indicators"
+    },
+    {
+      "headline": "Vote for Your Faves in Our 2026 Best of Maine Reader Poll!",
+      "source": "Down East Magazine",
+      "url": "https://downeast.com/best-of-maine/poll/",
+      "maineRelevanceScore": 60,
+      "reason": "Maine local source; Mentions Maine (3 times); URL contains Maine indicators"
+    },
+    {
+      "headline": "The Great Maine Scavenger Hunt",
+      "source": "Down East Magazine",
+      "url": "https://downeast.com/travel-outdoors/greatmainescavengerhunt/",
+      "maineRelevanceScore": 60,
+      "reason": "Maine local source; Mentions Maine (2 times); URL contains Maine indicators"
+    },
+    {
+      "headline": "This Woman Doesn’t Want You to Mow",
+      "source": "Down East Magazine",
+      "url": "https://downeast.com/land-wildlife/ag-allies-grassland-birds/",
+      "maineRelevanceScore": 55,
+      "reason": "Maine local source; Mentions Maine (1 times)"
+    },
+    {
+      "headline": "May 2026",
+      "source": "Down East Magazine",
+      "url": "https://downeast.com/issues/may-2026/",
+      "maineRelevanceScore": 55,
+      "reason": "Maine local source; Mentions Maine (2 times)"
+    },
+    {
+      "headline": "Down East Magazine’s Cartoon Caption Contest",
+      "source": "Down East Magazine",
+      "url": "https://downeast.com/contests/cartoon-caption-contest/",
+      "maineRelevanceScore": 30,
+      "reason": "Maine local source"
+    },
+    {
+      "headline": "Have You Checked Out Maine’s Libraries of Things?",
+      "source": "Down East Magazine",
+      "url": "https://downeast.com/arts-leisure/maine-library-of-things/",
+      "maineRelevanceScore": 60,
+      "reason": "Maine local source; Mentions Maine (3 times); URL contains Maine indicators"
+    },
+    {
+      "headline": "Andwell Health Partners and Hospice of Southern Maine Announce Merger",
+      "source": "Down East Magazine",
+      "url": "https://downeast.com/sponsored-content/andwell-health-partners-and-hospice-of-southern-maine-announce-merger/",
+      "maineRelevanceScore": 60,
+      "reason": "Maine local source; Mentions Maine (3 times); URL contains Maine indicators"
+    },
+    {
+      "headline": "After Retiring from the MLB, Micah Johnson Took a Big Swing in the Art World",
+      "source": "Down East Magazine",
+      "url": "https://downeast.com/maine-made/micah-johnson-aku-journey-to-ibra/",
+      "maineRelevanceScore": 60,
+      "reason": "Maine local source; Mentions Maine (1 times); URL contains Maine indicators"
+    },
+    {
+      "headline": "Can You Name This Woodsy Museum?",
+      "source": "Down East Magazine",
+      "url": "https://downeast.com/photography/monthly-where-in-maine-clue/",
+      "maineRelevanceScore": 60,
+      "reason": "Maine local source; Mentions Maine (1 times); URL contains Maine indicators"
+    },
+    {
+      "headline": "This Is Not Your Grandma’s Living Room",
+      "source": "Down East Magazine",
+      "url": "https://downeast.com/home-and-garden/anne-buckwalter-maine-home/",
+      "maineRelevanceScore": 60,
+      "reason": "Maine local source; Mentions Maine (1 times); URL contains Maine indicators"
+    },
+    {
+      "headline": "AMC’s First Youth Climate Summit",
+      "source": "Appalachian Mountain Club",
+      "url": "https://www.outdoors.org/resources/amc-outdoors/features/amcs-first-youth-climate-summit/",
+      "maineRelevanceScore": 55,
+      "reason": "Maine local source; Mentions Maine (1 times)"
+    },
+    {
+      "headline": "$100 Million a Year for Nature in Massachusetts",
+      "source": "Appalachian Mountain Club",
+      "url": "https://www.outdoors.org/resources/amc-outdoors/conservation-and-climate/100-million-nature-massachusetts/",
+      "maineRelevanceScore": 30,
+      "reason": "Maine local source"
+    },
+    {
+      "headline": "Bear-Resistant Canisters Required in the Pemigewasset Wilderness",
+      "source": "Appalachian Mountain Club",
+      "url": "https://www.outdoors.org/resources/amc-outdoors/news/bear-canisters-required-pemigewasett/",
+      "maineRelevanceScore": 30,
+      "reason": "Maine local source"
+    },
+    {
+      "headline": "Grow Outdoors: Why This Partnership Matters",
+      "source": "Appalachian Mountain Club",
+      "url": "https://www.outdoors.org/resources/amc-outdoors/features/grow-outdoors-why-this-partnership-matters/",
+      "maineRelevanceScore": 30,
+      "reason": "Maine local source"
+    },
+    {
+      "headline": "Which AMC Volunteer Opportunity Is Right for You?",
+      "source": "Appalachian Mountain Club",
+      "url": "https://www.outdoors.org/resources/amc-outdoors/features/amc-volunteer-guide/",
+      "maineRelevanceScore": 30,
+      "reason": "Maine local source"
+    },
+    {
+      "headline": "How the Bipartisan America the Beautiful Act Protects Public Lands",
+      "source": "Appalachian Mountain Club",
+      "url": "https://www.outdoors.org/resources/amc-outdoors/conservation-and-climate/how-the-bipartisan-america-the-beautiful-act-protects-public-lands/",
+      "maineRelevanceScore": 30,
+      "reason": "Maine local source"
+    }
+  ],
+  "warnings": [
+    "Low acceptance rate: 8.1% (66/819 stories accepted)"
+  ]
+}

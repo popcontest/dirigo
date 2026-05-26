@@ -1,0 +1,311 @@
+[
+  {
+    "clusterId": "4133c0b7b3441e5d",
+    "leadStoryId": "4133c0b7b3441e5d",
+    "storyIds": [
+      "b876332e23952216",
+      "f6b5d2f2b3b9b5ac",
+      "4133c0b7b3441e5d",
+      "5813864fdbcf8fc4",
+      "7d3539277593f265",
+      "35d6f1e0c1fb7ac7"
+    ],
+    "topic": "governor",
+    "isDeveloping": true,
+    "clusterScore": 0,
+    "reason": "shared organization: Governor; shared topics: politics, crime"
+  },
+  {
+    "clusterId": "1fa953cafcefb764",
+    "leadStoryId": "1fa953cafcefb764",
+    "storyIds": [
+      "1fa953cafcefb764",
+      "79320c22d6683cb8"
+    ],
+    "topic": "offers",
+    "isDeveloping": false,
+    "clusterScore": 0,
+    "reason": "shared location: Washington; shared topic: crime"
+  },
+  {
+    "clusterId": "a00be2d1536a2da1",
+    "leadStoryId": "a00be2d1536a2da1",
+    "storyIds": [
+      "a00be2d1536a2da1",
+      "f850a1733e8b82a3",
+      "38e6034a5a86751b",
+      "6cdf8ba54f62ec51",
+      "07875697d473c286",
+      "873143d38fe6d831"
+    ],
+    "topic": "bill",
+    "isDeveloping": true,
+    "clusterScore": 0,
+    "reason": "shared locations: York, Portland; shared organization: Senate; shared topics: politics, government"
+  },
+  {
+    "clusterId": "5e308e3ba6a5e73c",
+    "leadStoryId": "5e308e3ba6a5e73c",
+    "storyIds": [
+      "5e308e3ba6a5e73c",
+      "5e3e288f65c810f8"
+    ],
+    "topic": "alberta",
+    "isDeveloping": false,
+    "clusterScore": 0,
+    "reason": "shared location: Washington; shared topic: politics"
+  },
+  {
+    "clusterId": "17f385ddba99191e",
+    "leadStoryId": "17f385ddba99191e",
+    "storyIds": [
+      "17f385ddba99191e",
+      "a4dabf18d3c54a3d"
+    ],
+    "topic": "scarborough",
+    "isDeveloping": false,
+    "clusterScore": 0,
+    "reason": "shared location: Scarborough; shared topics: sports, education"
+  },
+  {
+    "clusterId": "df22295b031e0bae",
+    "leadStoryId": "df22295b031e0bae",
+    "storyIds": [
+      "df22295b031e0bae",
+      "89e04964bc0e1d16",
+      "2ae812d6688ff55a",
+      "9efde5b1642f588b",
+      "3efbc8b40e9e2630"
+    ],
+    "topic": "northern",
+    "isDeveloping": true,
+    "clusterScore": 0,
+    "reason": "shared locations: Bangor, Augusta; shared organization: Maine Medical Center; shared topics: health, crime"
+  },
+  {
+    "clusterId": "3c3b45830e81e878",
+    "leadStoryId": "3c3b45830e81e878",
+    "storyIds": [
+      "3c3b45830e81e878",
+      "3de52df7e3718106",
+      "a1e195ca819cea00",
+      "0688ed2ee6e51750",
+      "6bc732b6087074b9",
+      "ba92371dc4f864e1"
+    ],
+    "topic": "sanford",
+    "isDeveloping": true,
+    "clusterScore": 0,
+    "reason": "shared locations: Sanford, Kennebunkport; shared organizations: School Board, Town Council; shared topics: politics, government"
+  },
+  {
+    "clusterId": "03194dc1095d2042",
+    "leadStoryId": "03194dc1095d2042",
+    "storyIds": [
+      "790d50fed741017f",
+      "e1797526bb16ff14",
+      "e8db7d784f0dda61",
+      "681411ed79234866",
+      "e7df07196b3fc586",
+      "ea257a334be99017",
+      "be174744ca7138ae",
+      "4195c88f1c03aa1e",
+      "03194dc1095d2042",
+      "45096c32a51fb00f"
+    ],
+    "topic": "obituary:",
+    "isDeveloping": true,
+    "clusterScore": 0,
+    "reason": "shared location: Brunswick; shared topic: transportation"
+  },
+  {
+    "clusterId": "3d40cd9c0f03d187",
+    "leadStoryId": "3d40cd9c0f03d187",
+    "storyIds": [
+      "3d40cd9c0f03d187",
+      "83488a15831a4221",
+      "3be5156d097d6e0b"
+    ],
+    "topic": "what’s",
+    "isDeveloping": true,
+    "clusterScore": 0,
+    "reason": "shared location: Topsham; shared topics: politics, education"
+  },
+  {
+    "clusterId": "7cd712b3b63f84e4",
+    "leadStoryId": "7cd712b3b63f84e4",
+    "storyIds": [
+      "da77ae4399c416e5",
+      "424d373f488c4f65",
+      "1d52e5b8828734d9",
+      "7cd712b3b63f84e4",
+      "5a487026ca08ec0b",
+      "f0160bc7a89fd847"
+    ],
+    "topic": "deer",
+    "isDeveloping": true,
+    "clusterScore": 0,
+    "reason": "shared location: Penobscot; shared topics: environment, education"
+  },
+  {
+    "clusterId": "e0ae4adbfd6c4634",
+    "leadStoryId": "e0ae4adbfd6c4634",
+    "storyIds": [
+      "394a976e9d23f26d",
+      "e0ae4adbfd6c4634"
+    ],
+    "topic": "proposed",
+    "isDeveloping": false,
+    "clusterScore": 0,
+    "reason": "shared location: Saco; shared topics: government, education"
+  },
+  {
+    "clusterId": "bc364ce8b927631c",
+    "leadStoryId": "bc364ce8b927631c",
+    "storyIds": [
+      "a9b92dfd7bab96e2",
+      "2c126eba33f1778c",
+      "034089f105d40574",
+      "410f2c1e65f3a409",
+      "37c36f551119158b",
+      "5dbbddf6c1f80813",
+      "77eb4c10fa7c5897",
+      "240f6ce146ea78cd",
+      "bc364ce8b927631c"
+    ],
+    "topic": "obituary:",
+    "isDeveloping": true,
+    "clusterScore": 0,
+    "reason": "shared location: Augusta; shared topics: crime, government"
+  },
+  {
+    "clusterId": "33052b79db7ed37a",
+    "leadStoryId": "33052b79db7ed37a",
+    "storyIds": [
+      "906a089399369d70",
+      "a5b9bf560eb64162",
+      "b9e4eefca7b5e50a",
+      "915919d6684a6157",
+      "33052b79db7ed37a",
+      "eca54c8c0040642b",
+      "21857b0ced0700d5"
+    ],
+    "topic": "york",
+    "isDeveloping": true,
+    "clusterScore": 0,
+    "reason": "shared locations: Biddeford, York; shared topics: education, sports"
+  },
+  {
+    "clusterId": "35d98e0b342b2af9",
+    "leadStoryId": "35d98e0b342b2af9",
+    "storyIds": [
+      "36998766aadfe197",
+      "acffe440f73d99a4",
+      "eb17e60f8f064d67",
+      "35d98e0b342b2af9",
+      "e13be8634b75083d",
+      "f9804af760f510eb"
+    ],
+    "topic": "forecaster",
+    "isDeveloping": true,
+    "clusterScore": 0,
+    "reason": "shared locations: Falmouth, Cumberland; shared organization: Forecaster; shared topics: government, weather"
+  },
+  {
+    "clusterId": "62a486787186a1a2",
+    "leadStoryId": "62a486787186a1a2",
+    "storyIds": [
+      "0c9867528cb93528",
+      "62a486787186a1a2",
+      "14002e6e9968ad63",
+      "f3678c83e7a66abc",
+      "f7727dc5bf477d0a"
+    ],
+    "topic": "south",
+    "isDeveloping": true,
+    "clusterScore": 0,
+    "reason": "shared locations: Portland, South Portland; shared organization: UMaine; shared topics: sports, politics"
+  },
+  {
+    "clusterId": "b44693020ea13c43",
+    "leadStoryId": "b44693020ea13c43",
+    "storyIds": [
+      "578b6041675063de",
+      "b44693020ea13c43"
+    ],
+    "topic": "portland",
+    "isDeveloping": false,
+    "clusterScore": 0,
+    "reason": "shared location: Portland; shared organization: City Council; shared topics: education, government"
+  },
+  {
+    "clusterId": "8930229dae467751",
+    "leadStoryId": "8930229dae467751",
+    "storyIds": [
+      "f2a439b20d04ff81",
+      "8930229dae467751"
+    ],
+    "topic": "superintendent’s",
+    "isDeveloping": false,
+    "clusterScore": 0,
+    "reason": "shared topics: government, education"
+  },
+  {
+    "clusterId": "6640604b5a4b453e",
+    "leadStoryId": "6640604b5a4b453e",
+    "storyIds": [
+      "8d209843cd392d13",
+      "2dffcfee0668daa9",
+      "f268a5379bd2c033",
+      "89f5ca1b8951a0fa",
+      "6640604b5a4b453e",
+      "a94ccf93d4951d5f",
+      "d5ac10bb5a9962bc",
+      "30b0b69d492ff458",
+      "70260828f86a4ad4",
+      "aceca3637a0282b0"
+    ],
+    "topic": "university",
+    "isDeveloping": true,
+    "clusterScore": 0,
+    "reason": "shared location: Orono; shared organizations: University of Maine, UMaine; shared topics: education, environment"
+  },
+  {
+    "clusterId": "6832cad633285a67",
+    "leadStoryId": "6832cad633285a67",
+    "storyIds": [
+      "ca7cd369cacd7c37",
+      "6832cad633285a67",
+      "054355abbd36da76",
+      "6e27ca5a28be8f93"
+    ],
+    "topic": "portland",
+    "isDeveloping": true,
+    "clusterScore": 0,
+    "reason": "shared locations: Portland, Somerset; shared topics: politics, economy"
+  },
+  {
+    "clusterId": "b8feb004b2d7ee91",
+    "leadStoryId": "b8feb004b2d7ee91",
+    "storyIds": [
+      "0004d11b20b95020",
+      "b8feb004b2d7ee91"
+    ],
+    "topic": "restaurant",
+    "isDeveloping": false,
+    "clusterScore": 0,
+    "reason": "shared location: Portland; shared topic: weather"
+  },
+  {
+    "clusterId": "d1bff2d5077e813f",
+    "leadStoryId": "d1bff2d5077e813f",
+    "storyIds": [
+      "d1bff2d5077e813f",
+      "fddd45846c861849"
+    ],
+    "topic": "[mock]",
+    "isDeveloping": true,
+    "clusterScore": 0,
+    "reason": "shared topic: economy"
+  }
+]

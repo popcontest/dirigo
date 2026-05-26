@@ -1,0 +1,196 @@
+{
+  "editionTime": "2026-05-19T09:00:40.813Z",
+  "inputStoryCount": 519,
+  "acceptedStoryCount": 229,
+  "rejectedStoryCount": 290,
+  "acceptedBySource": {
+    "Maine Boats, Homes & Harbors": 1,
+    "Down East Magazine": 11,
+    "Appalachian Mountain Club": 3,
+    "Maine Hiking": 1,
+    "Portland Stage": 1,
+    "Bangor Daily News": 15,
+    "Portland Press Herald": 31,
+    "Sun Journal": 24,
+    "Times Record": 18,
+    "Journal Tribune": 28,
+    "The Forecaster": 36,
+    "The Weekly Packet": 1,
+    "Portland Press Herald Sports": 1,
+    "Bowdoin Orient": 3,
+    "University of Maine News": 18,
+    "Mainebiz": 8,
+    "Central Maine": 26,
+    "Natural Resources Council of Maine": 3
+  },
+  "rejectedBySource": {
+    "Working Waterfront": 1,
+    "National Fisherman": 2,
+    "WorkBoat Magazine": 2,
+    "Down East Magazine": 1,
+    "Appalachian Mountain Club": 17,
+    "Colby College Museum of Art": 1,
+    "Bangor Daily News": 5,
+    "Portland Press Herald": 19,
+    "Sun Journal": 26,
+    "Times Record": 32,
+    "Journal Tribune": 22,
+    "The Forecaster": 14,
+    "The Weekly Packet": 9,
+    "Portland Press Herald Sports": 49,
+    "Bowdoin Orient": 7,
+    "University of Maine News": 6,
+    "Mainebiz": 2,
+    "Central Maine": 24,
+    "NH Public Radio": 1,
+    "VT Digger": 30,
+    "MassLive": 1,
+    "Boston.com": 10,
+    "Maine Boats, Homes & Harbors": 1,
+    "ISO New England": 1,
+    "Natural Resources Council of Maine": 7
+  },
+  "topRejectedStories": [
+    {
+      "headline": "[Mock] Sample story from Working Waterfront",
+      "source": "Working Waterfront",
+      "url": "https://workingwaterfront.com",
+      "maineRelevanceScore": 38,
+      "reason": "Maine local source; Mentions Maine industries/topics (1 times)"
+    },
+    {
+      "headline": "[Mock] Sample story from National Fisherman",
+      "source": "National Fisherman",
+      "url": "https://nationalfisherman.com",
+      "maineRelevanceScore": 0,
+      "reason": "National source without Maine entity - penalized"
+    },
+    {
+      "headline": "[Mock] Sample story from WorkBoat Magazine",
+      "source": "WorkBoat Magazine",
+      "url": "https://workboat.com",
+      "maineRelevanceScore": 0,
+      "reason": "National source without Maine entity - penalized"
+    },
+    {
+      "headline": "Down East Magazine’s Cartoon Caption Contest",
+      "source": "Down East Magazine",
+      "url": "https://downeast.com/contests/cartoon-caption-contest/",
+      "maineRelevanceScore": 30,
+      "reason": "Maine local source"
+    },
+    {
+      "headline": "$100 Million a Year for Nature in Massachusetts",
+      "source": "Appalachian Mountain Club",
+      "url": "https://www.outdoors.org/resources/amc-outdoors/conservation-and-climate/100-million-nature-massachusetts/",
+      "maineRelevanceScore": 30,
+      "reason": "Maine local source"
+    },
+    {
+      "headline": "Bear-Resistant Canisters Required in the Pemigewasset Wilderness",
+      "source": "Appalachian Mountain Club",
+      "url": "https://www.outdoors.org/resources/amc-outdoors/news/bear-canisters-required-pemigewasett/",
+      "maineRelevanceScore": 30,
+      "reason": "Maine local source"
+    },
+    {
+      "headline": "Grow Outdoors: Why This Partnership Matters",
+      "source": "Appalachian Mountain Club",
+      "url": "https://www.outdoors.org/resources/amc-outdoors/features/grow-outdoors-why-this-partnership-matters/",
+      "maineRelevanceScore": 30,
+      "reason": "Maine local source"
+    },
+    {
+      "headline": "Which AMC Volunteer Opportunity Is Right for You?",
+      "source": "Appalachian Mountain Club",
+      "url": "https://www.outdoors.org/resources/amc-outdoors/features/amc-volunteer-guide/",
+      "maineRelevanceScore": 30,
+      "reason": "Maine local source"
+    },
+    {
+      "headline": "How the Bipartisan America the Beautiful Act Protects Public Lands",
+      "source": "Appalachian Mountain Club",
+      "url": "https://www.outdoors.org/resources/amc-outdoors/conservation-and-climate/how-the-bipartisan-america-the-beautiful-act-protects-public-lands/",
+      "maineRelevanceScore": 30,
+      "reason": "Maine local source"
+    },
+    {
+      "headline": "“Mommy’s Going to March Us Up the Mountain”: Jean Camuso on Her Family’s Lifelong Love of the AMC Huts",
+      "source": "Appalachian Mountain Club",
+      "url": "https://www.outdoors.org/resources/amc-outdoors/destinations-travel/family-connection-amc-huts/",
+      "maineRelevanceScore": 30,
+      "reason": "Maine local source"
+    },
+    {
+      "headline": "Hiking the White Mountains? Here’s What Staying at an AMC Hut Is Really Like",
+      "source": "Appalachian Mountain Club",
+      "url": "https://www.outdoors.org/resources/amc-outdoors/features/lakes-of-the-clouds-amc-hut-experience/",
+      "maineRelevanceScore": 30,
+      "reason": "Maine local source"
+    },
+    {
+      "headline": "[Mock] Sample story from Colby College Museum of Art",
+      "source": "Colby College Museum of Art",
+      "url": "https://colby.edu/museum",
+      "maineRelevanceScore": 0,
+      "reason": "National source without Maine entity - penalized"
+    },
+    {
+      "headline": "Letter: Matt Dunlap is a man of the people",
+      "source": "Bangor Daily News",
+      "url": "https://www.bangordailynews.com/2026/05/19/opinion/letters/letter-matt-dunlap-is-a-man-of-the-people-joam40zk0w/",
+      "maineRelevanceScore": 30,
+      "reason": "Maine local source"
+    },
+    {
+      "headline": "Teachers deserve higher wages, but so do college adjunct faculty",
+      "source": "Bangor Daily News",
+      "url": "https://www.bangordailynews.com/2026/05/19/opinion/opinion-contributor/teachers-deserve-higher-wages-but-so-do-college-adjunct-faculty-joam40zk0w/",
+      "maineRelevanceScore": 40,
+      "reason": "Maine local source; Mentions Bangor (with Maine context)"
+    },
+    {
+      "headline": "Searsmont to create fund for those affected by mill fire",
+      "source": "Bangor Daily News",
+      "url": "https://www.bangordailynews.com/2026/05/18/midcoast/midcoast-government/searsmont-to-create-fund-for-those-affected-by-mill-fire/",
+      "maineRelevanceScore": 40,
+      "reason": "Maine local source; Mentions Bangor (with Maine context)"
+    },
+    {
+      "headline": "High winds hinder investigation of Searsmont mill explosion",
+      "source": "Bangor Daily News",
+      "url": "https://www.bangordailynews.com/2026/05/18/midcoast/midcoast-police-courts/investigation-searsmont-mill-explosion/",
+      "maineRelevanceScore": 30,
+      "reason": "Maine local source"
+    },
+    {
+      "headline": "Lincolnville firefighter injured in Searsmont lumber mill fire returns home",
+      "source": "Bangor Daily News",
+      "url": "https://www.bangordailynews.com/2026/05/18/midcoast/midcoast-police-courts/lincolnville-firefighter-injured-searsmont-mill-fire-returns-home/",
+      "maineRelevanceScore": 48,
+      "reason": "Maine local source; Mentions Maine industries/topics (1 times); Mentions Bangor (with Maine context)"
+    },
+    {
+      "headline": "InterMed decision on Martin’s Point demands an explanation | Letter",
+      "source": "Portland Press Herald",
+      "url": "https://www.pressherald.com/2026/05/19/intermed-decision-on-martins-point-demands-an-explanation-letter/",
+      "maineRelevanceScore": 30,
+      "reason": "Maine local source"
+    },
+    {
+      "headline": "Obituary: Kaye Ann (Norton) Sykes",
+      "source": "Portland Press Herald",
+      "url": "https://www.pressherald.com/2026/05/19/obituarykaye-ann-norton-sykes-2/",
+      "maineRelevanceScore": 30,
+      "reason": "Maine local source"
+    },
+    {
+      "headline": "Obituary: Joshua Taylor Tibbetts",
+      "source": "Portland Press Herald",
+      "url": "https://www.pressherald.com/2026/05/19/obituary-joshua-taylor-tibbetts-2/",
+      "maineRelevanceScore": 30,
+      "reason": "Maine local source"
+    }
+  ],
+  "warnings": []
+}
