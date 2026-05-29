@@ -128,7 +128,7 @@ export default function AdminPreview() {
         <p><strong>isSampleData:</strong> {edition.isSampleData ? 'true' : 'false'}</p>
         <p><strong>dataIntegrityStatus:</strong> {edition.dataIntegrityStatus || 'not set'}</p>
 
-        {edition.dataIntegrityWarnings?.length > 0 && (
+        {edition.dataIntegrityWarnings && edition.dataIntegrityWarnings.length > 0 && (
           <div style={{marginTop: '10px'}}>
             <strong>Warnings:</strong>
             <ul style={{marginTop: '5px'}}>
